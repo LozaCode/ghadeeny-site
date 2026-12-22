@@ -24,15 +24,16 @@
     /* Phones: the app fills the screen. */
     #app { position: fixed; inset: 0; }
     #note { display: none; }
-    /* Computers and wide tablets: the app sits in a phone-sized frame. */
-    @media (min-width: 700px) and (min-aspect-ratio: 3/4) {
+    /* Computers and wide tablets: the app sits in a phone-sized frame,
+       412 x up to 892 points like a typical Android phone, so every screen
+       lays out exactly as on the phone. */
+    @media (min-width: 700px) {
       body { background: #C2E7E7; }
       #app {
-        --h: min(860px, calc(100vh - 72px));
-        --w: calc(var(--h) * 0.4615);
-        inset: auto; height: var(--h); width: var(--w);
-        top: calc((100vh - var(--h)) / 2 - 14px);
-        left: calc((100vw - var(--w)) / 2);
+        --h: max(620px, min(892px, calc(100vh - 64px)));
+        inset: auto; width: 412px; height: var(--h);
+        top: max(12px, calc((100vh - var(--h)) / 2 - 14px));
+        left: calc((100vw - 412px) / 2 - 10px);
         border: 10px solid #0F2E33; border-radius: 44px;
         overflow: hidden; background: #F2FAFA;
         box-shadow: 0 24px 60px rgba(15, 46, 51, 0.35);
