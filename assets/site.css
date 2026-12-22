@@ -21,10 +21,13 @@ header {
 header .wrap { display: flex; align-items: center; gap: 14px; }
 header img { width: 56px; height: 56px; border-radius: 12px; }
 header h1 { margin: 0; font-size: 1.5rem; }
-header p { margin: 0; color: #ffe2c7; font-size: .95rem; }
+header p { margin: 0; color: #fff; font-size: .95rem; }
 nav { background: #0f6866; padding: 8px 16px; }
 nav a { color: var(--cream); margin-inline-end: 18px; text-decoration: none; font-weight: 600; }
 nav a:hover, nav a:focus { text-decoration: underline; }
+nav .wrap { display: flex; flex-wrap: wrap; gap: 4px 0; }
+nav a { padding: 6px 0; }
+a:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
 .wrap { max-width: 820px; margin: 0 auto; }
 main { padding: 24px 16px 48px; }
 section { background: #fff; border-radius: 14px; padding: 20px 22px; margin-bottom: 22px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
