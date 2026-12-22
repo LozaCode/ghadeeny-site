@@ -1,0 +1,9701 @@
+{
+ "version": 1,
+ "recipes": [
+  {
+   "id": "koshari",
+   "name": {
+    "ar": "كشري",
+    "en": "Koshari"
+   },
+   "mealType": "lunch",
+   "protein": "legumes",
+   "minutes": 60,
+   "servings": 4,
+   "image": "assets/images/dishes/koshari.webp",
+   "tags": [
+    "vegetarian",
+    "street food",
+    "كشري"
+   ],
+   "groups": [
+    "riceAndPasta",
+    "streetFood",
+    "vegetarian"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "أرز",
+      "en": "Rice"
+     },
+     "quantity": 1.5,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "عدس بجبة",
+      "en": "Brown lentils"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "مكرونة صغيرة",
+      "en": "Small pasta"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "حمص مسلوق",
+      "en": "Cooked chickpeas"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onions"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "صلصة طماطم",
+      "en": "Tomato sauce"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 4,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "خل أبيض",
+      "en": "White vinegar"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "كمون",
+      "en": "Cumin"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت",
+      "en": "Oil"
+     },
+     "quantity": 0.5,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اسلق العدس في مية لحد ما يستوي ويفضل متماسك، وصفّيه.",
+      "en": "Boil the lentils until tender but still whole, then drain."
+     },
+     "timerMinutes": 20
+    },
+    {
+     "text": {
+      "ar": "قطّع البصل شرايح رفيعة وقلّبه في الزيت لحد ما يبقى دهبي ومقرمش. شيله وسيب الزيت.",
+      "en": "Slice the onions thin and fry them in the oil until crisp and golden. Lift them out and keep the oil."
+     },
+     "timerMinutes": 15
+    },
+    {
+     "text": {
+      "ar": "في نفس الزيت، قلّب الأرز دقيقة، ضيف العدس و٢ ونص كوب مية وملح، وسيبه على نار هادية.",
+      "en": "In the same oil, stir the rice for a minute, add the lentils, 2½ cups water and salt, and cook on low heat."
+     },
+     "timerMinutes": 20
+    },
+    {
+     "text": {
+      "ar": "اسلق المكرونة في مية بملح وصفّيها.",
+      "en": "Boil the pasta in salted water and drain."
+     },
+     "timerMinutes": 10
+    },
+    {
+     "text": {
+      "ar": "حمّر الثوم المفروم، ضيف الصلصة والكمون والخل وسيبها تتسبك.",
+      "en": "Fry the minced garlic, add the tomato sauce, cumin and vinegar, and let it thicken."
+     },
+     "timerMinutes": 10
+    },
+    {
+     "text": {
+      "ar": "رُص الأرز بالعدس، فوقه المكرونة والحمص، وبعدين الصلصة والبصل المقرمش.",
+      "en": "Layer the rice and lentils, then the pasta and chickpeas, and top with sauce and crispy onions."
+     }
+    }
+   ],
+   "imageCredit": "Photo: Dina Said, CC BY-SA 4.0, via Wikimedia Commons, resized, WebP",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Egyptian_Food.jpg",
+   "imageLicence": "https://creativecommons.org/licenses/by-sa/4.0",
+   "nutrition": {
+    "kcal": 910,
+    "protein": 26,
+    "carbs": 136,
+    "fat": 30,
+    "fibre": 13,
+    "satFat": 3,
+    "iron": 6.7,
+    "zinc": 3.8,
+    "magnesium": 101,
+    "potassium": 1056,
+    "top": {
+     "protein": 1,
+     "fibre": 1,
+     "satFat": 9,
+     "iron": 1,
+     "zinc": 1,
+     "magnesium": 1,
+     "potassium": 5
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "molokhia_chicken",
+   "name": {
+    "ar": "ملوخية بالفراخ",
+    "en": "Molokhia with chicken"
+   },
+   "mealType": "lunch",
+   "protein": "chicken",
+   "minutes": 75,
+   "servings": 4,
+   "image": "assets/images/dishes/molokhia_chicken.webp",
+   "tags": [
+    "ملوخية"
+   ],
+   "groups": [
+    "stews"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "فرخة مقطعة",
+      "en": "Chicken, cut in pieces"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     },
+     "buy": {
+      "step": 1,
+      "item": {
+       "ar": "فرخة",
+       "en": "chicken"
+      },
+      "items": {
+       "ar": "فراخ",
+       "en": "chickens"
+      }
+     }
+    },
+    {
+     "name": {
+      "ar": "ملوخية مفرومة",
+      "en": "Minced molokhia"
+     },
+     "quantity": 400,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 8,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "كزبرة ناشفة",
+      "en": "Ground coriander"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "سمنة",
+      "en": "Ghee"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onion"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "حبهان وورق لورا",
+      "en": "Cardamom and bay leaves"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اسلق الفرخة في مية مع البصل والحبهان وورق اللورا لحد ما تستوي، وشيل الريم.",
+      "en": "Simmer the chicken with the onion, cardamom and bay leaves until cooked, skimming the foam."
+     },
+     "timerMinutes": 40
+    },
+    {
+     "text": {
+      "ar": "صفّي الشوربة وسيب حوالي ٤ أكواب على النار.",
+      "en": "Strain the broth and keep about 4 cups on the heat."
+     }
+    },
+    {
+     "text": {
+      "ar": "لما الشوربة تغلي ضيف الملوخية وقلّب. متغطيهاش.",
+      "en": "When the broth boils, stir in the molokhia. Leave it uncovered."
+     },
+     "timerMinutes": 5
+    },
+    {
+     "text": {
+      "ar": "حمّر الثوم المهروس مع الكزبرة في السمنة لحد ما يدهّب، وضيفه على الملوخية.",
+      "en": "Fry the crushed garlic with coriander in ghee until golden, then pour it into the molokhia."
+     }
+    },
+    {
+     "text": {
+      "ar": "حمّر قطع الفرخة في الفرن أو الطاسة، وقدّمها مع الملوخية والأرز.",
+      "en": "Brown the chicken pieces in the oven or a pan and serve with the molokhia and rice."
+     },
+     "timerMinutes": 15
+    }
+   ],
+   "imageCredit": "Photo: Yosi I, CC BY 2.5, via Wikimedia Commons, resized, WebP",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Molokheya_hi_res.JPG",
+   "imageLicence": "https://creativecommons.org/licenses/by/2.5",
+   "nutrition": {
+    "kcal": 600,
+    "protein": 48,
+    "carbs": 10,
+    "fat": 41,
+    "fibre": 3,
+    "satFat": 14,
+    "iron": 7.0,
+    "zinc": 3.9,
+    "magnesium": 114,
+    "potassium": 1054,
+    "top": {
+     "protein": 0,
+     "fibre": 1,
+     "satFat": 0,
+     "iron": 1,
+     "zinc": 0,
+     "magnesium": 1,
+     "potassium": 1
+    },
+    "satFatFromSkin": true
+   }
+  },
+  {
+   "id": "mahshi_mix",
+   "name": {
+    "ar": "محشي مشكل",
+    "en": "Mixed mahshi"
+   },
+   "mealType": "lunch",
+   "protein": "vegetables",
+   "minutes": 90,
+   "servings": 4,
+   "minServings": 4,
+   "image": "assets/images/dishes/mahshi_mix.webp",
+   "tags": [
+    "vegetarian",
+    "محشي"
+   ],
+   "groups": [
+    "mahshi",
+    "vegetarian"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "كوسة",
+      "en": "Zucchini"
+     },
+     "quantity": 6,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "فلفل رومي",
+      "en": "Bell peppers"
+     },
+     "quantity": 4,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ورق عنب أو كرنب",
+      "en": "Vine or cabbage leaves"
+     },
+     "quantity": 250,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     }
+    },
+    {
+     "name": {
+      "ar": "أرز مصري",
+      "en": "Egyptian rice"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "طماطم مبشورة",
+      "en": "Grated tomatoes"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل مفروم",
+      "en": "Chopped onion"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "شبت وبقدونس وكزبرة",
+      "en": "Dill, parsley and coriander"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "صلصة طماطم",
+      "en": "Tomato paste"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت",
+      "en": "Oil"
+     },
+     "quantity": 0.25,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل وبهارات",
+      "en": "Salt, pepper and spices"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "فرّغ الكوسة والفلفل، واسلق ورق العنب أو الكرنب دقيقتين علشان يطرى.",
+      "en": "Core the zucchini and peppers, and blanch the leaves for two minutes to soften."
+     },
+     "timerMinutes": 2
+    },
+    {
+     "text": {
+      "ar": "اخلط الأرز مع البصل والخضرة والطماطم والزيت والبهارات.",
+      "en": "Mix the rice with the onion, herbs, tomatoes, oil and spices."
+     }
+    },
+    {
+     "text": {
+      "ar": "احشي الخضار لحد تلاتة أرباعه بس، ولف الورق صوابع.",
+      "en": "Fill the vegetables only three quarters full and roll the leaves into fingers."
+     }
+    },
+    {
+     "text": {
+      "ar": "رصّه في حلة، وغطيه بمية مذوب فيها الصلصة والملح.",
+      "en": "Pack them in a pot and cover with water mixed with the tomato paste and salt."
+     }
+    },
+    {
+     "text": {
+      "ar": "سيبه يغلي، وبعدين وطّي النار وغطيه لحد ما الأرز يستوي.",
+      "en": "Bring to a boil, then lower the heat and cover until the rice is cooked."
+     },
+     "timerMinutes": 45
+    }
+   ],
+   "imageCredit": "Photo: E4024, CC BY-SA 4.0, via Wikimedia Commons, resized, WebP",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:A_serving_of_various_dolmas.jpg",
+   "imageLicence": "https://creativecommons.org/licenses/by-sa/4.0",
+   "nutrition": {
+    "kcal": 645,
+    "protein": 16,
+    "carbs": 113,
+    "fat": 17,
+    "fibre": 15,
+    "satFat": 2,
+    "iron": 4.9,
+    "zinc": 2.8,
+    "magnesium": 158,
+    "potassium": 1477,
+    "top": {
+     "protein": 3,
+     "fibre": 2,
+     "satFat": 8,
+     "iron": 2,
+     "zinc": 3,
+     "magnesium": 2,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "fattah",
+   "name": {
+    "ar": "فتة باللحمة",
+    "en": "Fattah with beef"
+   },
+   "mealType": "lunch",
+   "protein": "beef",
+   "minutes": 120,
+   "servings": 4,
+   "minServings": 2,
+   "image": "",
+   "tags": [
+    "عيد",
+    "beef"
+   ],
+   "groups": [
+    "riceAndPasta"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "لحمة كندوز",
+      "en": "Beef chunks"
+     },
+     "quantity": 750,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     },
+     "buy": {
+      "step": 250
+     }
+    },
+    {
+     "name": {
+      "ar": "أرز",
+      "en": "Rice"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "عيش بلدي",
+      "en": "Egyptian flatbread"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 8,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "خل أبيض",
+      "en": "White vinegar"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "صلصة طماطم",
+      "en": "Tomato sauce"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "سمنة",
+      "en": "Ghee"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل وحبهان",
+      "en": "Onion and cardamom"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اسلق اللحمة مع البصل والحبهان لحد ما تطرى، واحتفظ بالشوربة.",
+      "en": "Simmer the beef with onion and cardamom until tender, and keep the broth."
+     },
+     "timerMinutes": 90
+    },
+    {
+     "text": {
+      "ar": "حمّص العيش المقطع في الفرن أو في شوية سمنة.",
+      "en": "Toast the cut bread in the oven or in a little ghee."
+     },
+     "timerMinutes": 10
+    },
+    {
+     "text": {
+      "ar": "اطبخ الأرز بالسمنة والشوربة.",
+      "en": "Cook the rice with ghee and broth."
+     },
+     "timerMinutes": 20
+    },
+    {
+     "text": {
+      "ar": "حمّر الثوم في السمنة، ضيف الخل، وخد نصه للصلصة.",
+      "en": "Fry the garlic in ghee, add the vinegar, and use half of it for the tomato sauce."
+     }
+    },
+    {
+     "text": {
+      "ar": "رُص العيش، رشه بالشوربة والتقلية، فوقه الأرز والصلصة واللحمة.",
+      "en": "Layer the bread, wet it with broth and the garlic mix, then add the rice, sauce and beef."
+     }
+    }
+   ],
+   "nutrition": {
+    "kcal": 1135,
+    "protein": 51,
+    "carbs": 129,
+    "fat": 45,
+    "fibre": 7,
+    "satFat": 20,
+    "iron": 7.0,
+    "zinc": 11.0,
+    "magnesium": 124,
+    "potassium": 994,
+    "top": {
+     "protein": 0,
+     "fibre": 2,
+     "satFat": 0,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 2,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "sayadeya",
+   "name": {
+    "ar": "صيادية سمك",
+    "en": "Sayadeya fish and rice"
+   },
+   "mealType": "lunch",
+   "protein": "fish",
+   "minutes": 60,
+   "servings": 4,
+   "image": "assets/images/dishes/sayadeya.webp",
+   "tags": [
+    "seafood",
+    "سمك"
+   ],
+   "groups": [
+    "riceAndPasta",
+    "seafood"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "سمك بلطي أو بوري فيليه",
+      "en": "Tilapia or mullet fillets"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "كيلو",
+      "en": "kg"
+     },
+     "buy": {
+      "step": 0.25
+     }
+    },
+    {
+     "name": {
+      "ar": "أرز",
+      "en": "Rice"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onions"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "كمون",
+      "en": "Cumin"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "كركم",
+      "en": "Turmeric"
+     },
+     "quantity": 0.5,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ليمون",
+      "en": "Lemon"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت",
+      "en": "Oil"
+     },
+     "quantity": 0.5,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "تبّل السمك بالملح والكمون والليمون وسيبه ربع ساعة.",
+      "en": "Season the fish with salt, cumin and lemon and leave it for 15 minutes."
+     },
+     "timerMinutes": 15
+    },
+    {
+     "text": {
+      "ar": "حمّر البصل في الزيت لحد ما يغمق من غير ما يتحرق.",
+      "en": "Fry the onions in oil until deep brown but not burnt."
+     },
+     "timerMinutes": 15
+    },
+    {
+     "text": {
+      "ar": "اخلط نص البصل مع مية واغليه، وده المرقة الغامقة للأرز.",
+      "en": "Boil half the onions in water to make the dark broth for the rice."
+     },
+     "timerMinutes": 10
+    },
+    {
+     "text": {
+      "ar": "اطبخ الأرز في المرقة مع الكركم والكمون.",
+      "en": "Cook the rice in that broth with turmeric and cumin."
+     },
+     "timerMinutes": 20
+    },
+    {
+     "text": {
+      "ar": "حمّر السمك أو اشويه، وقدّمه على الأرز وفوقه باقي البصل.",
+      "en": "Fry or grill the fish and serve it on the rice, topped with the rest of the onions."
+     },
+     "timerMinutes": 10
+    }
+   ],
+   "imageCredit": "Photo: young shanahan, CC BY 2.0, via Wikimedia Commons, resized, WebP",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Fish_Sayadieh.jpg",
+   "imageLicence": "https://creativecommons.org/licenses/by/2.0",
+   "nutrition": {
+    "kcal": 875,
+    "protein": 58,
+    "carbs": 87,
+    "fat": 32,
+    "fibre": 3,
+    "satFat": 4,
+    "iron": 2.4,
+    "zinc": 2.1,
+    "magnesium": 99,
+    "potassium": 959,
+    "top": {
+     "protein": 0,
+     "fibre": 2,
+     "satFat": 6,
+     "iron": 0,
+     "zinc": 1,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "bamya_beef",
+   "name": {
+    "ar": "بامية باللحمة",
+    "en": "Okra stew with beef"
+   },
+   "mealType": "lunch",
+   "protein": "beef",
+   "minutes": 90,
+   "servings": 4,
+   "image": "assets/images/dishes/bamya_beef.webp",
+   "tags": [
+    "طاجن",
+    "stew"
+   ],
+   "groups": [
+    "stews"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "لحمة مكعبات",
+      "en": "Beef cubes"
+     },
+     "quantity": 500,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     },
+     "buy": {
+      "step": 250
+     }
+    },
+    {
+     "name": {
+      "ar": "بامية",
+      "en": "Okra"
+     },
+     "quantity": 500,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     }
+    },
+    {
+     "name": {
+      "ar": "صلصة طماطم",
+      "en": "Tomato sauce"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onion"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 5,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "كزبرة ناشفة",
+      "en": "Ground coriander"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "سمنة",
+      "en": "Ghee"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اسلق اللحمة مع البصل لحد ما تقرب تستوي.",
+      "en": "Simmer the beef with the onion until almost tender."
+     },
+     "timerMinutes": 60
+    },
+    {
+     "text": {
+      "ar": "حمّر الثوم والكزبرة في السمنة وضيف الصلصة.",
+      "en": "Fry the garlic and coriander in ghee and add the tomato sauce."
+     },
+     "timerMinutes": 5
+    },
+    {
+     "text": {
+      "ar": "ضيف اللحمة وكوبين من الشوربة والبامية.",
+      "en": "Add the beef, two cups of broth and the okra."
+     }
+    },
+    {
+     "text": {
+      "ar": "سيبها على نار هادية لحد ما البامية تستوي والصلصة تتقل، أو حطها في طاجن في الفرن.",
+      "en": "Cook on low heat until the okra is soft and the sauce thickens, or bake it in a clay pot."
+     },
+     "timerMinutes": 25
+    }
+   ],
+   "imageCredit": "Photo: Tamorlan, CC BY-SA 3.0, via Wikimedia Commons, resized, WebP",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Bamia-Ocras_tomate.JPG",
+   "imageLicence": "https://creativecommons.org/licenses/by-sa/3.0",
+   "nutrition": {
+    "kcal": 450,
+    "protein": 28,
+    "carbs": 20,
+    "fat": 29,
+    "fibre": 6,
+    "satFat": 13,
+    "iron": 4.2,
+    "zinc": 6.8,
+    "magnesium": 117,
+    "potassium": 1156,
+    "top": {
+     "protein": 0,
+     "fibre": 1,
+     "satFat": 0,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 1,
+     "potassium": 1
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "chicken_potato_tray",
+   "name": {
+    "ar": "صينية فراخ بالبطاطس",
+    "en": "Oven chicken with potatoes"
+   },
+   "mealType": "lunch",
+   "protein": "chicken",
+   "minutes": 90,
+   "servings": 4,
+   "image": "assets/images/dishes/chicken_potato_tray.webp",
+   "tags": [
+    "فرن",
+    "oven",
+    "فراخ"
+   ],
+   "groups": [
+    "oven"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "فراخ مقطعة أرباع",
+      "en": "Chicken, cut in quarters"
+     },
+     "quantity": 1.2,
+     "unit": {
+      "ar": "كيلو",
+      "en": "kg"
+     },
+     "buy": {
+      "step": 1.2,
+      "item": {
+       "ar": "فرخة",
+       "en": "chicken"
+      },
+      "items": {
+       "ar": "فراخ",
+       "en": "chickens"
+      }
+     }
+    },
+    {
+     "name": {
+      "ar": "بطاطس",
+      "en": "Potatoes"
+     },
+     "quantity": 4,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onions"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "طماطم",
+      "en": "Tomatoes"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "فلفل ألوان",
+      "en": "Bell peppers"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 5,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "صلصة طماطم",
+      "en": "Tomato paste"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت",
+      "en": "Oil"
+     },
+     "quantity": 4,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "بهارات فراخ",
+      "en": "Chicken spice mix"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "تبّل الفراخ بالثوم المهروس والبهارات والملح والزيت، وسيبها نص ساعة.",
+      "en": "Rub the chicken with crushed garlic, spices, salt and oil, and leave it for half an hour."
+     },
+     "timerMinutes": 30
+    },
+    {
+     "text": {
+      "ar": "قطّع البطاطس والبصل والطماطم والفلفل حلقات، وافرشهم في صينية.",
+      "en": "Slice the potatoes, onions, tomatoes and peppers into rounds and spread them in a tray."
+     }
+    },
+    {
+     "text": {
+      "ar": "دوّب الصلصة في كوب مية سخنة بملح، وصبّها على الخضار، ورُص الفراخ فوقها.",
+      "en": "Mix the tomato paste into a cup of hot water with salt, pour it over the vegetables and lay the chicken on top."
+     }
+    },
+    {
+     "text": {
+      "ar": "غطّي الصينية بورق ألومنيوم ودخّلها فرن ٢٠٠ درجة.",
+      "en": "Cover the tray with foil and bake at 200 °C."
+     },
+     "timerMinutes": 40
+    },
+    {
+     "text": {
+      "ar": "شيل الورق وسيبها لحد ما الوش يحمر والبطاطس تستوي.",
+      "en": "Remove the foil and bake until the top browns and the potatoes are soft."
+     },
+     "timerMinutes": 20
+    }
+   ],
+   "imageCredit": "Photo: Michael J. Bennett, CC BY-SA 3.0, via Wikimedia Commons, resized, WebP",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Roasted_Chicken,_Butterflied,_on_Potatoes,_Baking_Pan_01.jpg",
+   "imageLicence": "https://creativecommons.org/licenses/by-sa/3.0",
+   "nutrition": {
+    "kcal": 750,
+    "protein": 45,
+    "carbs": 40,
+    "fat": 46,
+    "fibre": 6,
+    "satFat": 11,
+    "iron": 4.0,
+    "zinc": 3.6,
+    "magnesium": 102,
+    "potassium": 1523,
+    "top": {
+     "protein": 0,
+     "fibre": 1,
+     "satFat": 0,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 1
+    },
+    "satFatFromSkin": true
+   }
+  },
+  {
+   "id": "chicken_pane",
+   "name": {
+    "ar": "فراخ بانيه",
+    "en": "Breaded chicken cutlets"
+   },
+   "mealType": "lunch",
+   "protein": "chicken",
+   "minutes": 40,
+   "servings": 4,
+   "image": "assets/images/dishes/chicken_pane.webp",
+   "tags": [
+    "مقلي",
+    "fried",
+    "أطفال",
+    "kids"
+   ],
+   "groups": [
+    "fried"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "صدور فراخ",
+      "en": "Chicken breasts"
+     },
+     "quantity": 750,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     },
+     "buy": {
+      "step": 250
+     }
+    },
+    {
+     "name": {
+      "ar": "بيض",
+      "en": "Eggs"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "بقسماط مطحون",
+      "en": "Breadcrumbs"
+     },
+     "quantity": 1.5,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "دقيق",
+      "en": "Flour"
+     },
+     "quantity": 0.5,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "ليمون",
+      "en": "Lemon"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت للقلي",
+      "en": "Oil for frying"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "افتح الصدور شرايح رفيعة واخبطها بخفة لحد ما تبقى سُمك واحد.",
+      "en": "Slice the breasts into thin cutlets and pound them lightly to an even thickness."
+     }
+    },
+    {
+     "text": {
+      "ar": "تبّلها بالثوم والليمون والملح والفلفل، وسيبها ربع ساعة.",
+      "en": "Season with garlic, lemon, salt and pepper and leave for 15 minutes."
+     },
+     "timerMinutes": 15
+    },
+    {
+     "text": {
+      "ar": "غمّس كل شريحة في الدقيق، بعدين البيض المخفوق، بعدين البقسماط.",
+      "en": "Coat each cutlet in flour, then beaten egg, then breadcrumbs."
+     }
+    },
+    {
+     "text": {
+      "ar": "اقليها في زيت سخن على نار متوسطة لحد ما تحمر من الناحيتين.",
+      "en": "Fry in hot oil over medium heat until golden on both sides."
+     },
+     "timerMinutes": 8
+    },
+    {
+     "text": {
+      "ar": "صفّيها على ورق مطبخ وقدّمها مع أرز أو بطاطس وسلطة.",
+      "en": "Drain on kitchen paper and serve with rice or fries and salad."
+     }
+    }
+   ],
+   "imageCredit": "Photo: HutheMeow, CC BY-SA 4.0, via Wikimedia Commons, resized, WebP",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Chicken_schnitzel_6.jpg",
+   "imageLicence": "https://creativecommons.org/licenses/by-sa/4.0",
+   "nutrition": {
+    "kcal": 600,
+    "protein": 53,
+    "carbs": 43,
+    "fat": 23,
+    "fibre": 2,
+    "satFat": 4,
+    "iron": 3.3,
+    "zinc": 2.3,
+    "magnesium": 77,
+    "potassium": 774,
+    "top": {
+     "protein": 0,
+     "fibre": 2,
+     "satFat": 6,
+     "iron": 2,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "grilled_chicken",
+   "name": {
+    "ar": "فراخ مشوية",
+    "en": "Grilled spiced chicken"
+   },
+   "mealType": "lunch",
+   "protein": "chicken",
+   "minutes": 105,
+   "servings": 4,
+   "image": "assets/images/dishes/grilled_chicken.webp",
+   "tags": [
+    "مشوي",
+    "grill",
+    "فراخ"
+   ],
+   "groups": [
+    "grills"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "فرخة مفتوحة نصين",
+      "en": "Whole chicken, halved"
+     },
+     "quantity": 1.4,
+     "unit": {
+      "ar": "كيلو",
+      "en": "kg"
+     },
+     "buy": {
+      "step": 1.4,
+      "item": {
+       "ar": "فرخة",
+       "en": "chicken"
+      },
+      "items": {
+       "ar": "فراخ",
+       "en": "chickens"
+      }
+     }
+    },
+    {
+     "name": {
+      "ar": "زبادي",
+      "en": "Plain yoghurt"
+     },
+     "quantity": 0.5,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "ليمون",
+      "en": "Lemons"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 6,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "بابريكا",
+      "en": "Paprika"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "كمون",
+      "en": "Cumin"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت",
+      "en": "Oil"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اخلط الزبادي والليمون والثوم والبهارات والزيت والملح.",
+      "en": "Mix the yoghurt, lemon juice, garlic, spices, oil and salt."
+     }
+    },
+    {
+     "text": {
+      "ar": "اعمل شقوق في الفراخ وتبّلها بالخلطة، وسيبها في التلاجة ساعة على الأقل.",
+      "en": "Score the chicken, coat it in the marinade and chill for at least an hour."
+     },
+     "timerMinutes": 60
+    },
+    {
+     "text": {
+      "ar": "اشويها على الفحم أو تحت شواية الفرن، وقلّبها كل شوية.",
+      "en": "Grill over charcoal or under the oven grill, turning now and then."
+     },
+     "timerMinutes": 45
+    },
+    {
+     "text": {
+      "ar": "اتأكد إن العصارة شفافة عند العضمة، وقدّمها مع عيش وطحينة وسلطة.",
+      "en": "Check the juices run clear at the bone, then serve with bread, tahini and salad."
+     }
+    }
+   ],
+   "imageCredit": "Photo: Sowmiyamuruganmba, CC0, via Wikimedia Commons, resized, WebP",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Chicken_grill.jpg",
+   "imageLicence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "nutrition": {
+    "kcal": 645,
+    "protein": 47,
+    "carbs": 4,
+    "fat": 48,
+    "fibre": 0,
+    "satFat": 12,
+    "iron": 2.3,
+    "zinc": 3.4,
+    "magnesium": 55,
+    "potassium": 544,
+    "top": {
+     "protein": 0,
+     "fibre": 3,
+     "satFat": 0,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": true
+   }
+  },
+  {
+   "id": "chicken_shawarma",
+   "name": {
+    "ar": "شاورما فراخ بيتي",
+    "en": "Home-style chicken shawarma"
+   },
+   "mealType": "lunch",
+   "protein": "chicken",
+   "minutes": 50,
+   "servings": 4,
+   "image": "assets/images/dishes/chicken_shawarma.webp",
+   "tags": [
+    "شاورما",
+    "sandwich",
+    "سريع"
+   ],
+   "groups": [
+    "grills",
+    "streetFood"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "صدور أو أوراك فراخ",
+      "en": "Chicken breasts or thighs"
+     },
+     "quantity": 750,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     },
+     "buy": {
+      "step": 250
+     }
+    },
+    {
+     "name": {
+      "ar": "زبادي",
+      "en": "Plain yoghurt"
+     },
+     "quantity": 0.5,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "خل أبيض",
+      "en": "White vinegar"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "بهارات شاورما",
+      "en": "Shawarma spice mix"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 4,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onion"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "عيش شامي",
+      "en": "Pita bread"
+     },
+     "quantity": 6,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "طحينة",
+      "en": "Tahini"
+     },
+     "quantity": 0.5,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "قطّع الفراخ شرايح رفيعة.",
+      "en": "Cut the chicken into thin strips."
+     }
+    },
+    {
+     "text": {
+      "ar": "تبّلها بالزبادي والخل والبهارات والثوم والملح، وسيبها في التلاجة.",
+      "en": "Marinate with yoghurt, vinegar, spices, garlic and salt in the fridge."
+     },
+     "timerMinutes": 30
+    },
+    {
+     "text": {
+      "ar": "شوّح البصل الشرايح في طاسة سخنة، وضيف الفراخ لحد ما تستوي وتحمر الأطراف.",
+      "en": "Sauté the sliced onion in a hot pan, add the chicken and cook until done with browned edges."
+     },
+     "timerMinutes": 15
+    },
+    {
+     "text": {
+      "ar": "افرد الطحينة على العيش، حط الفراخ ولفّها، وحمّصها دقيقة.",
+      "en": "Spread tahini on the bread, add the chicken, roll up and toast for a minute."
+     }
+    }
+   ],
+   "imageCredit": "Photo: Andy Li, CC0, via Wikimedia Commons, resized, WebP",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Handmade_Chicken_Shawarma_Wrap_-_Lavash.jpg",
+   "imageLicence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "nutrition": {
+    "kcal": 685,
+    "protein": 55,
+    "carbs": 61,
+    "fat": 24,
+    "fibre": 5,
+    "satFat": 5,
+    "iron": 5.7,
+    "zinc": 5.3,
+    "magnesium": 106,
+    "potassium": 761,
+    "top": {
+     "protein": 0,
+     "fibre": 7,
+     "satFat": 7,
+     "iron": 7,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "shish_tawook",
+   "name": {
+    "ar": "شيش طاووق",
+    "en": "Shish tawook skewers"
+   },
+   "mealType": "lunch",
+   "protein": "chicken",
+   "minutes": 45,
+   "servings": 4,
+   "image": "assets/images/dishes/shish_tawook.webp",
+   "tags": [
+    "مشوي",
+    "grill"
+   ],
+   "groups": [
+    "grills"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "صدور فراخ مكعبات",
+      "en": "Chicken breast cubes"
+     },
+     "quantity": 750,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     },
+     "buy": {
+      "step": 250
+     }
+    },
+    {
+     "name": {
+      "ar": "زبادي",
+      "en": "Plain yoghurt"
+     },
+     "quantity": 0.5,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "صلصة طماطم",
+      "en": "Tomato paste"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ليمون",
+      "en": "Lemon"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 4,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "فلفل ألوان",
+      "en": "Bell peppers"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onion"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت",
+      "en": "Oil"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اخلط الزبادي والصلصة والليمون والثوم والزيت والملح، وتبّل الفراخ.",
+      "en": "Mix yoghurt, tomato paste, lemon, garlic, oil and salt, and coat the chicken."
+     },
+     "timerMinutes": 30
+    },
+    {
+     "text": {
+      "ar": "قطّع الفلفل والبصل مربعات.",
+      "en": "Cut the peppers and onion into squares."
+     }
+    },
+    {
+     "text": {
+      "ar": "اشبك الفراخ في أسياخ بالتبادل مع الخضار.",
+      "en": "Thread the chicken onto skewers, alternating with the vegetables."
+     }
+    },
+    {
+     "text": {
+      "ar": "اشويها على نار عالية وقلّبها لحد ما تستوي.",
+      "en": "Grill on high heat, turning, until cooked through."
+     },
+     "timerMinutes": 15
+    },
+    {
+     "text": {
+      "ar": "قدّمها مع أرز أو عيش وتومية.",
+      "en": "Serve with rice or bread and garlic sauce."
+     }
+    }
+   ],
+   "imageCredit": "Photo: E4024, CC BY-SA 4.0, via Wikimedia Commons, resized, WebP",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Tavuk_shish.jpg",
+   "imageLicence": "https://creativecommons.org/licenses/by-sa/4.0",
+   "nutrition": {
+    "kcal": 335,
+    "protein": 44,
+    "carbs": 9,
+    "fat": 13,
+    "fibre": 2,
+    "satFat": 2,
+    "iron": 1.1,
+    "zinc": 1.6,
+    "magnesium": 67,
+    "potassium": 860,
+    "top": {
+     "protein": 0,
+     "fibre": 5,
+     "satFat": 0,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "fried_chicken_vermicelli_rice",
+   "name": {
+    "ar": "فراخ محمّرة ورز بالشعرية",
+    "en": "Browned chicken with vermicelli rice"
+   },
+   "mealType": "lunch",
+   "protein": "chicken",
+   "minutes": 80,
+   "servings": 4,
+   "image": "assets/images/dishes/fried_chicken_vermicelli_rice.webp",
+   "tags": [
+    "أكل بيت",
+    "classic",
+    "رز"
+   ],
+   "groups": [
+    "riceAndPasta"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "فرخة مقطعة",
+      "en": "Chicken, cut up"
+     },
+     "quantity": 1.2,
+     "unit": {
+      "ar": "كيلو",
+      "en": "kg"
+     },
+     "buy": {
+      "step": 1.2,
+      "item": {
+       "ar": "فرخة",
+       "en": "chicken"
+      },
+      "items": {
+       "ar": "فراخ",
+       "en": "chickens"
+      }
+     }
+    },
+    {
+     "name": {
+      "ar": "أرز مصري",
+      "en": "Egyptian rice"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "شعرية",
+      "en": "Vermicelli"
+     },
+     "quantity": 0.5,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onion"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "حبهان وورق لورا",
+      "en": "Cardamom and bay leaves"
+     }
+    },
+    {
+     "name": {
+      "ar": "سمنة",
+      "en": "Ghee"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت",
+      "en": "Oil"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اسلق الفراخ في مية مع البصل والحبهان واللورا والملح، وشيل الريم.",
+      "en": "Simmer the chicken in water with onion, cardamom, bay leaves and salt, skimming the foam."
+     },
+     "timerMinutes": 40
+    },
+    {
+     "text": {
+      "ar": "اغسل الأرز وانقعه ربع ساعة.",
+      "en": "Rinse the rice and soak it for 15 minutes."
+     },
+     "timerMinutes": 15
+    },
+    {
+     "text": {
+      "ar": "حمّر الشعرية في السمنة لحد ما تبقى دهبي، ضيف الأرز وقلّب.",
+      "en": "Brown the vermicelli in ghee until golden, then stir in the rice."
+     }
+    },
+    {
+     "text": {
+      "ar": "ضيف ٣ كوب من شوربة الفراخ والملح، وسيبه على نار هادية.",
+      "en": "Add 3 cups of the chicken broth and salt, and cook on low heat."
+     },
+     "timerMinutes": 20
+    },
+    {
+     "text": {
+      "ar": "نشّف الفراخ وحمّرها في الزيت لحد ما الجلد يقرمش.",
+      "en": "Pat the chicken dry and fry it in oil until the skin is crisp."
+     },
+     "timerMinutes": 10
+    }
+   ],
+   "imageCredit": "Photo: austinevan, CC BY 2.0, via Flickr, resized, WebP",
+   "imageSource": "https://www.flickr.com/photos/19762676@N00/5529999374",
+   "imageLicence": "https://creativecommons.org/licenses/by/2.0/",
+   "nutrition": {
+    "kcal": 1025,
+    "protein": 47,
+    "carbs": 88,
+    "fat": 52,
+    "fibre": 2,
+    "satFat": 16,
+    "iron": 2.9,
+    "zinc": 4.0,
+    "magnesium": 72,
+    "potassium": 533,
+    "top": {
+     "protein": 0,
+     "fibre": 1,
+     "satFat": 0,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": true
+   }
+  },
+  {
+   "id": "hamam_mahshi",
+   "name": {
+    "ar": "حمام محشي فريك",
+    "en": "Pigeon stuffed with freekeh"
+   },
+   "mealType": "lunch",
+   "protein": "chicken",
+   "minutes": 120,
+   "servings": 4,
+   "image": "assets/images/dishes/hamam_mahshi.webp",
+   "tags": [
+    "عزومة",
+    "feast",
+    "حمام"
+   ],
+   "groups": [
+    "mahshi"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "حمام منظّف",
+      "en": "Pigeons, cleaned"
+     },
+     "quantity": 4,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     },
+     "buy": {
+      "step": 1,
+      "item": {
+       "ar": "حمامة",
+       "en": "pigeon"
+      },
+      "items": {
+       "ar": "حمام",
+       "en": "pigeons"
+      }
+     }
+    },
+    {
+     "name": {
+      "ar": "فريك",
+      "en": "Freekeh"
+     },
+     "quantity": 1.5,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل مفروم",
+      "en": "Onion, chopped"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "سمنة",
+      "en": "Ghee"
+     },
+     "quantity": 4,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "كبد وقوانص الحمام",
+      "en": "Pigeon livers and gizzards"
+     }
+    },
+    {
+     "name": {
+      "ar": "حبهان وقرفة",
+      "en": "Cardamom and cinnamon"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اغسل الفريك كويس وانقعه نص ساعة.",
+      "en": "Wash the freekeh well and soak for half an hour."
+     },
+     "timerMinutes": 30
+    },
+    {
+     "text": {
+      "ar": "شوّح البصل والكبد والقوانص المفرومة في السمنة، ضيف الفريك والملح والبهارات وكوب مية، وسيبه يشرب نصّه.",
+      "en": "Fry the onion and chopped livers and gizzards in ghee, add the freekeh, salt, spices and a cup of water, and cook until half done."
+     },
+     "timerMinutes": 10
+    },
+    {
+     "text": {
+      "ar": "احشي الحمام بالفريك من غير ما تملاه على الآخر، وخيّط الفتحة أو اقفلها بخلة.",
+      "en": "Stuff the pigeons loosely and close the opening with thread or a toothpick."
+     }
+    },
+    {
+     "text": {
+      "ar": "اسلق الحمام في مية بالحبهان والملح على نار هادية.",
+      "en": "Simmer the pigeons in water with cardamom and salt on low heat."
+     },
+     "timerMinutes": 40
+    },
+    {
+     "text": {
+      "ar": "حمّره في السمنة أو في الفرن لحد ما يبقى دهبي.",
+      "en": "Brown in ghee or in the oven until golden."
+     },
+     "timerMinutes": 15
+    }
+   ],
+   "imageCredit": "Photo: Dede Elfeky, CC BY-SA 4.0, via Wikimedia Commons, resized, WebP",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:120820111243%D8%AA.jpg",
+   "imageLicence": "https://creativecommons.org/licenses/by-sa/4.0",
+   "nutrition": {
+    "kcal": 855,
+    "protein": 42,
+    "carbs": 45,
+    "fat": 57,
+    "fibre": 8,
+    "satFat": 23,
+    "iron": 8.5,
+    "zinc": 6.5,
+    "magnesium": 129,
+    "potassium": 658,
+    "top": {
+     "protein": 0,
+     "fibre": 1,
+     "satFat": 0,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 1,
+     "potassium": 0
+    },
+    "satFatFromSkin": true
+   }
+  },
+  {
+   "id": "roast_duck",
+   "name": {
+    "ar": "بط بالفرن",
+    "en": "Roast duck"
+   },
+   "mealType": "lunch",
+   "protein": "chicken",
+   "minutes": 150,
+   "servings": 6,
+   "minServings": 4,
+   "image": "assets/images/dishes/roast_duck.webp",
+   "tags": [
+    "عزومة",
+    "feast",
+    "بط"
+   ],
+   "groups": [
+    "oven"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "بطة",
+      "en": "Whole duck"
+     },
+     "quantity": 2.5,
+     "unit": {
+      "ar": "كيلو",
+      "en": "kg"
+     },
+     "buy": {
+      "step": 2.5,
+      "item": {
+       "ar": "بطة",
+       "en": "duck"
+      },
+      "items": {
+       "ar": "بط",
+       "en": "ducks"
+      }
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onions"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "برتقال",
+      "en": "Orange"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 6,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "حبهان ومستكة",
+      "en": "Cardamom and mastic"
+     }
+    },
+    {
+     "name": {
+      "ar": "ورق لورا",
+      "en": "Bay leaves"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "دقيق للتنضيف",
+      "en": "Flour for cleaning"
+     },
+     "quantity": 0.5,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "ليمون للتنضيف",
+      "en": "Lemon for cleaning"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اغسل البطة بالدقيق والليمون وشيل الريش الصغير.",
+      "en": "Clean the duck with flour and lemon, removing any small feathers."
+     }
+    },
+    {
+     "text": {
+      "ar": "اسلقها في مية مع البصل واللورا والحبهان والمستكة والملح لحد ما تطرى.",
+      "en": "Simmer it with onions, bay leaves, cardamom, mastic and salt until tender."
+     },
+     "timerMinutes": 75
+    },
+    {
+     "text": {
+      "ar": "ادهنها بالثوم المهروس وعصير البرتقال.",
+      "en": "Brush with crushed garlic and orange juice."
+     }
+    },
+    {
+     "text": {
+      "ar": "دخّلها فرن ٢٢٠ درجة لحد ما الجلد يحمر ويقرمش، وادهنها بالعصارة كل شوية.",
+      "en": "Roast at 220 °C until the skin is brown and crisp, basting now and then."
+     },
+     "timerMinutes": 40
+    },
+    {
+     "text": {
+      "ar": "استعمل الشوربة لأرز أو ملوخية جنبها.",
+      "en": "Use the broth for rice or molokhia on the side."
+     }
+    }
+   ],
+   "imageCredit": "Photo: Thomas Schubert, CC BY-SA 2.0, via Wikimedia Commons, resized, WebP",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Roast_duck,_2011.jpg",
+   "imageLicence": "https://creativecommons.org/licenses/by-sa/2.0",
+   "nutrition": {
+    "kcal": 955,
+    "protein": 27,
+    "carbs": 7,
+    "fat": 90,
+    "fibre": 1,
+    "satFat": 30,
+    "iron": 5.6,
+    "zinc": 3.2,
+    "magnesium": 41,
+    "potassium": 584,
+    "top": {
+     "protein": 0,
+     "fibre": 1,
+     "satFat": 0,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": true
+   }
+  },
+  {
+   "id": "white_sauce_chicken_pasta",
+   "name": {
+    "ar": "مكرونة وايت صوص بالفراخ",
+    "en": "Chicken pasta in white sauce"
+   },
+   "mealType": "lunch",
+   "protein": "chicken",
+   "minutes": 40,
+   "servings": 4,
+   "image": "assets/images/dishes/white_sauce_chicken_pasta.webp",
+   "tags": [
+    "مكرونة",
+    "pasta",
+    "سريع"
+   ],
+   "groups": [
+    "riceAndPasta"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "مكرونة قلم",
+      "en": "Penne pasta"
+     },
+     "quantity": 500,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     }
+    },
+    {
+     "name": {
+      "ar": "صدور فراخ",
+      "en": "Chicken breasts"
+     },
+     "quantity": 500,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     },
+     "buy": {
+      "step": 250
+     }
+    },
+    {
+     "name": {
+      "ar": "لبن",
+      "en": "Milk"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "دقيق",
+      "en": "Flour"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "زبدة",
+      "en": "Butter"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "مشروم",
+      "en": "Mushrooms"
+     },
+     "quantity": 200,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "جوزة الطيب",
+      "en": "Nutmeg"
+     },
+     "quantity": 0.25,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اسلق المكرونة في مية بملح لحد ما تبقى مستوية ومتماسكة.",
+      "en": "Boil the pasta in salted water until just tender."
+     },
+     "timerMinutes": 10
+    },
+    {
+     "text": {
+      "ar": "قطّع الفراخ مكعبات وشوّحها مع الثوم والمشروم لحد ما تستوي.",
+      "en": "Dice the chicken and sauté with garlic and mushrooms until cooked."
+     },
+     "timerMinutes": 10
+    },
+    {
+     "text": {
+      "ar": "دوّب الزبدة، قلّب فيها الدقيق دقيقة، وضيف اللبن بالتدريج وانت بتقلّب لحد ما يتقل.",
+      "en": "Melt the butter, stir in the flour for a minute, then whisk in the milk slowly until it thickens."
+     },
+     "timerMinutes": 7
+    },
+    {
+     "text": {
+      "ar": "تبّل الصوص بالملح والفلفل وجوزة الطيب، وضيف الفراخ والمكرونة وقلّب.",
+      "en": "Season the sauce with salt, pepper and nutmeg, then fold in the chicken and pasta."
+     }
+    }
+   ],
+   "imageCredit": "Photo: BrokenSphere, CC BY 3.0, via Wikimedia Commons, resized, WebP",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Lori%27s_Diner_chicken_fettucine_alfredo.JPG",
+   "imageLicence": "https://creativecommons.org/licenses/by/3.0",
+   "nutrition": {
+    "kcal": 835,
+    "protein": 53,
+    "carbs": 109,
+    "fat": 20,
+    "fibre": 5,
+    "satFat": 10,
+    "iron": 2.5,
+    "zinc": 3.6,
+    "magnesium": 126,
+    "potassium": 1115,
+    "top": {
+     "protein": 1,
+     "fibre": 0,
+     "satFat": 4,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 1
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "chicken_orzo_soup",
+   "name": {
+    "ar": "شوربة لسان عصفور بالفراخ",
+    "en": "Chicken and orzo soup"
+   },
+   "mealType": "lunch",
+   "protein": "chicken",
+   "minutes": 70,
+   "servings": 4,
+   "image": "assets/images/dishes/chicken_orzo_soup.webp",
+   "tags": [
+    "شوربة",
+    "soup",
+    "شتا"
+   ],
+   "groups": [
+    "soups"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "فراخ",
+      "en": "Chicken pieces"
+     },
+     "quantity": 750,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     },
+     "buy": {
+      "step": 250
+     }
+    },
+    {
+     "name": {
+      "ar": "لسان عصفور",
+      "en": "Orzo"
+     },
+     "quantity": 0.75,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onion"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "جزر",
+      "en": "Carrot"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "كرفس",
+      "en": "Celery stalk"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "سمنة",
+      "en": "Ghee"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ليمون",
+      "en": "Lemon"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اسلق الفراخ مع البصل والجزر والكرفس والملح، وشيل الريم.",
+      "en": "Simmer the chicken with onion, carrot, celery and salt, skimming the foam."
+     },
+     "timerMinutes": 45
+    },
+    {
+     "text": {
+      "ar": "صفّي الشوربة وفصّص الفراخ.",
+      "en": "Strain the broth and shred the chicken."
+     }
+    },
+    {
+     "text": {
+      "ar": "حمّر لسان العصفور في السمنة لحد ما يدهّب.",
+      "en": "Toast the orzo in ghee until golden."
+     },
+     "timerMinutes": 3
+    },
+    {
+     "text": {
+      "ar": "ضيفه على الشوربة وسيبه يستوي، ورجّع الفراخ.",
+      "en": "Add it to the broth and cook until soft, then return the chicken."
+     },
+     "timerMinutes": 12
+    },
+    {
+     "text": {
+      "ar": "قدّمها بعصرة ليمون.",
+      "en": "Serve with a squeeze of lemon."
+     }
+    }
+   ],
+   "imageCredit": "Photo: E4024, CC BY-SA 4.0, via Wikimedia Commons, resized, WebP",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:%C5%9Eehriye_soup_(with_chicken).jpg",
+   "imageLicence": "https://creativecommons.org/licenses/by-sa/4.0",
+   "nutrition": {
+    "kcal": 450,
+    "protein": 29,
+    "carbs": 28,
+    "fat": 24,
+    "fibre": 2,
+    "satFat": 8,
+    "iron": 1.7,
+    "zinc": 2.3,
+    "magnesium": 49,
+    "potassium": 437,
+    "top": {
+     "protein": 0,
+     "fibre": 1,
+     "satFat": 0,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": true
+   }
+  },
+  {
+   "id": "chicken_freekeh",
+   "name": {
+    "ar": "فريك بالفراخ",
+    "en": "Freekeh with chicken"
+   },
+   "mealType": "lunch",
+   "protein": "chicken",
+   "minutes": 90,
+   "servings": 4,
+   "image": "assets/images/dishes/chicken_freekeh.webp",
+   "tags": [
+    "فريك",
+    "freekeh"
+   ],
+   "groups": [
+    "riceAndPasta"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "فرخة مقطعة",
+      "en": "Chicken, cut up"
+     },
+     "quantity": 1.2,
+     "unit": {
+      "ar": "كيلو",
+      "en": "kg"
+     },
+     "buy": {
+      "step": 1.2,
+      "item": {
+       "ar": "فرخة",
+       "en": "chicken"
+      },
+      "items": {
+       "ar": "فراخ",
+       "en": "chickens"
+      }
+     }
+    },
+    {
+     "name": {
+      "ar": "فريك",
+      "en": "Freekeh"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onions"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "سمنة",
+      "en": "Ghee"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "حبهان وقرفة",
+      "en": "Cardamom and cinnamon"
+     }
+    },
+    {
+     "name": {
+      "ar": "مكسرات محمصة",
+      "en": "Toasted nuts"
+     },
+     "quantity": 0.25,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اسلق الفراخ مع بصلة والبهارات والملح، واحتفظ بالشوربة.",
+      "en": "Simmer the chicken with one onion, spices and salt, and keep the broth."
+     },
+     "timerMinutes": 40
+    },
+    {
+     "text": {
+      "ar": "اغسل الفريك وانقعه.",
+      "en": "Wash and soak the freekeh."
+     },
+     "timerMinutes": 20
+    },
+    {
+     "text": {
+      "ar": "شوّح البصلة التانية في السمنة، ضيف الفريك وقلّب، وبعدين ٤ كوب شوربة.",
+      "en": "Fry the second onion in ghee, stir in the freekeh, then add 4 cups of broth."
+     }
+    },
+    {
+     "text": {
+      "ar": "غطّيه وسيبه على نار هادية لحد ما يستوي.",
+      "en": "Cover and cook on low heat until tender."
+     },
+     "timerMinutes": 30
+    },
+    {
+     "text": {
+      "ar": "حمّر الفراخ في الفرن وقدّمها على الفريك بالمكسرات.",
+      "en": "Brown the chicken in the oven and serve on the freekeh with the nuts."
+     },
+     "timerMinutes": 15
+    }
+   ],
+   "imageCredit": "Photo: Saraabdallat, CC BY-SA 4.0, via Wikimedia Commons, resized, WebP",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:%D9%81%D8%B1%D9%8A%D9%83%D8%A9.jpg",
+   "imageLicence": "https://creativecommons.org/licenses/by-sa/4.0",
+   "nutrition": {
+    "kcal": 880,
+    "protein": 52,
+    "carbs": 64,
+    "fat": 48,
+    "fibre": 12,
+    "satFat": 16,
+    "iron": 5.1,
+    "zinc": 6.4,
+    "magnesium": 186,
+    "potassium": 887,
+    "top": {
+     "protein": 0,
+     "fibre": 1,
+     "satFat": 0,
+     "iron": 1,
+     "zinc": 1,
+     "magnesium": 1,
+     "potassium": 0
+    },
+    "satFatFromSkin": true
+   }
+  },
+  {
+   "id": "macarona_bechamel",
+   "name": {
+    "ar": "مكرونة بشاميل",
+    "en": "Macarona bechamel"
+   },
+   "mealType": "lunch",
+   "protein": "beef",
+   "minutes": 90,
+   "servings": 6,
+   "minServings": 4,
+   "image": "assets/images/dishes/macarona_bechamel.webp",
+   "tags": [
+    "فرن",
+    "oven",
+    "مكرونة",
+    "عزومة"
+   ],
+   "groups": [
+    "oven",
+    "riceAndPasta"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "مكرونة قلم",
+      "en": "Penne pasta"
+     },
+     "quantity": 500,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     }
+    },
+    {
+     "name": {
+      "ar": "لحمة مفرومة",
+      "en": "Minced beef"
+     },
+     "quantity": 500,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     },
+     "buy": {
+      "step": 250
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل مفروم",
+      "en": "Onion, chopped"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "صلصة طماطم",
+      "en": "Tomato paste"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "لبن",
+      "en": "Milk"
+     },
+     "quantity": 4,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "دقيق",
+      "en": "Flour"
+     },
+     "quantity": 5,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "زبدة",
+      "en": "Butter"
+     },
+     "quantity": 5,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "بيض",
+      "en": "Egg"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "جوزة الطيب",
+      "en": "Nutmeg"
+     },
+     "quantity": 0.25,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "شوّح البصل، ضيف اللحمة لحد ما تتغير لونها، وبعدين الصلصة والملح والفلفل، وسيبها تتسبك.",
+      "en": "Fry the onion, brown the beef, then add tomato paste, salt and pepper and cook until thick."
+     },
+     "timerMinutes": 20
+    },
+    {
+     "text": {
+      "ar": "اسلق المكرونة لحد ما تبقى نص سوا، وصفّيها.",
+      "en": "Boil the pasta until half done and drain."
+     },
+     "timerMinutes": 7
+    },
+    {
+     "text": {
+      "ar": "اعمل البشاميل: زبدة ودقيق دقيقة، وبعدين اللبن بالتدريج لحد ما يتقل، وتبّله بالملح وجوزة الطيب.",
+      "en": "Make the bechamel: cook butter and flour for a minute, whisk in the milk slowly until thick, and season with salt and nutmeg."
+     },
+     "timerMinutes": 10
+    },
+    {
+     "text": {
+      "ar": "اخلط نص المكرونة بشوية بشاميل والبيض، وافرشها في صينية، فوقها اللحمة، وبعدين باقي المكرونة.",
+      "en": "Mix half the pasta with some sauce and the egg, spread it in a tray, add the beef, then the rest of the pasta."
+     }
+    },
+    {
+     "text": {
+      "ar": "غطّيها بباقي البشاميل ودخّلها فرن ٢٠٠ درجة لحد ما الوش يحمر.",
+      "en": "Cover with the remaining sauce and bake at 200 °C until golden on top."
+     },
+     "timerMinutes": 30
+    }
+   ],
+   "imageCredit": "Photo: Zebi2424, CC0 1.0, via Wikimedia Commons, resized, WebP",
+   "imageSource": "https://commons.wikimedia.org/w/index.php?curid=172550252",
+   "imageLicence": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+   "nutrition": {
+    "kcal": 750,
+    "protein": 33,
+    "carbs": 78,
+    "fat": 34,
+    "fibre": 3,
+    "satFat": 16,
+    "iron": 3.2,
+    "zinc": 5.5,
+    "magnesium": 81,
+    "potassium": 728,
+    "top": {
+     "protein": 1,
+     "fibre": 0,
+     "satFat": 1,
+     "iron": 1,
+     "zinc": 1,
+     "magnesium": 0,
+     "potassium": 1
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "kofta_grilled",
+   "name": {
+    "ar": "كفتة مشوية",
+    "en": "Grilled kofta"
+   },
+   "mealType": "lunch",
+   "protein": "beef",
+   "minutes": 50,
+   "servings": 4,
+   "image": "assets/images/dishes/kofta_grilled.webp",
+   "tags": [
+    "مشوي",
+    "grill",
+    "كفتة"
+   ],
+   "groups": [
+    "grills"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "لحمة مفرومة",
+      "en": "Minced beef"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "كيلو",
+      "en": "kg"
+     },
+     "buy": {
+      "step": 0.25
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل مبشور",
+      "en": "Onion, grated"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "بقدونس",
+      "en": "Parsley"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حزمة",
+      "en": "bunch"
+     }
+    },
+    {
+     "name": {
+      "ar": "بهارات كفتة",
+      "en": "Kofta spice mix"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "بقسماط مطحون",
+      "en": "Breadcrumbs"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اعصر البصل المبشور من الميه، واخلطه مع اللحمة والبقدونس والبهارات والبقسماط والملح.",
+      "en": "Squeeze the water out of the grated onion and mix it with the beef, parsley, spices, breadcrumbs and salt."
+     }
+    },
+    {
+     "text": {
+      "ar": "اعجنها كويس وسيبها في التلاجة نص ساعة.",
+      "en": "Knead well and chill for half an hour."
+     },
+     "timerMinutes": 30
+    },
+    {
+     "text": {
+      "ar": "شكّلها أصابع على أسياخ.",
+      "en": "Shape into long fingers on skewers."
+     }
+    },
+    {
+     "text": {
+      "ar": "اشويها على نار عالية وقلّبها لحد ما تستوي.",
+      "en": "Grill on high heat, turning, until cooked."
+     },
+     "timerMinutes": 12
+    },
+    {
+     "text": {
+      "ar": "قدّمها مع عيش وطحينة وسلطة.",
+      "en": "Serve with bread, tahini and salad."
+     }
+    }
+   ],
+   "imageCredit": "Photo: jamesonf, CC BY 2.0, via Flickr, resized, WebP",
+   "imageSource": "https://www.flickr.com/photos/24314126@N05/5507962787",
+   "imageLicence": "https://creativecommons.org/licenses/by/2.0/",
+   "nutrition": {
+    "kcal": 665,
+    "protein": 44,
+    "carbs": 6,
+    "fat": 50,
+    "fibre": 1,
+    "satFat": 19,
+    "iron": 6.0,
+    "zinc": 10.7,
+    "magnesium": 54,
+    "potassium": 805,
+    "top": {
+     "protein": 0,
+     "fibre": 2,
+     "satFat": 0,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "dawood_basha",
+   "name": {
+    "ar": "كفتة داود باشا",
+    "en": "Daoud Basha meatballs"
+   },
+   "mealType": "lunch",
+   "protein": "beef",
+   "minutes": 60,
+   "servings": 4,
+   "image": "",
+   "tags": [
+    "كفتة",
+    "صلصة"
+   ],
+   "groups": [
+    "stews"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "لحمة مفرومة",
+      "en": "Minced beef"
+     },
+     "quantity": 750,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     },
+     "buy": {
+      "step": 250
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onions"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "طماطم مبشورة",
+      "en": "Grated tomatoes"
+     },
+     "quantity": 4,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "صلصة طماطم",
+      "en": "Tomato paste"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "بهارات كفتة",
+      "en": "Kofta spice mix"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت",
+      "en": "Oil"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اخلط اللحمة مع بصلة مبشورة والبهارات والملح، وشكّلها كور صغيرة.",
+      "en": "Mix the beef with one grated onion, spices and salt, and roll into small balls."
+     }
+    },
+    {
+     "text": {
+      "ar": "حمّر الكور في الزيت من كل الجهات وشيلها.",
+      "en": "Brown the balls in oil on all sides and set aside."
+     },
+     "timerMinutes": 8
+    },
+    {
+     "text": {
+      "ar": "في نفس الحلة شوّح البصلة التانية والثوم، ضيف الطماطم والصلصة وكوب مية.",
+      "en": "In the same pot fry the other onion and garlic, then add tomatoes, paste and a cup of water."
+     },
+     "timerMinutes": 5
+    },
+    {
+     "text": {
+      "ar": "رجّع الكفتة في الصلصة وسيبها على نار هادية لحد ما تتسبك.",
+      "en": "Return the meatballs to the sauce and simmer until thick."
+     },
+     "timerMinutes": 25
+    },
+    {
+     "text": {
+      "ar": "قدّمها مع أرز أبيض.",
+      "en": "Serve with white rice."
+     }
+    }
+   ],
+   "nutrition": {
+    "kcal": 615,
+    "protein": 34,
+    "carbs": 11,
+    "fat": 48,
+    "fibre": 3,
+    "satFat": 15,
+    "iron": 4.2,
+    "zinc": 8.2,
+    "magnesium": 53,
+    "potassium": 921,
+    "top": {
+     "protein": 0,
+     "fibre": 2,
+     "satFat": 0,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "hawawshi",
+   "name": {
+    "ar": "حواوشي",
+    "en": "Hawawshi"
+   },
+   "mealType": "lunch",
+   "protein": "beef",
+   "minutes": 45,
+   "servings": 4,
+   "image": "assets/images/dishes/hawawshi.webp",
+   "tags": [
+    "فرن",
+    "street food",
+    "سريع"
+   ],
+   "groups": [
+    "oven",
+    "streetFood"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "لحمة مفرومة",
+      "en": "Minced beef"
+     },
+     "quantity": 500,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     },
+     "buy": {
+      "step": 250
+     }
+    },
+    {
+     "name": {
+      "ar": "عيش بلدي",
+      "en": "Egyptian flatbread"
+     },
+     "quantity": 4,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل مفروم",
+      "en": "Onion, chopped"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "فلفل أخضر",
+      "en": "Green pepper"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "طماطم",
+      "en": "Tomato"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "بقدونس",
+      "en": "Parsley"
+     },
+     "quantity": 0.5,
+     "unit": {
+      "ar": "حزمة",
+      "en": "bunch"
+     }
+    },
+    {
+     "name": {
+      "ar": "بهارات حواوشي",
+      "en": "Hawawshi spice mix"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت أو سمنة",
+      "en": "Oil or ghee"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اخلط اللحمة مع البصل والفلفل والطماطم والبقدونس المفرومين والبهارات والملح.",
+      "en": "Mix the beef with chopped onion, pepper, tomato, parsley, spices and salt."
+     }
+    },
+    {
+     "text": {
+      "ar": "افتح كل رغيف من جنب وافرد جواه طبقة رفيعة من الخلطة.",
+      "en": "Open each loaf at the side and spread a thin layer of filling inside."
+     }
+    },
+    {
+     "text": {
+      "ar": "ادهن الوش بالزيت ورُص الأرغفة في صينية.",
+      "en": "Brush the outside with oil and lay the loaves on a tray."
+     }
+    },
+    {
+     "text": {
+      "ar": "دخّلها فرن ٢٢٠ درجة وقلّبها في النص لحد ما تقرمش واللحمة تستوي.",
+      "en": "Bake at 220 °C, turning halfway, until crisp and the meat is cooked."
+     },
+     "timerMinutes": 20
+    }
+   ],
+   "imageCredit": "Photo: Mkevy, CC BY-SA 4.0, via Wikimedia Commons, resized, WebP",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Egyptian_meatloaf_1.jpg",
+   "imageLicence": "https://creativecommons.org/licenses/by-sa/4.0",
+   "nutrition": {
+    "kcal": 665,
+    "protein": 32,
+    "carbs": 61,
+    "fat": 34,
+    "fibre": 8,
+    "satFat": 10,
+    "iron": 6.2,
+    "zinc": 7.0,
+    "magnesium": 103,
+    "potassium": 703,
+    "top": {
+     "protein": 0,
+     "fibre": 1,
+     "satFat": 0,
+     "iron": 1,
+     "zinc": 0,
+     "magnesium": 1,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "peas_carrots_beef",
+   "name": {
+    "ar": "بسلة بالجزر واللحمة",
+    "en": "Peas and carrots with beef"
+   },
+   "mealType": "lunch",
+   "protein": "beef",
+   "minutes": 90,
+   "servings": 4,
+   "image": "assets/images/dishes/peas_carrots_beef.webp",
+   "tags": [
+    "طبيخ",
+    "stew"
+   ],
+   "groups": [
+    "stews"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "لحمة مكعبات",
+      "en": "Beef cubes"
+     },
+     "quantity": 500,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     },
+     "buy": {
+      "step": 250
+     }
+    },
+    {
+     "name": {
+      "ar": "بسلة",
+      "en": "Peas"
+     },
+     "quantity": 500,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     }
+    },
+    {
+     "name": {
+      "ar": "جزر مكعبات",
+      "en": "Carrots, diced"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onion"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "صلصة طماطم",
+      "en": "Tomato sauce"
+     },
+     "quantity": 1.5,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "سمنة",
+      "en": "Ghee"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اسلق اللحمة مع البصل والملح لحد ما تطرى، واحتفظ بالشوربة.",
+      "en": "Simmer the beef with onion and salt until tender, keeping the broth."
+     },
+     "timerMinutes": 60
+    },
+    {
+     "text": {
+      "ar": "شوّح اللحمة في السمنة، ضيف البسلة والجزر وقلّب.",
+      "en": "Fry the beef in ghee, add the peas and carrots and stir."
+     },
+     "timerMinutes": 5
+    },
+    {
+     "text": {
+      "ar": "ضيف الصلصة وكوبين شوربة، وسيبها على نار هادية لحد ما الخضار تستوي.",
+      "en": "Add the tomato sauce and two cups of broth and simmer until the vegetables are soft."
+     },
+     "timerMinutes": 25
+    },
+    {
+     "text": {
+      "ar": "قدّمها مع أرز أبيض.",
+      "en": "Serve with white rice."
+     }
+    }
+   ],
+   "imageCredit": "Photo: E4024, CC BY-SA 4.0, via Wikimedia Commons, resized, WebP",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Etli_bezelye.jpg",
+   "imageLicence": "https://creativecommons.org/licenses/by-sa/4.0",
+   "nutrition": {
+    "kcal": 500,
+    "protein": 32,
+    "carbs": 27,
+    "fat": 30,
+    "fibre": 8,
+    "satFat": 13,
+    "iron": 5.0,
+    "zinc": 7.0,
+    "magnesium": 76,
+    "potassium": 955,
+    "top": {
+     "protein": 0,
+     "fibre": 1,
+     "satFat": 0,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 1,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "green_beans_beef",
+   "name": {
+    "ar": "فاصوليا خضرا باللحمة",
+    "en": "Green beans with beef"
+   },
+   "mealType": "lunch",
+   "protein": "beef",
+   "minutes": 90,
+   "servings": 4,
+   "image": "",
+   "tags": [
+    "طبيخ",
+    "stew"
+   ],
+   "groups": [
+    "stews"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "لحمة مكعبات",
+      "en": "Beef cubes"
+     },
+     "quantity": 500,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     },
+     "buy": {
+      "step": 250
+     }
+    },
+    {
+     "name": {
+      "ar": "فاصوليا خضرا",
+      "en": "Green beans"
+     },
+     "quantity": 750,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onion"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "صلصة طماطم",
+      "en": "Tomato sauce"
+     },
+     "quantity": 1.5,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "سمنة",
+      "en": "Ghee"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اسلق اللحمة مع البصل والملح لحد ما تطرى.",
+      "en": "Simmer the beef with onion and salt until tender."
+     },
+     "timerMinutes": 60
+    },
+    {
+     "text": {
+      "ar": "قطّع الفاصوليا حتت صغيرة بعد ما تشيل الخيط.",
+      "en": "String the beans and cut them into short pieces."
+     }
+    },
+    {
+     "text": {
+      "ar": "شوّح الثوم والفاصوليا في السمنة، ضيف اللحمة والصلصة وكوبين شوربة.",
+      "en": "Fry the garlic and beans in ghee, then add the beef, tomato sauce and two cups of broth."
+     }
+    },
+    {
+     "text": {
+      "ar": "سيبها على نار هادية لحد ما الفاصوليا تستوي والصلصة تتسبك.",
+      "en": "Simmer until the beans are soft and the sauce thickens."
+     },
+     "timerMinutes": 30
+    }
+   ],
+   "nutrition": {
+    "kcal": 455,
+    "protein": 29,
+    "carbs": 21,
+    "fat": 30,
+    "fibre": 7,
+    "satFat": 13,
+    "iron": 5.0,
+    "zinc": 6.4,
+    "magnesium": 88,
+    "potassium": 1080,
+    "top": {
+     "protein": 0,
+     "fibre": 1,
+     "satFat": 0,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 1,
+     "potassium": 1
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "potato_stew_beef",
+   "name": {
+    "ar": "طاجن بطاطس باللحمة",
+    "en": "Potato and beef tagine"
+   },
+   "mealType": "lunch",
+   "protein": "beef",
+   "minutes": 100,
+   "servings": 4,
+   "image": "",
+   "tags": [
+    "طاجن",
+    "stew",
+    "فرن"
+   ],
+   "groups": [
+    "stews",
+    "oven"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "لحمة مكعبات",
+      "en": "Beef cubes"
+     },
+     "quantity": 500,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     },
+     "buy": {
+      "step": 250
+     }
+    },
+    {
+     "name": {
+      "ar": "بطاطس مكعبات",
+      "en": "Potatoes, cubed"
+     },
+     "quantity": 5,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onions"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "صلصة طماطم",
+      "en": "Tomato sauce"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 4,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "فلفل أخضر",
+      "en": "Green pepper"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "سمنة",
+      "en": "Ghee"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اسلق اللحمة مع بصلة والملح لحد ما تطرى.",
+      "en": "Simmer the beef with one onion and salt until tender."
+     },
+     "timerMinutes": 60
+    },
+    {
+     "text": {
+      "ar": "شوّح البصلة التانية والثوم والفلفل في السمنة، ضيف الصلصة وكوب شوربة.",
+      "en": "Fry the other onion, garlic and pepper in ghee, then add the tomato sauce and a cup of broth."
+     }
+    },
+    {
+     "text": {
+      "ar": "حط البطاطس واللحمة في طاجن وصبّ عليهم الصلصة.",
+      "en": "Put the potatoes and beef in a clay pot and pour the sauce over."
+     }
+    },
+    {
+     "text": {
+      "ar": "دخّله فرن ٢٠٠ درجة لحد ما البطاطس تستوي والوش يحمر.",
+      "en": "Bake at 200 °C until the potatoes are soft and the top browns."
+     },
+     "timerMinutes": 40
+    }
+   ],
+   "nutrition": {
+    "kcal": 570,
+    "protein": 30,
+    "carbs": 47,
+    "fat": 29,
+    "fibre": 7,
+    "satFat": 13,
+    "iron": 5.1,
+    "zinc": 6.7,
+    "magnesium": 95,
+    "potassium": 1675,
+    "top": {
+     "protein": 0,
+     "fibre": 1,
+     "satFat": 0,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 1,
+     "potassium": 1
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "taro_beef",
+   "name": {
+    "ar": "قلقاس باللحمة",
+    "en": "Taro with chard and beef"
+   },
+   "mealType": "lunch",
+   "protein": "beef",
+   "minutes": 100,
+   "servings": 4,
+   "image": "",
+   "tags": [
+    "قلقاس",
+    "شتا",
+    "stew"
+   ],
+   "groups": [
+    "stews"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "لحمة مكعبات",
+      "en": "Beef cubes"
+     },
+     "quantity": 500,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     },
+     "buy": {
+      "step": 250
+     }
+    },
+    {
+     "name": {
+      "ar": "قلقاس",
+      "en": "Taro root"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "كيلو",
+      "en": "kg"
+     }
+    },
+    {
+     "name": {
+      "ar": "سلق",
+      "en": "Swiss chard"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حزمة",
+      "en": "bunch"
+     }
+    },
+    {
+     "name": {
+      "ar": "كزبرة خضرا",
+      "en": "Fresh coriander"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حزمة",
+      "en": "bunch"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 6,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "سمنة",
+      "en": "Ghee"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اسلق اللحمة مع الملح لحد ما تطرى، واحتفظ بالشوربة.",
+      "en": "Simmer the beef with salt until tender and keep the broth."
+     },
+     "timerMinutes": 60
+    },
+    {
+     "text": {
+      "ar": "قشّر القلقاس وقطّعه مكعبات، واغسله كويس لحد ما اللزوجة تروح، ونشّفه.",
+      "en": "Peel and dice the taro, rinse well to remove the slime, and dry it."
+     }
+    },
+    {
+     "text": {
+      "ar": "اخرط السلق والكزبرة واطحنهم مع الثوم، وشوّحهم في السمنة.",
+      "en": "Chop the chard and coriander, blend with garlic and fry in ghee."
+     },
+     "timerMinutes": 5
+    },
+    {
+     "text": {
+      "ar": "ضيف القلقاس واللحمة والشوربة، وسيبه على نار هادية لحد ما القلقاس يستوي.",
+      "en": "Add the taro, beef and broth and simmer until the taro is tender."
+     },
+     "timerMinutes": 30
+    }
+   ],
+   "nutrition": {
+    "kcal": 625,
+    "protein": 29,
+    "carbs": 61,
+    "fat": 30,
+    "fibre": 10,
+    "satFat": 13,
+    "iron": 4.9,
+    "zinc": 6.5,
+    "magnesium": 159,
+    "potassium": 1986,
+    "top": {
+     "protein": 0,
+     "fibre": 1,
+     "satFat": 0,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 1,
+     "potassium": 1
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "spinach_beef",
+   "name": {
+    "ar": "سبانخ باللحمة",
+    "en": "Spinach stew with beef"
+   },
+   "mealType": "lunch",
+   "protein": "beef",
+   "minutes": 90,
+   "servings": 4,
+   "image": "",
+   "tags": [
+    "طبيخ",
+    "stew"
+   ],
+   "groups": [
+    "stews"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "لحمة مكعبات",
+      "en": "Beef cubes"
+     },
+     "quantity": 500,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     },
+     "buy": {
+      "step": 250
+     }
+    },
+    {
+     "name": {
+      "ar": "سبانخ",
+      "en": "Spinach"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "كيلو",
+      "en": "kg"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onion"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 4,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "كزبرة خضرا",
+      "en": "Fresh coriander"
+     },
+     "quantity": 0.5,
+     "unit": {
+      "ar": "حزمة",
+      "en": "bunch"
+     }
+    },
+    {
+     "name": {
+      "ar": "صلصة طماطم",
+      "en": "Tomato sauce"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "سمنة",
+      "en": "Ghee"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اسلق اللحمة مع البصل والملح لحد ما تطرى.",
+      "en": "Simmer the beef with onion and salt until tender."
+     },
+     "timerMinutes": 60
+    },
+    {
+     "text": {
+      "ar": "اغسل السبانخ كويس واخرطها.",
+      "en": "Wash the spinach well and chop it."
+     }
+    },
+    {
+     "text": {
+      "ar": "شوّح الثوم والكزبرة في السمنة، ضيف السبانخ لحد ما تدبل.",
+      "en": "Fry the garlic and coriander in ghee, add the spinach and let it wilt."
+     },
+     "timerMinutes": 5
+    },
+    {
+     "text": {
+      "ar": "ضيف اللحمة والصلصة وكوب شوربة، وسيبها تتسبك.",
+      "en": "Add the beef, tomato sauce and a cup of broth and simmer until thick."
+     },
+     "timerMinutes": 20
+    }
+   ],
+   "nutrition": {
+    "kcal": 440,
+    "protein": 31,
+    "carbs": 15,
+    "fat": 30,
+    "fibre": 6,
+    "satFat": 13,
+    "iron": 8.7,
+    "zinc": 7.0,
+    "magnesium": 206,
+    "potassium": 1815,
+    "top": {
+     "protein": 0,
+     "fibre": 1,
+     "satFat": 0,
+     "iron": 1,
+     "zinc": 0,
+     "magnesium": 1,
+     "potassium": 1
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "orzo_tagine_beef",
+   "name": {
+    "ar": "طاجن لسان عصفور باللحمة",
+    "en": "Orzo tagine with beef"
+   },
+   "mealType": "lunch",
+   "protein": "beef",
+   "minutes": 100,
+   "servings": 4,
+   "image": "assets/images/dishes/orzo_tagine_beef.webp",
+   "tags": [
+    "طاجن",
+    "فرن"
+   ],
+   "groups": [
+    "stews",
+    "oven"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "لحمة مكعبات",
+      "en": "Beef cubes"
+     },
+     "quantity": 500,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     },
+     "buy": {
+      "step": 250
+     }
+    },
+    {
+     "name": {
+      "ar": "لسان عصفور",
+      "en": "Orzo"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onion"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "صلصة طماطم",
+      "en": "Tomato sauce"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "سمنة",
+      "en": "Ghee"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "حبهان وورق لورا",
+      "en": "Cardamom and bay leaves"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اسلق اللحمة مع البصل والحبهان واللورا والملح لحد ما تطرى.",
+      "en": "Simmer the beef with onion, cardamom, bay leaves and salt until tender."
+     },
+     "timerMinutes": 60
+    },
+    {
+     "text": {
+      "ar": "حمّر لسان العصفور في السمنة لحد ما يدهّب.",
+      "en": "Toast the orzo in ghee until golden."
+     },
+     "timerMinutes": 4
+    },
+    {
+     "text": {
+      "ar": "حطه في طاجن مع اللحمة والصلصة و٣ كوب شوربة.",
+      "en": "Put it in a clay pot with the beef, tomato sauce and 3 cups of broth."
+     }
+    },
+    {
+     "text": {
+      "ar": "دخّله فرن ١٨٠ درجة لحد ما يشرب الشوربة والوش يحمر.",
+      "en": "Bake at 180 °C until the liquid is absorbed and the top browns."
+     },
+     "timerMinutes": 35
+    }
+   ],
+   "imageCredit": "Photo: SteveNakatani, CC BY 2.0, via Flickr, resized, WebP",
+   "imageSource": "https://www.flickr.com/photos/42427670@N08/4625168189",
+   "imageLicence": "https://creativecommons.org/licenses/by/2.0/",
+   "nutrition": {
+    "kcal": 730,
+    "protein": 36,
+    "carbs": 69,
+    "fat": 34,
+    "fibre": 4,
+    "satFat": 15,
+    "iron": 3.8,
+    "zinc": 7.1,
+    "magnesium": 81,
+    "potassium": 775,
+    "top": {
+     "protein": 0,
+     "fibre": 1,
+     "satFat": 0,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 1,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "roqaq_beef",
+   "name": {
+    "ar": "رقاق باللحمة المفرومة",
+    "en": "Roqaq with minced beef"
+   },
+   "mealType": "lunch",
+   "protein": "beef",
+   "minutes": 75,
+   "servings": 6,
+   "minServings": 4,
+   "image": "",
+   "tags": [
+    "عيد",
+    "فرن",
+    "عزومة"
+   ],
+   "groups": [
+    "oven"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "رقاق",
+      "en": "Roqaq pastry sheets"
+     },
+     "quantity": 500,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     }
+    },
+    {
+     "name": {
+      "ar": "لحمة مفرومة",
+      "en": "Minced beef"
+     },
+     "quantity": 500,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     },
+     "buy": {
+      "step": 250
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل مفروم",
+      "en": "Onion, chopped"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "شوربة لحمة",
+      "en": "Beef broth"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "سمنة",
+      "en": "Ghee"
+     },
+     "quantity": 4,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "شوّح البصل واللحمة المفرومة بالملح والفلفل لحد ما تستوي.",
+      "en": "Fry the onion and beef with salt and pepper until cooked."
+     },
+     "timerMinutes": 15
+    },
+    {
+     "text": {
+      "ar": "ادهن الصينية بالسمنة وافرش نص الرقاق، ورشّه بالشوربة السخنة.",
+      "en": "Grease a tray with ghee, lay half the sheets and sprinkle them with hot broth."
+     }
+    },
+    {
+     "text": {
+      "ar": "افرد اللحمة، وغطّيها بباقي الرقاق، ورش باقي الشوربة.",
+      "en": "Spread the meat, cover with the remaining sheets and sprinkle the rest of the broth."
+     }
+    },
+    {
+     "text": {
+      "ar": "وزّع السمنة على الوش ودخّلها فرن ٢٠٠ درجة لحد ما تحمر.",
+      "en": "Dot ghee on top and bake at 200 °C until golden."
+     },
+     "timerMinutes": 25
+    }
+   ],
+   "nutrition": {
+    "kcal": 560,
+    "protein": 23,
+    "carbs": 47,
+    "fat": 30,
+    "fibre": 2,
+    "satFat": 13,
+    "iron": 4.7,
+    "zinc": 4.1,
+    "magnesium": 37,
+    "potassium": 536,
+    "top": {
+     "protein": 1,
+     "fibre": 0,
+     "satFat": 1,
+     "iron": 0,
+     "zinc": 1,
+     "magnesium": 1,
+     "potassium": 1
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "kabab_halla",
+   "name": {
+    "ar": "كباب حلة",
+    "en": "Kabab halla (pot-braised beef)"
+   },
+   "mealType": "lunch",
+   "protein": "beef",
+   "minutes": 120,
+   "servings": 4,
+   "image": "",
+   "tags": [
+    "بصل",
+    "stew"
+   ],
+   "groups": [
+    "stews"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "لحمة كتف مكعبات",
+      "en": "Beef shoulder cubes"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "كيلو",
+      "en": "kg"
+     },
+     "buy": {
+      "step": 0.25
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onions"
+     },
+     "quantity": 5,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 4,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "خل أبيض",
+      "en": "White vinegar"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "سمنة",
+      "en": "Ghee"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "حبهان",
+      "en": "Cardamom"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "قطّع البصل شرايح كتير.",
+      "en": "Slice the onions."
+     }
+    },
+    {
+     "text": {
+      "ar": "حمّر اللحمة في السمنة من كل الجهات.",
+      "en": "Brown the beef in ghee on all sides."
+     },
+     "timerMinutes": 10
+    },
+    {
+     "text": {
+      "ar": "ضيف البصل والثوم والحبهان وقلّب لحد ما البصل يدبل.",
+      "en": "Add the onions, garlic and cardamom and stir until soft."
+     },
+     "timerMinutes": 10
+    },
+    {
+     "text": {
+      "ar": "ضيف الخل والملح والفلفل ونص كوب مية، وغطّي الحلة على نار هادية جداً لحد ما اللحمة تدوب والبصل يبقى صوص.",
+      "en": "Add vinegar, salt, pepper and half a cup of water, cover and cook on very low heat until the meat is soft and the onions melt into a sauce."
+     },
+     "timerMinutes": 90
+    },
+    {
+     "text": {
+      "ar": "قدّمه مع أرز أبيض أو عيش.",
+      "en": "Serve with white rice or bread."
+     }
+    }
+   ],
+   "nutrition": {
+    "kcal": 755,
+    "protein": 50,
+    "carbs": 14,
+    "fat": 55,
+    "fibre": 2,
+    "satFat": 24,
+    "iron": 4.5,
+    "zinc": 11.6,
+    "magnesium": 62,
+    "potassium": 938,
+    "top": {
+     "protein": 0,
+     "fibre": 1,
+     "satFat": 0,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "alexandrian_liver",
+   "name": {
+    "ar": "كبدة إسكندراني",
+    "en": "Alexandrian-style liver"
+   },
+   "mealType": "lunch",
+   "protein": "beef",
+   "minutes": 30,
+   "servings": 4,
+   "image": "",
+   "tags": [
+    "سريع",
+    "street food",
+    "كبدة"
+   ],
+   "groups": [
+    "fried",
+    "streetFood"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "كبدة بقري شرايح",
+      "en": "Beef liver strips"
+     },
+     "quantity": 500,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     },
+     "buy": {
+      "step": 250
+     }
+    },
+    {
+     "name": {
+      "ar": "فلفل أخضر حار",
+      "en": "Hot green peppers"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 5,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "كمون",
+      "en": "Cumin"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ليمون",
+      "en": "Lemon"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت",
+      "en": "Oil"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اغسل الكبدة كويس وشيل الأغشية.",
+      "en": "Wash the liver well and remove the membranes."
+     }
+    },
+    {
+     "text": {
+      "ar": "تبّلها بالثوم والكمون والملح والفلفل.",
+      "en": "Season with garlic, cumin, salt and pepper."
+     }
+    },
+    {
+     "text": {
+      "ar": "سخّن الزيت جامد وقلّب الكبدة بسرعة مع الفلفل الحار لحد ما تستوي.",
+      "en": "Heat the oil until very hot and stir-fry the liver with the chillies until fully cooked."
+     },
+     "timerMinutes": 7
+    },
+    {
+     "text": {
+      "ar": "اعصر عليها الليمون وقدّمها في عيش فينو أو مع أرز.",
+      "en": "Squeeze lemon over and serve in a bread roll or with rice."
+     }
+    }
+   ],
+   "nutrition": {
+    "kcal": 270,
+    "protein": 26,
+    "carbs": 7,
+    "fat": 15,
+    "fibre": 0,
+    "satFat": 3,
+    "iron": 6.3,
+    "zinc": 5.1,
+    "magnesium": 26,
+    "potassium": 440,
+    "top": {
+     "protein": 0,
+     "fibre": 1,
+     "satFat": 0,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "lamb_leg",
+   "name": {
+    "ar": "فخدة ضاني بالفرن",
+    "en": "Roast leg of lamb"
+   },
+   "mealType": "lunch",
+   "protein": "beef",
+   "minutes": 210,
+   "servings": 8,
+   "minServings": 4,
+   "image": "assets/images/dishes/lamb_leg.webp",
+   "tags": [
+    "عيد",
+    "عزومة",
+    "lamb"
+   ],
+   "groups": [
+    "oven"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "فخدة ضاني",
+      "en": "Leg of lamb"
+     },
+     "quantity": 2.5,
+     "unit": {
+      "ar": "كيلو",
+      "en": "kg"
+     },
+     "buy": {
+      "step": 2.5,
+      "item": {
+       "ar": "فخدة ضاني",
+       "en": "leg of lamb"
+      },
+      "items": {
+       "ar": "فخاد ضاني",
+       "en": "legs of lamb"
+      }
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onions"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 8,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "روزماري",
+      "en": "Rosemary"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "حبهان ومستكة",
+      "en": "Cardamom and mastic"
+     }
+    },
+    {
+     "name": {
+      "ar": "بطاطس",
+      "en": "Potatoes"
+     },
+     "quantity": 6,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اعمل فتحات في الفخدة واحشيها بالثوم، وتبّلها بالملح والفلفل والروزماري.",
+      "en": "Make slits in the lamb, push in the garlic, and season with salt, pepper and rosemary."
+     }
+    },
+    {
+     "text": {
+      "ar": "اسلقها في مية بالبصل والحبهان والمستكة على نار هادية.",
+      "en": "Simmer in water with onions, cardamom and mastic on low heat."
+     },
+     "timerMinutes": 120
+    },
+    {
+     "text": {
+      "ar": "حطها في صينية مع البطاطس وكوب شوربة.",
+      "en": "Put it in a tray with the potatoes and a cup of broth."
+     }
+    },
+    {
+     "text": {
+      "ar": "دخّلها فرن ٢٢٠ درجة لحد ما تحمر والبطاطس تستوي.",
+      "en": "Roast at 220 °C until browned and the potatoes are cooked."
+     },
+     "timerMinutes": 45
+    }
+   ],
+   "imageCredit": "Photo: adactio, CC BY 2.0, via Flickr, resized, WebP",
+   "imageSource": "https://www.flickr.com/photos/74105777@N00/16737167293",
+   "imageLicence": "https://creativecommons.org/licenses/by/2.0/",
+   "nutrition": {
+    "kcal": 600,
+    "protein": 46,
+    "carbs": 25,
+    "fat": 34,
+    "fibre": 3,
+    "satFat": 15,
+    "iron": 5.1,
+    "zinc": 8.5,
+    "magnesium": 88,
+    "potassium": 1165,
+    "top": {
+     "protein": 0,
+     "fibre": 5,
+     "satFat": 0,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "moussaka_beef",
+   "name": {
+    "ar": "مسقعة باللحمة المفرومة",
+    "en": "Egyptian moussaka with beef"
+   },
+   "mealType": "lunch",
+   "protein": "beef",
+   "minutes": 80,
+   "servings": 4,
+   "image": "assets/images/dishes/moussaka_beef.webp",
+   "tags": [
+    "بتنجان",
+    "فرن"
+   ],
+   "groups": [
+    "stews",
+    "oven"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "بتنجان رومي",
+      "en": "Eggplants"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "لحمة مفرومة",
+      "en": "Minced beef"
+     },
+     "quantity": 400,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     },
+     "buy": {
+      "step": 250
+     }
+    },
+    {
+     "name": {
+      "ar": "فلفل أخضر",
+      "en": "Green peppers"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onion"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 4,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "صلصة طماطم",
+      "en": "Tomato sauce"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت",
+      "en": "Oil"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "قطّع البتنجان حلقات، رشّه ملح وسيبه ربع ساعة، ونشّفه.",
+      "en": "Slice the eggplants, salt them for 15 minutes and pat dry."
+     },
+     "timerMinutes": 15
+    },
+    {
+     "text": {
+      "ar": "اقلي البتنجان والفلفل في الزيت أو اشويهم في الفرن.",
+      "en": "Fry or oven-roast the eggplant and peppers."
+     },
+     "timerMinutes": 15
+    },
+    {
+     "text": {
+      "ar": "شوّح البصل والثوم واللحمة، ضيف الصلصة وسيبها تتسبك.",
+      "en": "Fry onion, garlic and beef, add the tomato sauce and let it thicken."
+     },
+     "timerMinutes": 15
+    },
+    {
+     "text": {
+      "ar": "رُص البتنجان والفلفل واللحمة طبقات في صينية.",
+      "en": "Layer the eggplant, peppers and beef sauce in a tray."
+     }
+    },
+    {
+     "text": {
+      "ar": "دخّلها فرن ١٨٠ درجة لحد ما تتسبك.",
+      "en": "Bake at 180 °C until bubbling."
+     },
+     "timerMinutes": 25
+    }
+   ],
+   "imageCredit": "Photo: jules:stonesoup, CC BY 2.0, via Flickr, resized, WebP",
+   "imageSource": "https://www.flickr.com/photos/58367355@N00/24602038989",
+   "imageLicence": "https://creativecommons.org/licenses/by/2.0/",
+   "nutrition": {
+    "kcal": 415,
+    "protein": 21,
+    "carbs": 23,
+    "fat": 28,
+    "fibre": 9,
+    "satFat": 8,
+    "iron": 3.8,
+    "zinc": 4.9,
+    "magnesium": 70,
+    "potassium": 1205,
+    "top": {
+     "protein": 1,
+     "fibre": 0,
+     "satFat": 1,
+     "iron": 1,
+     "zinc": 1,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "meat_shawarma",
+   "name": {
+    "ar": "شاورما لحمة",
+    "en": "Beef shawarma"
+   },
+   "mealType": "lunch",
+   "protein": "beef",
+   "minutes": 75,
+   "servings": 4,
+   "image": "",
+   "tags": [
+    "شاورما",
+    "sandwich"
+   ],
+   "groups": [
+    "grills",
+    "streetFood"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "لحمة شرايح رفيعة",
+      "en": "Thin beef strips"
+     },
+     "quantity": 750,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     },
+     "buy": {
+      "step": 250
+     }
+    },
+    {
+     "name": {
+      "ar": "خل أبيض",
+      "en": "White vinegar"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "بهارات شاورما",
+      "en": "Shawarma spice mix"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onions"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "طماطم",
+      "en": "Tomatoes"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "طحينة",
+      "en": "Tahini"
+     },
+     "quantity": 0.5,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "عيش شامي",
+      "en": "Pita bread"
+     },
+     "quantity": 6,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "تبّل اللحمة بالخل والبهارات والملح وبصلة مبشورة.",
+      "en": "Marinate the beef with vinegar, spices, salt and one grated onion."
+     },
+     "timerMinutes": 60
+    },
+    {
+     "text": {
+      "ar": "سخّن طاسة جامد وشوّح اللحمة على دفعات لحد ما تستوي وتحمر.",
+      "en": "Heat a pan until very hot and sear the beef in batches until browned."
+     },
+     "timerMinutes": 12
+    },
+    {
+     "text": {
+      "ar": "قطّع البصلة التانية والطماطم شرايح.",
+      "en": "Slice the other onion and the tomatoes."
+     }
+    },
+    {
+     "text": {
+      "ar": "افرد الطحينة على العيش وحط اللحمة والخضار ولفّها.",
+      "en": "Spread tahini on the bread, add the meat and vegetables and roll up."
+     }
+    }
+   ],
+   "nutrition": {
+    "kcal": 920,
+    "protein": 50,
+    "carbs": 64,
+    "fat": 51,
+    "fibre": 6,
+    "satFat": 16,
+    "iron": 7.4,
+    "zinc": 10.9,
+    "magnesium": 100,
+    "potassium": 999,
+    "top": {
+     "protein": 0,
+     "fibre": 5,
+     "satFat": 0,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "kofta_tray",
+   "name": {
+    "ar": "صينية كفتة بالبطاطس",
+    "en": "Kofta and potato tray"
+   },
+   "mealType": "lunch",
+   "protein": "beef",
+   "minutes": 75,
+   "servings": 4,
+   "image": "",
+   "tags": [
+    "فرن",
+    "كفتة"
+   ],
+   "groups": [
+    "oven"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "لحمة مفرومة",
+      "en": "Minced beef"
+     },
+     "quantity": 600,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     },
+     "buy": {
+      "step": 250
+     }
+    },
+    {
+     "name": {
+      "ar": "بطاطس شرايح",
+      "en": "Potatoes, sliced"
+     },
+     "quantity": 4,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onions"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "طماطم",
+      "en": "Tomatoes"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "فلفل أخضر",
+      "en": "Green pepper"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "صلصة طماطم",
+      "en": "Tomato sauce"
+     },
+     "quantity": 1.5,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "بهارات كفتة",
+      "en": "Kofta spice mix"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اخلط اللحمة مع بصلة مبشورة والبهارات والملح، وشكّلها أقراص.",
+      "en": "Mix the beef with one grated onion, spices and salt, and shape into patties."
+     }
+    },
+    {
+     "text": {
+      "ar": "رُص البطاطس والبصل والطماطم والفلفل والكفتة بالتبادل في صينية.",
+      "en": "Arrange potatoes, onion, tomato, pepper and kofta in alternating rows in a tray."
+     }
+    },
+    {
+     "text": {
+      "ar": "صبّ الصلصة مع نص كوب مية.",
+      "en": "Pour over the tomato sauce with half a cup of water."
+     }
+    },
+    {
+     "text": {
+      "ar": "غطّيها ودخّلها فرن ٢٠٠ درجة، وبعدين اكشفها لحد ما تحمر.",
+      "en": "Cover and bake at 200 °C, then uncover until browned."
+     },
+     "timerMinutes": 50
+    }
+   ],
+   "nutrition": {
+    "kcal": 565,
+    "protein": 32,
+    "carbs": 41,
+    "fat": 31,
+    "fibre": 7,
+    "satFat": 12,
+    "iron": 5.5,
+    "zinc": 7.2,
+    "magnesium": 92,
+    "potassium": 1665,
+    "top": {
+     "protein": 0,
+     "fibre": 1,
+     "satFat": 0,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 1,
+     "potassium": 1
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "pasta_minced_beef",
+   "name": {
+    "ar": "مكرونة بالصلصة واللحمة المفرومة",
+    "en": "Pasta with minced beef sauce"
+   },
+   "mealType": "lunch",
+   "protein": "beef",
+   "minutes": 40,
+   "servings": 4,
+   "image": "assets/images/dishes/pasta_minced_beef.webp",
+   "tags": [
+    "مكرونة",
+    "pasta",
+    "سريع"
+   ],
+   "groups": [
+    "riceAndPasta"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "مكرونة اسباجيتي",
+      "en": "Spaghetti"
+     },
+     "quantity": 500,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     }
+    },
+    {
+     "name": {
+      "ar": "لحمة مفرومة",
+      "en": "Minced beef"
+     },
+     "quantity": 400,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     },
+     "buy": {
+      "step": 250
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل مفروم",
+      "en": "Onion, chopped"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "صلصة طماطم",
+      "en": "Tomato sauce"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "ريحان ناشف",
+      "en": "Dried basil"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت",
+      "en": "Oil"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "شوّح البصل والثوم، ضيف اللحمة لحد ما تستوي.",
+      "en": "Fry the onion and garlic, add the beef and cook until browned."
+     },
+     "timerMinutes": 10
+    },
+    {
+     "text": {
+      "ar": "ضيف الصلصة والريحان والملح، وسيبها تتسبك.",
+      "en": "Add tomato sauce, basil and salt and simmer until thick."
+     },
+     "timerMinutes": 15
+    },
+    {
+     "text": {
+      "ar": "اسلق المكرونة في مية بملح وصفّيها.",
+      "en": "Boil the pasta in salted water and drain."
+     },
+     "timerMinutes": 10
+    },
+    {
+     "text": {
+      "ar": "قلّب المكرونة في الصلصة وقدّمها.",
+      "en": "Toss the pasta with the sauce and serve."
+     }
+    }
+   ],
+   "imageCredit": "Photo: Eric Hossinger, CC BY 2.0, via Flickr, resized, WebP",
+   "imageSource": "https://www.flickr.com/photos/44717021@N06/5023161954",
+   "imageLicence": "https://creativecommons.org/licenses/by/2.0/",
+   "nutrition": {
+    "kcal": 820,
+    "protein": 35,
+    "carbs": 103,
+    "fat": 29,
+    "fibre": 6,
+    "satFat": 9,
+    "iron": 4.8,
+    "zinc": 6.3,
+    "magnesium": 105,
+    "potassium": 962,
+    "top": {
+     "protein": 1,
+     "fibre": 0,
+     "satFat": 1,
+     "iron": 1,
+     "zinc": 1,
+     "magnesium": 0,
+     "potassium": 4
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "mombar",
+   "name": {
+    "ar": "ممبار",
+    "en": "Mombar (stuffed beef casings)"
+   },
+   "mealType": "lunch",
+   "protein": "mixed",
+   "minutes": 120,
+   "servings": 6,
+   "minServings": 4,
+   "image": "",
+   "tags": [
+    "عزومة",
+    "محشي"
+   ],
+   "groups": [
+    "mahshi"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "ممبار بقري منظّف",
+      "en": "Cleaned beef casings"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "كيلو",
+      "en": "kg"
+     },
+     "buy": {
+      "step": 0.25
+     }
+    },
+    {
+     "name": {
+      "ar": "أرز مصري",
+      "en": "Egyptian rice"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "صلصة طماطم",
+      "en": "Tomato sauce"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل مفروم",
+      "en": "Onion, chopped"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "بقدونس وشبت وكزبرة",
+      "en": "Parsley, dill and coriander"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حزمة",
+      "en": "bunch"
+     }
+    },
+    {
+     "name": {
+      "ar": "كمون",
+      "en": "Cumin"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت",
+      "en": "Oil"
+     }
+    },
+    {
+     "name": {
+      "ar": "دقيق للتنضيف",
+      "en": "Flour for cleaning"
+     },
+     "quantity": 0.5,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "خل للتنضيف",
+      "en": "Vinegar for cleaning"
+     },
+     "quantity": 0.25,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "ليمون للتنضيف",
+      "en": "Lemon for cleaning"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اغسل الممبار كويس جداً بالدقيق والخل والليمون، وقلبه على الوشين.",
+      "en": "Wash the casings very well with flour, vinegar and lemon, inside and out."
+     }
+    },
+    {
+     "text": {
+      "ar": "اخلط الأرز مع الصلصة والبصل والخضرة والكمون والملح والزيت.",
+      "en": "Mix the rice with tomato sauce, onion, herbs, cumin, salt and oil."
+     }
+    },
+    {
+     "text": {
+      "ar": "احشي الممبار لتلتين بس عشان الأرز بيكبر، واربط الأطراف.",
+      "en": "Fill the casings only two-thirds full since the rice swells, and tie the ends."
+     }
+    },
+    {
+     "text": {
+      "ar": "اسلقه في مية بملح على نار هادية، واخرمه بشوكة عشان ما يفرقعش.",
+      "en": "Simmer in salted water on low heat, pricking with a fork so it does not burst."
+     },
+     "timerMinutes": 45
+    },
+    {
+     "text": {
+      "ar": "حمّره في زيت أو في الفرن لحد ما يقرمش.",
+      "en": "Fry or oven-brown until crisp."
+     },
+     "timerMinutes": 15
+    }
+   ],
+   "nutrition": {
+    "kcal": 440,
+    "protein": 25,
+    "carbs": 57,
+    "fat": 11,
+    "fibre": 2,
+    "satFat": 3,
+    "iron": 2.6,
+    "zinc": 3.3,
+    "magnesium": 50,
+    "potassium": 366,
+    "top": {
+     "protein": 0,
+     "fibre": 1,
+     "satFat": 0,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 2
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "fried_tilapia",
+   "name": {
+    "ar": "بلطي مقلي",
+    "en": "Fried tilapia"
+   },
+   "mealType": "lunch",
+   "protein": "fish",
+   "minutes": 40,
+   "servings": 4,
+   "image": "assets/images/dishes/fried_tilapia.webp",
+   "tags": [
+    "seafood",
+    "سمك",
+    "مقلي"
+   ],
+   "groups": [
+    "fried",
+    "seafood"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "سمك بلطي منظّف",
+      "en": "Cleaned tilapia"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "كيلو",
+      "en": "kg"
+     },
+     "buy": {
+      "step": 0.25
+     }
+    },
+    {
+     "name": {
+      "ar": "دقيق",
+      "en": "Flour"
+     },
+     "quantity": 0.5,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "كمون",
+      "en": "Cumin"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 4,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "ليمون",
+      "en": "Lemons"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت للقلي",
+      "en": "Oil for frying"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اعمل شقوق في السمك وتبّله بالثوم والكمون والليمون والملح.",
+      "en": "Score the fish and season with garlic, cumin, lemon and salt."
+     },
+     "timerMinutes": 20
+    },
+    {
+     "text": {
+      "ar": "غطّيه بالدقيق ونفّض الزيادة.",
+      "en": "Dust it with flour and shake off the excess."
+     }
+    },
+    {
+     "text": {
+      "ar": "اقليه في زيت غزير سخن لحد ما يحمر ويقرمش.",
+      "en": "Deep-fry in hot oil until golden and crisp."
+     },
+     "timerMinutes": 10
+    },
+    {
+     "text": {
+      "ar": "قدّمه مع أرز صيادية أو عيش وطحينة وسلطة.",
+      "en": "Serve with brown fish rice or bread, tahini and salad."
+     }
+    }
+   ],
+   "imageCredit": "Photo: ssour, CC BY 2.0, via Flickr, resized, WebP",
+   "imageSource": "https://www.flickr.com/photos/34994082@N00/2218007296",
+   "imageLicence": "https://creativecommons.org/licenses/by/2.0/",
+   "nutrition": {
+    "kcal": 305,
+    "protein": 27,
+    "carbs": 14,
+    "fat": 16,
+    "fibre": 1,
+    "satFat": 2,
+    "iron": 0.9,
+    "zinc": 0.6,
+    "magnesium": 39,
+    "potassium": 422,
+    "top": {
+     "protein": 0,
+     "fibre": 1,
+     "satFat": 5,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "grilled_fish",
+   "name": {
+    "ar": "سمك مشوي بالردة",
+    "en": "Bran-crusted grilled fish"
+   },
+   "mealType": "lunch",
+   "protein": "fish",
+   "minutes": 50,
+   "servings": 4,
+   "image": "",
+   "tags": [
+    "seafood",
+    "سمك",
+    "مشوي"
+   ],
+   "groups": [
+    "grills",
+    "seafood"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "سمك بوري أو دنيس",
+      "en": "Mullet or sea bream"
+     },
+     "quantity": 1.2,
+     "unit": {
+      "ar": "كيلو",
+      "en": "kg"
+     },
+     "buy": {
+      "step": 0.25
+     }
+    },
+    {
+     "name": {
+      "ar": "ردة",
+      "en": "Wheat bran"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 5,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "كمون",
+      "en": "Cumin"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ليمون",
+      "en": "Lemons"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "فلفل أخضر",
+      "en": "Green pepper"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اطحن الثوم والفلفل والكمون والليمون والملح، واحشي بيها بطن السمك وتبّل الوش.",
+      "en": "Blend garlic, pepper, cumin, lemon and salt, and rub it inside and over the fish."
+     },
+     "timerMinutes": 20
+    },
+    {
+     "text": {
+      "ar": "غطّي السمك بالردة كويس من الناحيتين.",
+      "en": "Coat the fish well in bran on both sides."
+     }
+    },
+    {
+     "text": {
+      "ar": "اشويه على الفحم أو في فرن عالي لحد ما يستوي.",
+      "en": "Grill over charcoal or in a hot oven until cooked."
+     },
+     "timerMinutes": 25
+    },
+    {
+     "text": {
+      "ar": "شيل الردة قبل الأكل وقدّمه مع سلطة وطحينة.",
+      "en": "Peel off the bran before eating and serve with salad and tahini."
+     }
+    }
+   ],
+   "nutrition": {
+    "kcal": 220,
+    "protein": 32,
+    "carbs": 13,
+    "fat": 6,
+    "fibre": 7,
+    "satFat": 2,
+    "iron": 3.2,
+    "zinc": 1.9,
+    "magnesium": 136,
+    "potassium": 780,
+    "top": {
+     "protein": 0,
+     "fibre": 1,
+     "satFat": 0,
+     "iron": 1,
+     "zinc": 1,
+     "magnesium": 1,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "fish_tagine",
+   "name": {
+    "ar": "طاجن سمك بالخضار",
+    "en": "Fish and vegetable tagine"
+   },
+   "mealType": "lunch",
+   "protein": "fish",
+   "minutes": 60,
+   "servings": 4,
+   "image": "assets/images/dishes/fish_tagine.webp",
+   "tags": [
+    "seafood",
+    "سمك",
+    "طاجن"
+   ],
+   "groups": [
+    "stews",
+    "seafood"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "فيليه سمك",
+      "en": "Fish fillets"
+     },
+     "quantity": 750,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     },
+     "buy": {
+      "step": 250
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onions"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "طماطم",
+      "en": "Tomatoes"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "فلفل ألوان",
+      "en": "Bell peppers"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 4,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "صلصة طماطم",
+      "en": "Tomato paste"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "كمون وكزبرة ناشفة",
+      "en": "Cumin and ground coriander"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت",
+      "en": "Oil"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "تبّل السمك بالثوم والكمون والملح والليمون.",
+      "en": "Season the fish with garlic, cumin, salt and lemon."
+     },
+     "timerMinutes": 15
+    },
+    {
+     "text": {
+      "ar": "شوّح البصل والفلفل في الزيت، ضيف الطماطم والصلصة ونص كوب مية.",
+      "en": "Fry the onions and peppers in oil, then add tomatoes, paste and half a cup of water."
+     },
+     "timerMinutes": 10
+    },
+    {
+     "text": {
+      "ar": "افرش نص الصلصة في طاجن، حط السمك، وغطّيه بالباقي.",
+      "en": "Spread half the sauce in a clay pot, add the fish and cover with the rest."
+     }
+    },
+    {
+     "text": {
+      "ar": "دخّله فرن ٢٠٠ درجة لحد ما السمك يستوي.",
+      "en": "Bake at 200 °C until the fish is cooked."
+     },
+     "timerMinutes": 30
+    }
+   ],
+   "imageCredit": "Photo: jules:stonesoup, CC BY 2.0, via Flickr, resized, WebP",
+   "imageSource": "https://www.flickr.com/photos/58367355@N00/7437987918",
+   "imageLicence": "https://creativecommons.org/licenses/by/2.0/",
+   "nutrition": {
+    "kcal": 330,
+    "protein": 40,
+    "carbs": 13,
+    "fat": 14,
+    "fibre": 3,
+    "satFat": 2,
+    "iron": 1.9,
+    "zinc": 1.0,
+    "magnesium": 75,
+    "potassium": 1039,
+    "top": {
+     "protein": 0,
+     "fibre": 2,
+     "satFat": 0,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "fish_potato_tray",
+   "name": {
+    "ar": "صينية سمك بالبطاطس",
+    "en": "Fish and potato tray"
+   },
+   "mealType": "lunch",
+   "protein": "fish",
+   "minutes": 60,
+   "servings": 4,
+   "image": "",
+   "tags": [
+    "seafood",
+    "سمك",
+    "فرن"
+   ],
+   "groups": [
+    "oven",
+    "seafood"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "سمك بلطي أو بوري",
+      "en": "Tilapia or mullet"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "كيلو",
+      "en": "kg"
+     },
+     "buy": {
+      "step": 0.25
+     }
+    },
+    {
+     "name": {
+      "ar": "بطاطس شرايح",
+      "en": "Potatoes, sliced"
+     },
+     "quantity": 4,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onion"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "طماطم",
+      "en": "Tomatoes"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 4,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "صلصة طماطم",
+      "en": "Tomato sauce"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "كمون",
+      "en": "Cumin"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "تبّل السمك بالثوم والكمون والملح.",
+      "en": "Season the fish with garlic, cumin and salt."
+     },
+     "timerMinutes": 15
+    },
+    {
+     "text": {
+      "ar": "افرش البطاطس والبصل في صينية، وحط السمك فوقهم وحواليه الطماطم.",
+      "en": "Layer potatoes and onion in a tray, lay the fish on top and tomato around it."
+     }
+    },
+    {
+     "text": {
+      "ar": "صبّ الصلصة مع نص كوب مية وغطّيها.",
+      "en": "Pour on the tomato sauce with half a cup of water and cover."
+     }
+    },
+    {
+     "text": {
+      "ar": "دخّلها فرن ٢٠٠ درجة، واكشفها آخر ربع ساعة.",
+      "en": "Bake at 200 °C, uncovering for the last 15 minutes."
+     },
+     "timerMinutes": 40
+    }
+   ],
+   "nutrition": {
+    "kcal": 280,
+    "protein": 30,
+    "carbs": 36,
+    "fat": 3,
+    "fibre": 5,
+    "satFat": 1,
+    "iron": 2.8,
+    "zinc": 1.2,
+    "magnesium": 88,
+    "potassium": 1404,
+    "top": {
+     "protein": 0,
+     "fibre": 1,
+     "satFat": 0,
+     "iron": 1,
+     "zinc": 1,
+     "magnesium": 1,
+     "potassium": 1
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "fish_fillet_pane",
+   "name": {
+    "ar": "فيليه سمك بانيه",
+    "en": "Breaded fish fillets"
+   },
+   "mealType": "lunch",
+   "protein": "fish",
+   "minutes": 30,
+   "servings": 4,
+   "image": "assets/images/dishes/fish_fillet_pane.webp",
+   "tags": [
+    "seafood",
+    "سمك",
+    "مقلي",
+    "أطفال"
+   ],
+   "groups": [
+    "fried",
+    "seafood"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "فيليه سمك",
+      "en": "Fish fillets"
+     },
+     "quantity": 750,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     },
+     "buy": {
+      "step": 250
+     }
+    },
+    {
+     "name": {
+      "ar": "بيض",
+      "en": "Eggs"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "بقسماط مطحون",
+      "en": "Breadcrumbs"
+     },
+     "quantity": 1.5,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "دقيق",
+      "en": "Flour"
+     },
+     "quantity": 0.5,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "ليمون",
+      "en": "Lemon"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت للقلي",
+      "en": "Oil for frying"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "تبّل الفيليه بالليمون والملح والفلفل.",
+      "en": "Season the fillets with lemon, salt and pepper."
+     },
+     "timerMinutes": 10
+    },
+    {
+     "text": {
+      "ar": "غمّسه في الدقيق والبيض والبقسماط.",
+      "en": "Coat in flour, egg and breadcrumbs."
+     }
+    },
+    {
+     "text": {
+      "ar": "اقليه في زيت سخن لحد ما يحمر.",
+      "en": "Fry in hot oil until golden."
+     },
+     "timerMinutes": 6
+    },
+    {
+     "text": {
+      "ar": "قدّمه مع بطاطس وسلطة.",
+      "en": "Serve with fries and salad."
+     }
+    }
+   ],
+   "imageCredit": "Photo: seelensturm, CC BY 2.0, via Flickr, resized, WebP",
+   "imageSource": "https://www.flickr.com/photos/61404197@N00/11904392186",
+   "imageLicence": "https://creativecommons.org/licenses/by/2.0/",
+   "nutrition": {
+    "kcal": 555,
+    "protein": 48,
+    "carbs": 42,
+    "fat": 21,
+    "fibre": 2,
+    "satFat": 4,
+    "iron": 3.6,
+    "zinc": 1.6,
+    "magnesium": 75,
+    "potassium": 705,
+    "top": {
+     "protein": 0,
+     "fibre": 2,
+     "satFat": 5,
+     "iron": 2,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "sengari_fish",
+   "name": {
+    "ar": "سمك سنجاري",
+    "en": "Sengari baked fish"
+   },
+   "mealType": "lunch",
+   "protein": "fish",
+   "minutes": 60,
+   "servings": 4,
+   "image": "",
+   "tags": [
+    "seafood",
+    "سمك",
+    "فرن",
+    "إسكندرية"
+   ],
+   "groups": [
+    "oven",
+    "seafood"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "سمك دنيس أو قاروص مفتوح",
+      "en": "Butterflied sea bream or sea bass"
+     },
+     "quantity": 1.2,
+     "unit": {
+      "ar": "كيلو",
+      "en": "kg"
+     },
+     "buy": {
+      "step": 0.25
+     }
+    },
+    {
+     "name": {
+      "ar": "طماطم",
+      "en": "Tomatoes"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onion"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "فلفل ألوان",
+      "en": "Bell peppers"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 6,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "كمون",
+      "en": "Cumin"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ليمون",
+      "en": "Lemons"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت زيتون",
+      "en": "Olive oil"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اطحن الثوم والكمون والليمون والملح والزيت، وادهن بيها السمك من جوه وبره.",
+      "en": "Blend garlic, cumin, lemon, salt and oil and rub it all over the fish."
+     },
+     "timerMinutes": 20
+    },
+    {
+     "text": {
+      "ar": "حط السمك مفتوح في صينية ورُص فوقه الطماطم والبصل والفلفل شرايح.",
+      "en": "Lay the fish open in a tray and cover it with sliced tomato, onion and pepper."
+     }
+    },
+    {
+     "text": {
+      "ar": "غطّيه بورق ألومنيوم ودخّله فرن ٢٠٠ درجة.",
+      "en": "Cover with foil and bake at 200 °C."
+     },
+     "timerMinutes": 25
+    },
+    {
+     "text": {
+      "ar": "اكشفه وسيبه لحد ما الخضار تحمر.",
+      "en": "Uncover and bake until the vegetables char lightly."
+     },
+     "timerMinutes": 10
+    }
+   ],
+   "nutrition": {
+    "kcal": 295,
+    "protein": 32,
+    "carbs": 11,
+    "fat": 14,
+    "fibre": 3,
+    "satFat": 2,
+    "iron": 1.1,
+    "zinc": 1.0,
+    "magnesium": 87,
+    "potassium": 796,
+    "top": {
+     "protein": 0,
+     "fibre": 1,
+     "satFat": 7,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "fish_soup",
+   "name": {
+    "ar": "شوربة سمك",
+    "en": "Egyptian fish soup"
+   },
+   "mealType": "lunch",
+   "protein": "fish",
+   "minutes": 50,
+   "servings": 4,
+   "image": "assets/images/dishes/fish_soup.webp",
+   "tags": [
+    "seafood",
+    "سمك",
+    "شوربة",
+    "soup"
+   ],
+   "groups": [
+    "soups",
+    "seafood"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "سمك فيليه أو بوري",
+      "en": "Fish fillet or mullet"
+     },
+     "quantity": 500,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     },
+     "buy": {
+      "step": 250
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onion"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "طماطم",
+      "en": "Tomatoes"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "أرز",
+      "en": "Rice"
+     },
+     "quantity": 0.25,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "كمون",
+      "en": "Cumin"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ليمون",
+      "en": "Lemon"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت",
+      "en": "Oil"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "شوّح البصل والثوم في الزيت، ضيف الطماطم المبشورة والكمون.",
+      "en": "Fry the onion and garlic in oil, then add grated tomato and cumin."
+     },
+     "timerMinutes": 5
+    },
+    {
+     "text": {
+      "ar": "ضيف ٥ كوب مية والأرز والملح، وسيبها تغلي.",
+      "en": "Add 5 cups of water, the rice and salt, and bring to a boil."
+     },
+     "timerMinutes": 15
+    },
+    {
+     "text": {
+      "ar": "ضيف السمك مكعبات وسيبه على نار هادية لحد ما يستوي.",
+      "en": "Add the fish in cubes and simmer until cooked."
+     },
+     "timerMinutes": 10
+    },
+    {
+     "text": {
+      "ar": "قدّمها بالليمون والعيش المحمص.",
+      "en": "Serve with lemon and toasted bread."
+     }
+    }
+   ],
+   "imageCredit": "Photo: KFoodaddict, CC BY 2.0, via Flickr, resized, WebP",
+   "imageSource": "https://www.flickr.com/photos/61056459@N05/7793333656",
+   "imageLicence": "https://creativecommons.org/licenses/by/2.0/",
+   "nutrition": {
+    "kcal": 250,
+    "protein": 27,
+    "carbs": 16,
+    "fat": 9,
+    "fibre": 1,
+    "satFat": 1,
+    "iron": 1.1,
+    "zinc": 0.7,
+    "magnesium": 47,
+    "potassium": 586,
+    "top": {
+     "protein": 0,
+     "fibre": 2,
+     "satFat": 0,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "lentil_soup",
+   "name": {
+    "ar": "شوربة عدس",
+    "en": "Lentil soup"
+   },
+   "mealType": "lunch",
+   "protein": "legumes",
+   "minutes": 45,
+   "servings": 4,
+   "image": "",
+   "tags": [
+    "vegetarian",
+    "شوربة",
+    "soup",
+    "شتا"
+   ],
+   "groups": [
+    "soups",
+    "vegetarian"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "عدس أصفر",
+      "en": "Yellow lentils"
+     },
+     "quantity": 1.5,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onion"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "جزر",
+      "en": "Carrot"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "طماطم",
+      "en": "Tomato"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "بطاطس",
+      "en": "Potato"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "كمون",
+      "en": "Cumin"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت",
+      "en": "Oil"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ليمون",
+      "en": "Lemon"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اغسل العدس كويس.",
+      "en": "Rinse the lentils well."
+     }
+    },
+    {
+     "text": {
+      "ar": "حطه في حلة مع الخضار المقطعة و٦ كوب مية، وسيبه لحد ما يستوي.",
+      "en": "Put it in a pot with the chopped vegetables and 6 cups of water and cook until soft."
+     },
+     "timerMinutes": 30
+    },
+    {
+     "text": {
+      "ar": "اضربه في الخلاط لحد ما يبقى ناعم، وتبّله بالكمون والملح.",
+      "en": "Blend until smooth and season with cumin and salt."
+     }
+    },
+    {
+     "text": {
+      "ar": "حمّر شوية بصل في الزيت ورشّه على الوش، وقدّمها بالليمون والعيش المحمص.",
+      "en": "Fry a little onion in oil to sprinkle on top, and serve with lemon and toasted bread."
+     },
+     "timerMinutes": 8
+    }
+   ],
+   "nutrition": {
+    "kcal": 370,
+    "protein": 19,
+    "carbs": 58,
+    "fat": 9,
+    "fibre": 10,
+    "satFat": 1,
+    "iron": 5.8,
+    "zinc": 2.8,
+    "magnesium": 59,
+    "potassium": 806,
+    "top": {
+     "protein": 0,
+     "fibre": 0,
+     "satFat": 6,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "white_beans",
+   "name": {
+    "ar": "فاصوليا بيضاء بالصلصة",
+    "en": "White bean stew"
+   },
+   "mealType": "lunch",
+   "protein": "legumes",
+   "minutes": 70,
+   "servings": 4,
+   "image": "",
+   "tags": [
+    "vegetarian",
+    "طبيخ",
+    "stew"
+   ],
+   "groups": [
+    "stews",
+    "vegetarian"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "فاصوليا بيضاء ناشفة",
+      "en": "Dried white beans"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onion"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "صلصة طماطم",
+      "en": "Tomato sauce"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت",
+      "en": "Oil"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "كمون",
+      "en": "Cumin"
+     },
+     "quantity": 0.5,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "انقع الفاصوليا ليلة كاملة في مية.",
+      "en": "Soak the beans overnight in water."
+     }
+    },
+    {
+     "text": {
+      "ar": "اسلقها في مية جديدة لحد ما تطرى.",
+      "en": "Boil them in fresh water until tender."
+     },
+     "timerMinutes": 45
+    },
+    {
+     "text": {
+      "ar": "شوّح البصل والثوم في الزيت، ضيف الصلصة والكمون والملح.",
+      "en": "Fry the onion and garlic in oil and add the tomato sauce, cumin and salt."
+     },
+     "timerMinutes": 5
+    },
+    {
+     "text": {
+      "ar": "ضيف الفاصوليا وكوب من مية السلق، وسيبها تتسبك.",
+      "en": "Add the beans and a cup of their cooking water and simmer until thick."
+     },
+     "timerMinutes": 15
+    },
+    {
+     "text": {
+      "ar": "قدّمها مع أرز أبيض.",
+      "en": "Serve with white rice."
+     }
+    }
+   ],
+   "nutrition": {
+    "kcal": 470,
+    "protein": 26,
+    "carbs": 71,
+    "fat": 11,
+    "fibre": 18,
+    "satFat": 1,
+    "iron": 11.8,
+    "zinc": 4.0,
+    "magnesium": 214,
+    "potassium": 2226,
+    "top": {
+     "protein": 0,
+     "fibre": 0,
+     "satFat": 4,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "bissara",
+   "name": {
+    "ar": "بيصارة",
+    "en": "Bissara (fava and herb purée)"
+   },
+   "mealType": "lunch",
+   "protein": "legumes",
+   "minutes": 60,
+   "servings": 4,
+   "image": "",
+   "tags": [
+    "vegetarian",
+    "فلاحي",
+    "فول"
+   ],
+   "groups": [
+    "streetFood",
+    "vegetarian"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "فول مدشوش",
+      "en": "Split dried fava beans"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملوخية ناشفة أو خضرا",
+      "en": "Molokhia leaves, dried or fresh"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "بقدونس وشبت وكزبرة",
+      "en": "Parsley, dill and coriander"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حزمة",
+      "en": "bunch"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onions"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 5,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "كمون",
+      "en": "Cumin"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت",
+      "en": "Oil"
+     },
+     "quantity": 0.25,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "انقع الفول ساعتين واغسله.",
+      "en": "Soak the beans for two hours and rinse."
+     }
+    },
+    {
+     "text": {
+      "ar": "اسلقه مع بصلة والثوم لحد ما يدوب.",
+      "en": "Boil with one onion and the garlic until very soft."
+     },
+     "timerMinutes": 40
+    },
+    {
+     "text": {
+      "ar": "ضيف الخضرة والملوخية والكمون، واضربه في الخلاط.",
+      "en": "Add the herbs, molokhia and cumin, and blend."
+     }
+    },
+    {
+     "text": {
+      "ar": "رجّعه على النار دقايق لحد ما يتقل.",
+      "en": "Return to the heat for a few minutes until thick."
+     },
+     "timerMinutes": 5
+    },
+    {
+     "text": {
+      "ar": "حمّر البصلة التانية شرايح في الزيت وزيّن بيها الوش.",
+      "en": "Fry the second onion in slices and scatter on top."
+     },
+     "timerMinutes": 10
+    }
+   ],
+   "nutrition": {
+    "kcal": 430,
+    "protein": 24,
+    "carbs": 55,
+    "fat": 15,
+    "fibre": 21,
+    "satFat": 2,
+    "iron": 9.0,
+    "zinc": 3.1,
+    "magnesium": 196,
+    "potassium": 1310,
+    "top": {
+     "protein": 0,
+     "fibre": 0,
+     "satFat": 6,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "lobia",
+   "name": {
+    "ar": "لوبيا بالصلصة",
+    "en": "Black-eyed pea stew"
+   },
+   "mealType": "lunch",
+   "protein": "legumes",
+   "minutes": 60,
+   "servings": 4,
+   "image": "",
+   "tags": [
+    "vegetarian",
+    "طبيخ",
+    "stew"
+   ],
+   "groups": [
+    "stews",
+    "vegetarian"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "لوبيا ناشفة",
+      "en": "Dried black-eyed peas"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onion"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "صلصة طماطم",
+      "en": "Tomato sauce"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "كزبرة ناشفة",
+      "en": "Ground coriander"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت",
+      "en": "Oil"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "انقع اللوبيا ٤ ساعات.",
+      "en": "Soak the peas for 4 hours."
+     }
+    },
+    {
+     "text": {
+      "ar": "اسلقها لحد ما تطرى.",
+      "en": "Boil until tender."
+     },
+     "timerMinutes": 35
+    },
+    {
+     "text": {
+      "ar": "شوّح البصل والثوم والكزبرة، ضيف الصلصة والملح.",
+      "en": "Fry onion, garlic and coriander, then add the tomato sauce and salt."
+     },
+     "timerMinutes": 5
+    },
+    {
+     "text": {
+      "ar": "ضيف اللوبيا وسيبها تتسبك.",
+      "en": "Add the peas and simmer until thick."
+     },
+     "timerMinutes": 15
+    }
+   ],
+   "nutrition": {
+    "kcal": 415,
+    "protein": 22,
+    "carbs": 60,
+    "fat": 12,
+    "fibre": 11,
+    "satFat": 1,
+    "iron": 8.2,
+    "zinc": 3.2,
+    "magnesium": 175,
+    "potassium": 1342,
+    "top": {
+     "protein": 0,
+     "fibre": 0,
+     "satFat": 5,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "foul_nabet_soup",
+   "name": {
+    "ar": "شوربة فول نابت",
+    "en": "Sprouted fava bean soup"
+   },
+   "mealType": "lunch",
+   "protein": "legumes",
+   "minutes": 50,
+   "servings": 4,
+   "image": "",
+   "tags": [
+    "vegetarian",
+    "شوربة",
+    "soup",
+    "شتا"
+   ],
+   "groups": [
+    "soups",
+    "vegetarian"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "فول نابت",
+      "en": "Sprouted fava beans"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onion"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "كمون",
+      "en": "Cumin"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ليمون",
+      "en": "Lemons"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت",
+      "en": "Oil"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اغسل الفول النابت كويس.",
+      "en": "Wash the sprouted beans well."
+     }
+    },
+    {
+     "text": {
+      "ar": "اسلقه مع البصل والثوم في ٦ كوب مية لحد ما يطرى.",
+      "en": "Boil with onion and garlic in 6 cups of water until tender."
+     },
+     "timerMinutes": 40
+    },
+    {
+     "text": {
+      "ar": "تبّل الشوربة بالكمون والملح وشوية زيت.",
+      "en": "Season the soup with cumin, salt and a little oil."
+     }
+    },
+    {
+     "text": {
+      "ar": "قدّمها بالليمون.",
+      "en": "Serve with lemon."
+     }
+    }
+   ],
+   "nutrition": {
+    "kcal": 100,
+    "protein": 5,
+    "carbs": 13,
+    "fat": 4,
+    "fibre": 4,
+    "satFat": 0,
+    "iron": 1.5,
+    "zinc": 0.5,
+    "magnesium": 33,
+    "potassium": 252,
+    "top": {
+     "protein": 0,
+     "fibre": 0,
+     "satFat": 5,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "stuffed_vine_leaves",
+   "name": {
+    "ar": "محشي ورق عنب",
+    "en": "Stuffed vine leaves"
+   },
+   "mealType": "lunch",
+   "protein": "vegetables",
+   "minutes": 120,
+   "servings": 6,
+   "minServings": 4,
+   "image": "assets/images/dishes/stuffed_vine_leaves.webp",
+   "tags": [
+    "vegetarian",
+    "محشي"
+   ],
+   "groups": [
+    "mahshi",
+    "vegetarian"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "ورق عنب",
+      "en": "Vine leaves"
+     },
+     "quantity": 500,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     }
+    },
+    {
+     "name": {
+      "ar": "أرز مصري",
+      "en": "Egyptian rice"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "صلصة طماطم",
+      "en": "Tomato sauce"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل مفروم",
+      "en": "Onion, chopped"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "بقدونس وشبت ونعناع",
+      "en": "Parsley, dill and mint"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حزمة",
+      "en": "bunch"
+     }
+    },
+    {
+     "name": {
+      "ar": "ليمون",
+      "en": "Lemons"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت",
+      "en": "Oil"
+     },
+     "quantity": 0.5,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اسلق ورق العنب دقيقتين في مية سخنة عشان يطرى.",
+      "en": "Blanch the vine leaves in hot water for two minutes to soften."
+     },
+     "timerMinutes": 2
+    },
+    {
+     "text": {
+      "ar": "اخلط الأرز مع البصل والخضرة والصلصة والزيت والملح.",
+      "en": "Mix the rice with onion, herbs, tomato sauce, oil and salt."
+     }
+    },
+    {
+     "text": {
+      "ar": "حط معلقة صغيرة حشو على كل ورقة ولفّها صوابع مقفولة.",
+      "en": "Put a teaspoon of filling on each leaf and roll into tight fingers."
+     }
+    },
+    {
+     "text": {
+      "ar": "رُصها في حلة، ضيف مية لحد ما تغطيها وعصير الليمون، وحط طبق فوقها.",
+      "en": "Pack them in a pot, add water to cover and the lemon juice, and weigh down with a plate."
+     }
+    },
+    {
+     "text": {
+      "ar": "سيبها على نار هادية لحد ما الأرز يستوي.",
+      "en": "Cook on low heat until the rice is done."
+     },
+     "timerMinutes": 45
+    }
+   ],
+   "imageCredit": "Photo: Thriving Vegetarian, CC BY 2.0, via Flickr, resized, WebP",
+   "imageSource": "https://www.flickr.com/photos/90155432@N02/8524696545",
+   "imageLicence": "https://creativecommons.org/licenses/by/2.0/",
+   "nutrition": {
+    "kcal": 500,
+    "protein": 10,
+    "carbs": 72,
+    "fat": 21,
+    "fibre": 11,
+    "satFat": 2,
+    "iron": 3.8,
+    "zinc": 1.5,
+    "magnesium": 108,
+    "potassium": 491,
+    "top": {
+     "protein": 0,
+     "fibre": 0,
+     "satFat": 6,
+     "iron": 0,
+     "zinc": 1,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "stuffed_cabbage",
+   "name": {
+    "ar": "محشي كرنب",
+    "en": "Stuffed cabbage rolls"
+   },
+   "mealType": "lunch",
+   "protein": "vegetables",
+   "minutes": 120,
+   "servings": 6,
+   "minServings": 4,
+   "image": "assets/images/dishes/stuffed_cabbage.webp",
+   "tags": [
+    "vegetarian",
+    "محشي",
+    "شتا"
+   ],
+   "groups": [
+    "mahshi",
+    "vegetarian"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "كرنب",
+      "en": "Cabbage"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "أرز مصري",
+      "en": "Egyptian rice"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "صلصة طماطم",
+      "en": "Tomato sauce"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل مفروم",
+      "en": "Onion, chopped"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "بقدونس وشبت وكزبرة",
+      "en": "Parsley, dill and coriander"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حزمة",
+      "en": "bunch"
+     }
+    },
+    {
+     "name": {
+      "ar": "كمون",
+      "en": "Cumin"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 5,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت",
+      "en": "Oil"
+     },
+     "quantity": 0.5,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "افصل ورق الكرنب واسلقه لحد ما يطرى، وشيل العرق التخين.",
+      "en": "Separate the cabbage leaves, boil until soft and trim the thick ribs."
+     },
+     "timerMinutes": 10
+    },
+    {
+     "text": {
+      "ar": "اخلط الأرز مع البصل والخضرة والصلصة والكمون والزيت والملح.",
+      "en": "Mix the rice with onion, herbs, tomato sauce, cumin, oil and salt."
+     }
+    },
+    {
+     "text": {
+      "ar": "قطّع الورق وحط حشو ولفّه صوابع.",
+      "en": "Cut the leaves, add filling and roll into fingers."
+     }
+    },
+    {
+     "text": {
+      "ar": "رُصها في حلة مع فصوص الثوم، وضيف مية لحد ما تغطيها.",
+      "en": "Pack them in a pot with the garlic cloves and add water to cover."
+     }
+    },
+    {
+     "text": {
+      "ar": "سيبها على نار هادية لحد ما الأرز يستوي.",
+      "en": "Cook on low heat until the rice is done."
+     },
+     "timerMinutes": 45
+    }
+   ],
+   "imageCredit": "Photo: masahiko, CC BY 2.0, via Flickr, resized, WebP",
+   "imageSource": "https://www.flickr.com/photos/70889690@N00/12587974643",
+   "imageLicence": "https://creativecommons.org/licenses/by/2.0/",
+   "nutrition": {
+    "kcal": 465,
+    "protein": 8,
+    "carbs": 67,
+    "fat": 19,
+    "fibre": 6,
+    "satFat": 2,
+    "iron": 2.4,
+    "zinc": 1.3,
+    "magnesium": 48,
+    "potassium": 536,
+    "top": {
+     "protein": 1,
+     "fibre": 0,
+     "satFat": 7,
+     "iron": 0,
+     "zinc": 1,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "moussaka_veg",
+   "name": {
+    "ar": "مسقعة صيامي",
+    "en": "Vegetarian Egyptian moussaka"
+   },
+   "mealType": "lunch",
+   "protein": "vegetables",
+   "minutes": 60,
+   "servings": 4,
+   "image": "assets/images/dishes/moussaka_veg.webp",
+   "tags": [
+    "vegetarian",
+    "بتنجان",
+    "صيامي"
+   ],
+   "groups": [
+    "stews",
+    "vegetarian"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "بتنجان رومي",
+      "en": "Eggplants"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "فلفل أخضر",
+      "en": "Green peppers"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onion"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 5,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "صلصة طماطم",
+      "en": "Tomato sauce"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "خل أبيض",
+      "en": "White vinegar"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت",
+      "en": "Oil"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "قطّع البتنجان حلقات وملّحه وسيبه ربع ساعة.",
+      "en": "Slice and salt the eggplants and leave for 15 minutes."
+     },
+     "timerMinutes": 15
+    },
+    {
+     "text": {
+      "ar": "اقليه هو والفلفل في الزيت لحد ما يحمر.",
+      "en": "Fry with the peppers until golden."
+     },
+     "timerMinutes": 15
+    },
+    {
+     "text": {
+      "ar": "شوّح البصل والثوم، ضيف الصلصة والخل والملح.",
+      "en": "Fry onion and garlic, then add tomato sauce, vinegar and salt."
+     },
+     "timerMinutes": 5
+    },
+    {
+     "text": {
+      "ar": "ضيف البتنجان والفلفل وسيبها تتسبك على نار هادية.",
+      "en": "Add the eggplant and peppers and simmer until thick."
+     },
+     "timerMinutes": 15
+    },
+    {
+     "text": {
+      "ar": "بتتاكل سخنة أو باردة مع العيش.",
+      "en": "Eat warm or cold with bread."
+     }
+    }
+   ],
+   "imageCredit": "Photo: Lablascovegmenu, CC BY 2.0, via Flickr, resized, WebP",
+   "imageSource": "https://www.flickr.com/photos/35022955@N06/7189446027",
+   "imageLicence": "https://creativecommons.org/licenses/by/2.0/",
+   "nutrition": {
+    "kcal": 165,
+    "protein": 4,
+    "carbs": 24,
+    "fat": 8,
+    "fibre": 9,
+    "satFat": 1,
+    "iron": 1.9,
+    "zinc": 0.7,
+    "magnesium": 53,
+    "potassium": 938,
+    "top": {
+     "protein": 0,
+     "fibre": 0,
+     "satFat": 6,
+     "iron": 4,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "potato_tray",
+   "name": {
+    "ar": "صينية بطاطس بالصلصة",
+    "en": "Potatoes baked in tomato sauce"
+   },
+   "mealType": "lunch",
+   "protein": "vegetables",
+   "minutes": 60,
+   "servings": 4,
+   "image": "",
+   "tags": [
+    "vegetarian",
+    "فرن",
+    "صيامي"
+   ],
+   "groups": [
+    "oven",
+    "vegetarian"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "بطاطس شرايح",
+      "en": "Potatoes, sliced"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "كيلو",
+      "en": "kg"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onion"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "فلفل أخضر",
+      "en": "Green pepper"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 4,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "صلصة طماطم",
+      "en": "Tomato sauce"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت",
+      "en": "Oil"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "رُص البطاطس والبصل والفلفل في صينية.",
+      "en": "Layer the potatoes, onion and pepper in a tray."
+     }
+    },
+    {
+     "text": {
+      "ar": "اخلط الصلصة مع الثوم والزيت والملح وكوب مية، وصبّها.",
+      "en": "Mix the tomato sauce with garlic, oil, salt and a cup of water and pour it over."
+     }
+    },
+    {
+     "text": {
+      "ar": "غطّيها ودخّلها فرن ٢٠٠ درجة.",
+      "en": "Cover and bake at 200 °C."
+     },
+     "timerMinutes": 35
+    },
+    {
+     "text": {
+      "ar": "اكشفها لحد ما الوش يحمر.",
+      "en": "Uncover and bake until the top browns."
+     },
+     "timerMinutes": 15
+    }
+   ],
+   "nutrition": {
+    "kcal": 315,
+    "protein": 7,
+    "carbs": 51,
+    "fat": 11,
+    "fibre": 8,
+    "satFat": 1,
+    "iron": 3.2,
+    "zinc": 1.1,
+    "magnesium": 76,
+    "potassium": 1415,
+    "top": {
+     "protein": 0,
+     "fibre": 0,
+     "satFat": 5,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "zucchini_bechamel",
+   "name": {
+    "ar": "كوسة بالبشاميل",
+    "en": "Zucchini bechamel bake"
+   },
+   "mealType": "lunch",
+   "protein": "vegetables",
+   "minutes": 60,
+   "servings": 4,
+   "minServings": 2,
+   "image": "assets/images/dishes/zucchini_bechamel.webp",
+   "tags": [
+    "vegetarian",
+    "فرن"
+   ],
+   "groups": [
+    "oven",
+    "vegetarian"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "كوسة",
+      "en": "Zucchini"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "كيلو",
+      "en": "kg"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onion"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "لبن",
+      "en": "Milk"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "دقيق",
+      "en": "Flour"
+     },
+     "quantity": 4,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "زبدة",
+      "en": "Butter"
+     },
+     "quantity": 4,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "جوزة الطيب",
+      "en": "Nutmeg"
+     },
+     "quantity": 0.25,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "قطّع الكوسة حلقات وشوّحها مع البصل لحد ما تدبل.",
+      "en": "Slice the zucchini and sauté with the onion until soft."
+     },
+     "timerMinutes": 10
+    },
+    {
+     "text": {
+      "ar": "اعمل بشاميل من الزبدة والدقيق واللبن، وتبّله بالملح وجوزة الطيب.",
+      "en": "Make a bechamel from butter, flour and milk, seasoned with salt and nutmeg."
+     },
+     "timerMinutes": 10
+    },
+    {
+     "text": {
+      "ar": "اخلط نص البشاميل مع الكوسة وحطها في صينية.",
+      "en": "Mix half the sauce with the zucchini and spread in a tray."
+     }
+    },
+    {
+     "text": {
+      "ar": "غطّيها بباقي البشاميل ودخّلها فرن ٢٠٠ درجة لحد ما تحمر.",
+      "en": "Top with the rest of the sauce and bake at 200 °C until golden."
+     },
+     "timerMinutes": 25
+    }
+   ],
+   "imageCredit": "Photo: WordRidden, CC BY 2.0, via Flickr, resized, WebP",
+   "imageSource": "https://www.flickr.com/photos/97844767@N00/5195301082",
+   "imageLicence": "https://creativecommons.org/licenses/by/2.0/",
+   "nutrition": {
+    "kcal": 295,
+    "protein": 10,
+    "carbs": 25,
+    "fat": 18,
+    "fibre": 3,
+    "satFat": 11,
+    "iron": 1.1,
+    "zinc": 1.6,
+    "magnesium": 66,
+    "potassium": 913,
+    "top": {
+     "protein": 2,
+     "fibre": 0,
+     "satFat": 4,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "torly",
+   "name": {
+    "ar": "تورلي خضار",
+    "en": "Torly (mixed vegetable bake)"
+   },
+   "mealType": "lunch",
+   "protein": "vegetables",
+   "minutes": 75,
+   "servings": 4,
+   "image": "",
+   "tags": [
+    "vegetarian",
+    "فرن",
+    "صيامي"
+   ],
+   "groups": [
+    "oven",
+    "vegetarian"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "كوسة",
+      "en": "Zucchini"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "بطاطس",
+      "en": "Potatoes"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "جزر",
+      "en": "Carrots"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "بسلة",
+      "en": "Peas"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "فاصوليا خضرا",
+      "en": "Green beans"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onion"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "صلصة طماطم",
+      "en": "Tomato sauce"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت",
+      "en": "Oil"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "قطّع كل الخضار مكعبات متساوية.",
+      "en": "Dice all the vegetables to the same size."
+     }
+    },
+    {
+     "text": {
+      "ar": "اخلطهم مع البصل والزيت والملح في صينية.",
+      "en": "Toss them with onion, oil and salt in a tray."
+     }
+    },
+    {
+     "text": {
+      "ar": "صبّ الصلصة مع كوب مية وغطّيها.",
+      "en": "Pour on the tomato sauce with a cup of water and cover."
+     }
+    },
+    {
+     "text": {
+      "ar": "دخّلها فرن ٢٠٠ درجة لحد ما الخضار تستوي، واكشفها في الآخر.",
+      "en": "Bake at 200 °C until tender, uncovering at the end."
+     },
+     "timerMinutes": 50
+    }
+   ],
+   "nutrition": {
+    "kcal": 245,
+    "protein": 7,
+    "carbs": 34,
+    "fat": 11,
+    "fibre": 8,
+    "satFat": 1,
+    "iron": 3.0,
+    "zinc": 1.2,
+    "magnesium": 70,
+    "potassium": 1107,
+    "top": {
+     "protein": 3,
+     "fibre": 6,
+     "satFat": 7,
+     "iron": 6,
+     "zinc": 3,
+     "magnesium": 6,
+     "potassium": 6
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "eggplant_garlic",
+   "name": {
+    "ar": "بتنجان مقلي بالثومية",
+    "en": "Fried eggplant with garlic sauce"
+   },
+   "mealType": "lunch",
+   "protein": "vegetables",
+   "minutes": 35,
+   "servings": 4,
+   "image": "assets/images/dishes/eggplant_garlic.webp",
+   "tags": [
+    "vegetarian",
+    "بتنجان",
+    "سريع"
+   ],
+   "groups": [
+    "fried",
+    "vegetarian"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "بتنجان رومي",
+      "en": "Eggplants"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 5,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "خل أبيض",
+      "en": "White vinegar"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "كمون",
+      "en": "Cumin"
+     },
+     "quantity": 0.5,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "فلفل أخضر حار",
+      "en": "Hot green pepper"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت للقلي",
+      "en": "Oil for frying"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "قطّع البتنجان حلقات وملّحه ربع ساعة ونشّفه.",
+      "en": "Slice the eggplants, salt for 15 minutes and pat dry."
+     },
+     "timerMinutes": 15
+    },
+    {
+     "text": {
+      "ar": "اقليه في زيت سخن لحد ما يحمر وصفّيه.",
+      "en": "Fry in hot oil until golden and drain."
+     },
+     "timerMinutes": 10
+    },
+    {
+     "text": {
+      "ar": "اهرس الثوم والفلفل مع الخل والكمون والملح.",
+      "en": "Crush the garlic and chilli with vinegar, cumin and salt."
+     }
+    },
+    {
+     "text": {
+      "ar": "صبّ الثومية على البتنجان وقدّمه مع عيش وأرز.",
+      "en": "Spoon the garlic dressing over and serve with bread or rice."
+     }
+    }
+   ],
+   "imageCredit": "Photo: jbcurio, CC BY 2.0, via Flickr, cropped, resized, WebP",
+   "imageSource": "https://www.flickr.com/photos/69131582@N00/3012127954",
+   "imageLicence": "https://creativecommons.org/licenses/by/2.0/",
+   "nutrition": {
+    "kcal": 175,
+    "protein": 2,
+    "carbs": 13,
+    "fat": 14,
+    "fibre": 6,
+    "satFat": 1,
+    "iron": 0.6,
+    "zinc": 0.4,
+    "magnesium": 28,
+    "potassium": 461,
+    "top": {
+     "protein": 0,
+     "fibre": 0,
+     "satFat": 5,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "vegetable_soup",
+   "name": {
+    "ar": "شوربة خضار",
+    "en": "Vegetable soup"
+   },
+   "mealType": "lunch",
+   "protein": "vegetables",
+   "minutes": 45,
+   "servings": 4,
+   "image": "",
+   "tags": [
+    "vegetarian",
+    "شوربة",
+    "soup"
+   ],
+   "groups": [
+    "soups",
+    "vegetarian"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "جزر",
+      "en": "Carrots"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "بطاطس",
+      "en": "Potatoes"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "كوسة",
+      "en": "Zucchini"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onion"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "طماطم",
+      "en": "Tomatoes"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "كرفس",
+      "en": "Celery stalk"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت",
+      "en": "Oil"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "قطّع الخضار مكعبات صغيرة.",
+      "en": "Dice the vegetables small."
+     }
+    },
+    {
+     "text": {
+      "ar": "شوّح البصل والكرفس في الزيت.",
+      "en": "Fry the onion and celery in oil."
+     },
+     "timerMinutes": 5
+    },
+    {
+     "text": {
+      "ar": "ضيف باقي الخضار و٦ كوب مية والملح، وسيبها لحد ما تستوي.",
+      "en": "Add the rest of the vegetables, 6 cups of water and salt, and cook until tender."
+     },
+     "timerMinutes": 25
+    },
+    {
+     "text": {
+      "ar": "سيبها قطع أو اضربها في الخلاط.",
+      "en": "Leave chunky or blend smooth."
+     }
+    }
+   ],
+   "nutrition": {
+    "kcal": 165,
+    "protein": 4,
+    "carbs": 23,
+    "fat": 7,
+    "fibre": 4,
+    "satFat": 1,
+    "iron": 1.2,
+    "zinc": 0.7,
+    "magnesium": 44,
+    "potassium": 807,
+    "top": {
+     "protein": 1,
+     "fibre": 1,
+     "satFat": 6,
+     "iron": 1,
+     "zinc": 1,
+     "magnesium": 1,
+     "potassium": 1
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "roz_meammar",
+   "name": {
+    "ar": "أرز معمّر",
+    "en": "Roz meammar (baked creamy rice)"
+   },
+   "mealType": "lunch",
+   "protein": "vegetables",
+   "minutes": 90,
+   "servings": 6,
+   "minServings": 2,
+   "image": "",
+   "tags": [
+    "vegetarian",
+    "فرن",
+    "فلاحي"
+   ],
+   "groups": [
+    "oven",
+    "riceAndPasta",
+    "vegetarian"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "أرز مصري",
+      "en": "Egyptian rice"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "لبن",
+      "en": "Milk"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "قشطة",
+      "en": "Clotted cream"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "زبدة",
+      "en": "Butter"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح",
+      "en": "Salt"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اغسل الأرز وانقعه نص ساعة.",
+      "en": "Rinse the rice and soak for half an hour."
+     },
+     "timerMinutes": 30
+    },
+    {
+     "text": {
+      "ar": "ادهن برام فخار أو صينية بالزبدة وحط الأرز والملح.",
+      "en": "Butter a clay pot or tray and add the rice and salt."
+     }
+    },
+    {
+     "text": {
+      "ar": "سخّن اللبن مع كوب مية وصبّه على الأرز.",
+      "en": "Heat the milk with a cup of water and pour over the rice."
+     }
+    },
+    {
+     "text": {
+      "ar": "وزّع القشطة على الوش ودخّله فرن ١٨٠ درجة لحد ما يشرب ويحمر.",
+      "en": "Spread the cream on top and bake at 180 °C until absorbed and golden."
+     },
+     "timerMinutes": 60
+    }
+   ],
+   "nutrition": {
+    "kcal": 500,
+    "protein": 9,
+    "carbs": 60,
+    "fat": 24,
+    "fibre": 1,
+    "satFat": 15,
+    "iron": 0.6,
+    "zinc": 1.3,
+    "magnesium": 30,
+    "potassium": 251,
+    "top": {
+     "protein": 0,
+     "fibre": 0,
+     "satFat": 2,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 1
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "macarona_red_sauce",
+   "name": {
+    "ar": "مكرونة بالصلصة",
+    "en": "Pasta in tomato sauce"
+   },
+   "mealType": "lunch",
+   "protein": "vegetables",
+   "minutes": 30,
+   "servings": 4,
+   "image": "",
+   "tags": [
+    "vegetarian",
+    "مكرونة",
+    "pasta",
+    "سريع"
+   ],
+   "groups": [
+    "riceAndPasta",
+    "vegetarian"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "مكرونة",
+      "en": "Pasta"
+     },
+     "quantity": 500,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     }
+    },
+    {
+     "name": {
+      "ar": "صلصة طماطم",
+      "en": "Tomato sauce"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل مفروم",
+      "en": "Onion, chopped"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت",
+      "en": "Oil"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اسلق المكرونة في مية بملح وصفّيها.",
+      "en": "Boil the pasta in salted water and drain."
+     },
+     "timerMinutes": 10
+    },
+    {
+     "text": {
+      "ar": "شوّح البصل والثوم في الزيت.",
+      "en": "Fry the onion and garlic in oil."
+     },
+     "timerMinutes": 5
+    },
+    {
+     "text": {
+      "ar": "ضيف الصلصة والملح والفلفل وسيبها تتسبك.",
+      "en": "Add tomato sauce, salt and pepper and simmer until thick."
+     },
+     "timerMinutes": 10
+    },
+    {
+     "text": {
+      "ar": "قلّب المكرونة في الصلصة.",
+      "en": "Toss the pasta with the sauce."
+     }
+    }
+   ],
+   "nutrition": {
+    "kcal": 570,
+    "protein": 18,
+    "carbs": 103,
+    "fat": 9,
+    "fibre": 6,
+    "satFat": 1,
+    "iron": 2.9,
+    "zinc": 2.1,
+    "magnesium": 88,
+    "potassium": 692,
+    "top": {
+     "protein": 0,
+     "fibre": 0,
+     "satFat": 4,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 1
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "eggah",
+   "name": {
+    "ar": "عجة بالبقدونس",
+    "en": "Egyptian herb omelette (eggah)"
+   },
+   "mealType": "lunch",
+   "protein": "eggs",
+   "minutes": 25,
+   "servings": 4,
+   "image": "assets/images/dishes/eggah.webp",
+   "tags": [
+    "vegetarian",
+    "سريع",
+    "بيض"
+   ],
+   "groups": [
+    "vegetarian"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "بيض",
+      "en": "Eggs"
+     },
+     "quantity": 6,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "بقدونس مفروم",
+      "en": "Chopped parsley"
+     },
+     "quantity": 0.5,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل مبشور",
+      "en": "Onion, grated"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "دقيق",
+      "en": "Flour"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "كمون",
+      "en": "Cumin"
+     },
+     "quantity": 0.5,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت",
+      "en": "Oil"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اخفق البيض مع البقدونس والبصل والدقيق والكمون والملح.",
+      "en": "Beat the eggs with parsley, onion, flour, cumin and salt."
+     }
+    },
+    {
+     "text": {
+      "ar": "سخّن الزيت في طاسة وصبّ الخليط.",
+      "en": "Heat the oil in a pan and pour in the mixture."
+     }
+    },
+    {
+     "text": {
+      "ar": "سيبها على نار هادية لحد ما تتماسك، واقلبها على الناحية التانية.",
+      "en": "Cook on low heat until set, then flip."
+     },
+     "timerMinutes": 10
+    },
+    {
+     "text": {
+      "ar": "قدّمها مع عيش وسلطة أو جنب أرز وخضار.",
+      "en": "Serve with bread and salad, or beside rice and vegetables."
+     }
+    }
+   ],
+   "imageCredit": "Photo: Ruth and Dave, CC BY 2.0, via Flickr, resized, WebP",
+   "imageSource": "https://www.flickr.com/photos/95142644@N00/52144895874",
+   "imageLicence": "https://creativecommons.org/licenses/by/2.0/",
+   "nutrition": {
+    "kcal": 225,
+    "protein": 10,
+    "carbs": 7,
+    "fat": 17,
+    "fibre": 1,
+    "satFat": 3,
+    "iron": 1.9,
+    "zinc": 1.1,
+    "magnesium": 16,
+    "potassium": 189,
+    "top": {
+     "protein": 0,
+     "fibre": 2,
+     "satFat": 0,
+     "iron": 0,
+     "zinc": 0,
+     "magnesium": 0,
+     "potassium": 0
+    },
+    "satFatFromSkin": false
+   }
+  },
+  {
+   "id": "roz_bel_khalta",
+   "name": {
+    "ar": "أرز بالخلطة",
+    "en": "Rice with liver and nuts"
+   },
+   "mealType": "lunch",
+   "protein": "mixed",
+   "minutes": 60,
+   "servings": 6,
+   "minServings": 4,
+   "image": "",
+   "tags": [
+    "عزومة",
+    "رز"
+   ],
+   "groups": [
+    "riceAndPasta"
+   ],
+   "ingredients": [
+    {
+     "name": {
+      "ar": "أرز مصري",
+      "en": "Egyptian rice"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "كبد وقوانص فراخ",
+      "en": "Chicken livers and gizzards"
+     },
+     "quantity": 300,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     },
+     "buy": {
+      "step": 250
+     }
+    },
+    {
+     "name": {
+      "ar": "لحمة مفرومة",
+      "en": "Minced beef"
+     },
+     "quantity": 200,
+     "unit": {
+      "ar": "جرام",
+      "en": "g"
+     },
+     "buy": {
+      "step": 250
+     }
+    },
+    {
+     "name": {
+      "ar": "مكسرات وزبيب",
+      "en": "Nuts and raisins"
+     },
+     "quantity": 0.5,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل مفروم",
+      "en": "Onion, chopped"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "شوربة فراخ",
+      "en": "Chicken broth"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "سمنة",
+      "en": "Ghee"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "قرفة وحبهان",
+      "en": "Cinnamon and cardamom"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح وفلفل",
+      "en": "Salt and pepper"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اسلق القوانص لحد ما تطرى وقطّعها صغير.",
+      "en": "Boil the gizzards until tender and chop small."
+     },
+     "timerMinutes": 30
+    },
+    {
+     "text": {
+      "ar": "شوّح البصل واللحمة والكبد والقوانص في السمنة مع البهارات.",
+      "en": "Fry the onion, beef, livers and gizzards in ghee with the spices."
+     },
+     "timerMinutes": 10
+    },
+    {
+     "text": {
+      "ar": "ضيف الأرز وقلّب، وبعدين الشوربة والملح، وسيبه على نار هادية.",
+      "en": "Stir in the rice, add the broth and salt, and cook on low heat."
+     },
+     "timerMinutes": 20
+    },
+    {
+     "text": {
+      "ar": "حمّر المكسرات والزبيب في سمنة وزيّن بيهم الوش.",
+      "en": "Toast the nuts and raisins in ghee and scatter on top."
+     },
+     "timerMinutes": 3
+    }
+   ],
+   "nutrition": {
+    "kcal": 540,
+    "protein": 23,
+    "carbs": 65,
+    "fat": 20,
+    "fibre": 2,
+    "satFat": 8,
+    "iron": 4.7,
+    "zinc": 3.9,
+    "magnesium": 55,
+    "potassium": 503,
+    "top": {
+     "protein": 1,
+     "fibre": 3,
+     "satFat": 6,
+     "iron": 1,
+     "zinc": 2,
+     "magnesium": 3,
+     "potassium": 5
+    },
+    "satFatFromSkin": false
+   }
+  }
+ ]
+}
