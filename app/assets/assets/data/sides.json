@@ -1,0 +1,1026 @@
+{
+ "version": 1,
+ "sides": [
+  {
+   "id": "side_tahini_salad",
+   "name": {
+    "ar": "سلطة طحينة",
+    "en": "Tahini salad"
+   },
+   "mealType": "lunch",
+   "protein": "legumes",
+   "minutes": 5,
+   "servings": 4,
+   "image": "assets/images/sides/tahini_salad.webp",
+   "ingredients": [
+    {
+     "name": {
+      "ar": "طحينة",
+      "en": "Tahini"
+     },
+     "quantity": 0.5,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "ليمون",
+      "en": "Lemon"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "كمون",
+      "en": "Cumin"
+     },
+     "quantity": 0.5,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح",
+      "en": "Salt"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اخلط الطحينة مع عصير الليمون والثوم المهروس والكمون ورشة ملح.",
+      "en": "Whisk the tahini with the lemon juice, crushed garlic, cumin and a pinch of salt."
+     }
+    },
+    {
+     "text": {
+      "ar": "زوّد مية ساقعة شوية شوية وانت بتقلّب لحد ما تبقى ناعمة وكريمي.",
+      "en": "Add cold water a little at a time, stirring, until it is smooth and creamy."
+     }
+    },
+    {
+     "text": {
+      "ar": "دوق واظبط الملح والليمون، وقدّمها.",
+      "en": "Taste, adjust the salt and lemon, and serve."
+     }
+    }
+   ],
+   "imageCredit": "Photo: Miansari66, CC0, via Wikimedia Commons, cropped, resized, WebP",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Tahini_Sauce.JPG",
+   "imageLicence": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+   "id": "side_baladi_salad",
+   "name": {
+    "ar": "سلطة بلدي",
+    "en": "Baladi salad"
+   },
+   "mealType": "lunch",
+   "protein": "vegetables",
+   "minutes": 10,
+   "servings": 4,
+   "image": "assets/images/sides/baladi_salad.webp",
+   "ingredients": [
+    {
+     "name": {
+      "ar": "طماطم",
+      "en": "Tomatoes"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "خيار",
+      "en": "Cucumbers"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "بصل",
+      "en": "Onion"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "بقدونس",
+      "en": "Parsley"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حزمة",
+      "en": "bunch"
+     }
+    },
+    {
+     "name": {
+      "ar": "ليمون",
+      "en": "Lemon"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت زيتون",
+      "en": "Olive oil"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "كمون",
+      "en": "Cumin"
+     },
+     "quantity": 0.5,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح",
+      "en": "Salt"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "قطّع الطماطم والخيار والبصل مكعبات صغيرة، وافرم البقدونس.",
+      "en": "Dice the tomatoes, cucumbers and onion small, and chop the parsley."
+     }
+    },
+    {
+     "text": {
+      "ar": "ضيف عصير الليمون وزيت الزيتون والكمون والملح.",
+      "en": "Add the lemon juice, olive oil, cumin and salt."
+     }
+    },
+    {
+     "text": {
+      "ar": "قلّب وقدّمها على طول عشان تفضل مقرمشة.",
+      "en": "Toss and serve right away so it stays crisp."
+     }
+    }
+   ],
+   "imageCredit": "Photo: Gila Brand, CC BY 2.5, via Wikimedia Commons, cropped, resized, WebP",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Salad.jpg",
+   "imageLicence": "https://creativecommons.org/licenses/by/2.5"
+  },
+  {
+   "id": "side_mixed_pickles",
+   "name": {
+    "ar": "مخلل مشكل",
+    "en": "Mixed pickles"
+   },
+   "mealType": "lunch",
+   "protein": "vegetables",
+   "minutes": 0,
+   "servings": 4,
+   "image": "assets/images/sides/mixed_pickles.webp",
+   "ingredients": [
+    {
+     "name": {
+      "ar": "مخلل مشكل",
+      "en": "Mixed pickles"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "طلّع المخلل من البرطمان وصفّيه.",
+      "en": "Take the pickles out of the jar and drain them."
+     }
+    },
+    {
+     "text": {
+      "ar": "لو مالح زيادة اشطفه بسرعة، وقدّمه في طبق صغير.",
+      "en": "Rinse quickly if it is too salty, then serve in a small bowl."
+     }
+    }
+   ],
+   "imageCredit": "Photo: Losttraveller, CC BY-SA 3.0, via Wikimedia Commons, resized, WebP",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Torshi_Karoleen_Lindberg.jpg",
+   "imageLicence": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+   "id": "side_vermicelli_rice",
+   "name": {
+    "ar": "رز بالشعرية",
+    "en": "Vermicelli rice"
+   },
+   "mealType": "lunch",
+   "protein": "vegetables",
+   "minutes": 30,
+   "servings": 4,
+   "image": "assets/images/sides/vermicelli_rice.webp",
+   "ingredients": [
+    {
+     "name": {
+      "ar": "أرز مصري",
+      "en": "Egyptian rice"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "شعرية",
+      "en": "Vermicelli"
+     },
+     "quantity": 0.5,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت أو سمنة",
+      "en": "Oil or ghee"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح",
+      "en": "Salt"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اغسل الأرز وصفّيه كويس.",
+      "en": "Rinse the rice and drain it well."
+     }
+    },
+    {
+     "text": {
+      "ar": "حمّر الشعرية في الزيت أو السمنة لحد ما تبقى دهبي.",
+      "en": "Stir the vermicelli in the hot oil or ghee until golden."
+     }
+    },
+    {
+     "text": {
+      "ar": "ضيف الأرز والملح وقلّب دقيقة، وبعدين حط كوبين ونص مية سخنة.",
+      "en": "Add the rice and salt, stir for a minute, then pour in 2½ cups of hot water."
+     }
+    },
+    {
+     "text": {
+      "ar": "أول ما المية تتشرب تقريبًا، غطّي الحلة وسيبها على أهدى نار.",
+      "en": "When the water is almost absorbed, cover and cook on the lowest heat."
+     },
+     "timerMinutes": 15
+    }
+   ],
+   "imageCredit": "Photo: El Mono Español, CC BY-SA 4.0, via Wikimedia Commons, cropped, resized, WebP",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Arabic_rice.jpg",
+   "imageLicence": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "id": "side_baba_ghanoush",
+   "name": {
+    "ar": "بابا غنوج",
+    "en": "Baba ghanoush"
+   },
+   "mealType": "lunch",
+   "protein": "vegetables",
+   "minutes": 35,
+   "servings": 4,
+   "image": "assets/images/sides/baba_ghanoush.webp",
+   "ingredients": [
+    {
+     "name": {
+      "ar": "بتنجان رومي",
+      "en": "Eggplants"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "طحينة",
+      "en": "Tahini"
+     },
+     "quantity": 3,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ليمون",
+      "en": "Lemon"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "بقدونس",
+      "en": "Parsley"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حزمة",
+      "en": "bunch"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت زيتون",
+      "en": "Olive oil"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "معلقة كبيرة",
+      "en": "tbsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح",
+      "en": "Salt"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "خرّم البتنجان بالشوكة واشويه وانت بتقلّبه لحد ما القشر يتحرق ومن جوه يطرى.",
+      "en": "Prick the eggplants with a fork and grill them, turning, until the skin is charred and the inside is soft."
+     },
+     "timerMinutes": 25
+    },
+    {
+     "text": {
+      "ar": "قشّره وسيبه يصفّي ميته، واهرسه بالشوكة.",
+      "en": "Peel, let the liquid drain, and mash with a fork."
+     }
+    },
+    {
+     "text": {
+      "ar": "اخلطه مع الطحينة وعصير الليمون والثوم المهروس والملح، وزيّنه ببقدونس وزيت زيتون.",
+      "en": "Mix in the tahini, lemon juice, crushed garlic and salt. Top with parsley and olive oil."
+     }
+    }
+   ],
+   "imageCredit": "Photo: Breville USA, CC BY 2.0, via Wikimedia Commons, cropped, resized, WebP",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Baba_Ganoush_05of05_(8735238183).jpg",
+   "imageLicence": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+   "id": "side_cucumber_yoghurt",
+   "name": {
+    "ar": "سلطة زبادي بالخيار",
+    "en": "Cucumber yoghurt salad"
+   },
+   "mealType": "lunch",
+   "protein": "vegetables",
+   "minutes": 5,
+   "servings": 4,
+   "image": "assets/images/sides/cucumber_yoghurt.webp",
+   "ingredients": [
+    {
+     "name": {
+      "ar": "زبادي",
+      "en": "Plain yoghurt"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "خيار",
+      "en": "Cucumbers"
+     },
+     "quantity": 2,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "نعناع ناشف",
+      "en": "Dried mint"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "معلقة صغيرة",
+      "en": "tsp"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح",
+      "en": "Salt"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "قطّع الخيار مكعبات صغيرة، أو ابشره واعصر ميته.",
+      "en": "Dice the cucumbers small, or grate them and squeeze out the water."
+     }
+    },
+    {
+     "text": {
+      "ar": "اخلطه مع الزبادي والثوم المهروس والنعناع والملح.",
+      "en": "Mix with the yoghurt, crushed garlic, mint and salt."
+     }
+    },
+    {
+     "text": {
+      "ar": "سيبها في التلاجة لحد ما تقدّم.",
+      "en": "Keep it in the fridge until you serve."
+     }
+    }
+   ],
+   "imageCredit": "Photo: El Mono Español, CC BY-SA 4.0, via Wikimedia Commons, cropped, resized, WebP",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Yogurt_with_cucumber;_Yogur_con_pepino_(Las_Siete_Orillas_project).jpg",
+   "imageLicence": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "id": "side_garlic_dip",
+   "name": {
+    "ar": "تومية",
+    "en": "Garlic dip (tomeya)"
+   },
+   "mealType": "lunch",
+   "protein": "vegetables",
+   "minutes": 10,
+   "servings": 4,
+   "image": "assets/images/sides/garlic_dip.webp",
+   "ingredients": [
+    {
+     "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+     },
+     "quantity": 8,
+     "unit": {
+      "ar": "فص",
+      "en": "clove"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت",
+      "en": "Oil"
+     },
+     "quantity": 0.75,
+     "unit": {
+      "ar": "كوب",
+      "en": "cup"
+     }
+    },
+    {
+     "name": {
+      "ar": "ليمون",
+      "en": "Lemon"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح",
+      "en": "Salt"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "اضرب الثوم مع الملح وشوية عصير ليمون لحد ما ينعم.",
+      "en": "Blend the garlic with the salt and a little lemon juice until smooth."
+     }
+    },
+    {
+     "text": {
+      "ar": "والخلاط شغّال، نزّل الزيت خيط رفيع لحد ما تتقل وتبيضّ.",
+      "en": "With the blender running, add the oil in a very thin stream until it is thick and white."
+     }
+    },
+    {
+     "text": {
+      "ar": "ضيف باقي عصير الليمون واضرب تاني، وقدّمها ساقعة.",
+      "en": "Blend in the rest of the lemon juice and serve cold."
+     }
+    }
+   ],
+   "imageCredit": "Photo: Miansari66, CC0, via Wikimedia Commons, cropped, resized, WebP",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Toum_(Lebanese_Garlic_Sauce).JPG",
+   "imageLicence": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+   "id": "side_flatbread",
+   "name": {
+    "ar": "عيش بلدي سخن",
+    "en": "Warm flatbread"
+   },
+   "mealType": "lunch",
+   "protein": "vegetables",
+   "minutes": 5,
+   "servings": 4,
+   "image": "assets/images/sides/flatbread.webp",
+   "ingredients": [
+    {
+     "name": {
+      "ar": "عيش بلدي",
+      "en": "Egyptian flatbread"
+     },
+     "quantity": 4,
+     "unit": {
+      "ar": "حبة",
+      "en": "pc"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "سخّن العيش في طاسة ناشفة أو على نار هادية، نص دقيقة على كل وش.",
+      "en": "Warm the bread in a dry pan or over a low flame, half a minute on each side."
+     }
+    },
+    {
+     "text": {
+      "ar": "لفّه في فوطة نضيفة عشان يفضل طري.",
+      "en": "Wrap it in a clean cloth so it stays soft."
+     }
+    }
+   ],
+   "imageCredit": "Photo: Ajale, CC0, via Wikimedia Commons, resized, WebP",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Arabic_Bread_Pita.jpg",
+   "imageLicence": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+   "id": "side_fries",
+   "name": {
+    "ar": "بطاطس محمّرة",
+    "en": "Fried potatoes"
+   },
+   "mealType": "lunch",
+   "protein": "vegetables",
+   "minutes": 25,
+   "servings": 4,
+   "image": "assets/images/sides/fries.webp",
+   "ingredients": [
+    {
+     "name": {
+      "ar": "بطاطس",
+      "en": "Potatoes"
+     },
+     "quantity": 1,
+     "unit": {
+      "ar": "كيلو",
+      "en": "kg"
+     }
+    },
+    {
+     "name": {
+      "ar": "زيت للقلي",
+      "en": "Oil for frying"
+     }
+    },
+    {
+     "name": {
+      "ar": "ملح",
+      "en": "Salt"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "text": {
+      "ar": "قطّع البطاطس صوابع، واغسلها ونشّفها كويس جدًا.",
+      "en": "Cut the potatoes into sticks, rinse them, and dry them very well."
+     }
+    },
+    {
+     "text": {
+      "ar": "حمّرها في زيت سخن على دفعات صغيرة لحد ما تبقى دهبي ومقرمشة.",
+      "en": "Fry in hot oil in small batches until golden and crisp."
+     }
+    },
+    {
+     "text": {
+      "ar": "صفّيها على ورق مطبخ ورش الملح وهي سخنة.",
+      "en": "Drain on kitchen paper and sprinkle with salt while hot."
+     }
+    }
+   ],
+   "imageCredit": "Photo: secretlondon123 from London, England, CC BY-SA 2.0, via Wikimedia Commons, cropped, resized, WebP",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Chips_(2923646805).jpg",
+   "imageLicence": "https://creativecommons.org/licenses/by-sa/2.0"
+  }
+ ],
+ "pairs": {
+  "koshari": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "molokhia_chicken": [
+   "side_vermicelli_rice",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "mahshi_mix": [
+   "side_cucumber_yoghurt",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "fattah": [
+   "side_baladi_salad",
+   "side_mixed_pickles",
+   "side_cucumber_yoghurt"
+  ],
+  "sayadeya": [
+   "side_tahini_salad",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "bamya_beef": [
+   "side_vermicelli_rice",
+   "side_baladi_salad",
+   "side_mixed_pickles",
+   "side_flatbread"
+  ],
+  "chicken_potato_tray": [
+   "side_vermicelli_rice",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "chicken_pane": [
+   "side_fries",
+   "side_baladi_salad",
+   "side_mixed_pickles",
+   "side_garlic_dip"
+  ],
+  "grilled_chicken": [
+   "side_garlic_dip",
+   "side_baladi_salad",
+   "side_baba_ghanoush",
+   "side_vermicelli_rice"
+  ],
+  "chicken_shawarma": [
+   "side_garlic_dip",
+   "side_mixed_pickles",
+   "side_fries",
+   "side_baladi_salad"
+  ],
+  "shish_tawook": [
+   "side_garlic_dip",
+   "side_baladi_salad",
+   "side_fries",
+   "side_mixed_pickles"
+  ],
+  "fried_chicken_vermicelli_rice": [
+   "side_baladi_salad",
+   "side_mixed_pickles",
+   "side_tahini_salad"
+  ],
+  "hamam_mahshi": [
+   "side_baladi_salad",
+   "side_mixed_pickles",
+   "side_cucumber_yoghurt"
+  ],
+  "roast_duck": [
+   "side_vermicelli_rice",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "white_sauce_chicken_pasta": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "chicken_orzo_soup": [
+   "side_flatbread",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "chicken_freekeh": [
+   "side_baladi_salad",
+   "side_cucumber_yoghurt",
+   "side_mixed_pickles"
+  ],
+  "macarona_bechamel": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "kofta_grilled": [
+   "side_tahini_salad",
+   "side_baladi_salad",
+   "side_mixed_pickles",
+   "side_flatbread"
+  ],
+  "dawood_basha": [
+   "side_vermicelli_rice",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "hawawshi": [
+   "side_tahini_salad",
+   "side_mixed_pickles",
+   "side_baladi_salad"
+  ],
+  "peas_carrots_beef": [
+   "side_vermicelli_rice",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "green_beans_beef": [
+   "side_vermicelli_rice",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "potato_stew_beef": [
+   "side_vermicelli_rice",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "taro_beef": [
+   "side_vermicelli_rice",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "spinach_beef": [
+   "side_vermicelli_rice",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "orzo_tagine_beef": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "roqaq_beef": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "kabab_halla": [
+   "side_vermicelli_rice",
+   "side_baladi_salad",
+   "side_flatbread",
+   "side_mixed_pickles"
+  ],
+  "alexandrian_liver": [
+   "side_flatbread",
+   "side_tahini_salad",
+   "side_mixed_pickles",
+   "side_baladi_salad"
+  ],
+  "lamb_leg": [
+   "side_vermicelli_rice",
+   "side_baladi_salad",
+   "side_baba_ghanoush",
+   "side_mixed_pickles"
+  ],
+  "moussaka_beef": [
+   "side_flatbread",
+   "side_mixed_pickles",
+   "side_baladi_salad"
+  ],
+  "meat_shawarma": [
+   "side_tahini_salad",
+   "side_mixed_pickles",
+   "side_fries",
+   "side_baladi_salad"
+  ],
+  "kofta_tray": [
+   "side_vermicelli_rice",
+   "side_tahini_salad",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "pasta_minced_beef": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "mombar": [
+   "side_baladi_salad",
+   "side_mixed_pickles",
+   "side_flatbread"
+  ],
+  "fried_tilapia": [
+   "side_vermicelli_rice",
+   "side_tahini_salad",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "grilled_fish": [
+   "side_tahini_salad",
+   "side_vermicelli_rice",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "fish_tagine": [
+   "side_vermicelli_rice",
+   "side_baladi_salad",
+   "side_tahini_salad",
+   "side_mixed_pickles"
+  ],
+  "fish_potato_tray": [
+   "side_vermicelli_rice",
+   "side_baladi_salad",
+   "side_tahini_salad",
+   "side_mixed_pickles"
+  ],
+  "fish_fillet_pane": [
+   "side_fries",
+   "side_tahini_salad",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "sengari_fish": [
+   "side_vermicelli_rice",
+   "side_tahini_salad",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "fish_soup": [
+   "side_vermicelli_rice",
+   "side_flatbread",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "lentil_soup": [
+   "side_flatbread",
+   "side_mixed_pickles",
+   "side_baladi_salad"
+  ],
+  "white_beans": [
+   "side_vermicelli_rice",
+   "side_mixed_pickles",
+   "side_baladi_salad"
+  ],
+  "bissara": [
+   "side_flatbread",
+   "side_mixed_pickles",
+   "side_baladi_salad"
+  ],
+  "lobia": [
+   "side_vermicelli_rice",
+   "side_mixed_pickles",
+   "side_baladi_salad"
+  ],
+  "foul_nabet_soup": [
+   "side_flatbread",
+   "side_mixed_pickles",
+   "side_baladi_salad"
+  ],
+  "stuffed_vine_leaves": [
+   "side_cucumber_yoghurt",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "stuffed_cabbage": [
+   "side_cucumber_yoghurt",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "moussaka_veg": [
+   "side_flatbread",
+   "side_tahini_salad",
+   "side_mixed_pickles",
+   "side_baladi_salad"
+  ],
+  "potato_tray": [
+   "side_vermicelli_rice",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "zucchini_bechamel": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "torly": [
+   "side_vermicelli_rice",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "eggplant_garlic": [
+   "side_flatbread",
+   "side_tahini_salad",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "vegetable_soup": [
+   "side_flatbread",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "roz_meammar": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "macarona_red_sauce": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "eggah": [
+   "side_flatbread",
+   "side_baladi_salad",
+   "side_baba_ghanoush",
+   "side_mixed_pickles"
+  ],
+  "roz_bel_khalta": [
+   "side_baladi_salad",
+   "side_cucumber_yoghurt",
+   "side_mixed_pickles"
+  ]
+ }
+}
