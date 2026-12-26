@@ -823,31 +823,12 @@
    "side_baladi_salad",
    "side_mixed_pickles"
   ],
-  "green_beans_beef": [
-   "side_vermicelli_rice",
-   "side_baladi_salad",
-   "side_mixed_pickles"
-  ],
   "potato_stew_beef": [
    "side_vermicelli_rice",
    "side_baladi_salad",
    "side_mixed_pickles"
   ],
-  "taro_beef": [
-   "side_vermicelli_rice",
-   "side_baladi_salad",
-   "side_mixed_pickles"
-  ],
-  "spinach_beef": [
-   "side_vermicelli_rice",
-   "side_baladi_salad",
-   "side_mixed_pickles"
-  ],
   "orzo_tagine_beef": [
-   "side_baladi_salad",
-   "side_mixed_pickles"
-  ],
-  "roqaq_beef": [
    "side_baladi_salad",
    "side_mixed_pickles"
   ],
@@ -879,12 +860,6 @@
    "side_mixed_pickles",
    "side_fries",
    "side_baladi_salad"
-  ],
-  "kofta_tray": [
-   "side_vermicelli_rice",
-   "side_tahini_salad",
-   "side_baladi_salad",
-   "side_mixed_pickles"
   ],
   "pasta_minced_beef": [
    "side_baladi_salad",
@@ -952,11 +927,6 @@
    "side_mixed_pickles",
    "side_baladi_salad"
   ],
-  "lobia": [
-   "side_vermicelli_rice",
-   "side_mixed_pickles",
-   "side_baladi_salad"
-  ],
   "foul_nabet_soup": [
    "side_flatbread",
    "side_mixed_pickles",
@@ -978,11 +948,6 @@
    "side_mixed_pickles",
    "side_baladi_salad"
   ],
-  "potato_tray": [
-   "side_vermicelli_rice",
-   "side_baladi_salad",
-   "side_mixed_pickles"
-  ],
   "zucchini_bechamel": [
    "side_baladi_salad",
    "side_mixed_pickles"
@@ -1003,10 +968,6 @@
    "side_baladi_salad",
    "side_mixed_pickles"
   ],
-  "roz_meammar": [
-   "side_baladi_salad",
-   "side_mixed_pickles"
-  ],
   "macarona_red_sauce": [
    "side_baladi_salad",
    "side_mixed_pickles"
@@ -1017,9 +978,685 @@
    "side_baba_ghanoush",
    "side_mixed_pickles"
   ],
-  "roz_bel_khalta": [
+  "ful_medames": [
+   "side_flatbread",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "taameya": [
+   "side_flatbread",
+   "side_tahini_salad",
+   "side_baladi_salad"
+  ],
+  "shakshuka": [
+   "side_flatbread",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "kebab_plate": [
+   "side_tahini_salad",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "mixed_grill": [
+   "side_tahini_salad",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "kofta_pan": [
+   "side_vermicelli_rice",
+   "side_baladi_salad",
+   "side_tahini_salad"
+  ],
+  "chicken_liver_tomato": [
+   "side_flatbread",
+   "side_baladi_salad",
+   "side_tahini_salad"
+  ],
+  "turli_beef": [
+   "side_vermicelli_rice",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "goulash_meat": [
+   "side_baladi_salad",
+   "side_mixed_pickles",
+   "side_cucumber_yoghurt"
+  ],
+  "feteer_savory": [
+   "side_baladi_salad",
+   "side_mixed_pickles",
+   "side_tahini_salad"
+  ],
+  "liver_pasta": [
+   "side_baladi_salad",
+   "side_mixed_pickles",
+   "side_tahini_salad"
+  ],
+  "sausage_sogok": [
+   "side_mixed_pickles",
+   "side_fries",
+   "side_tahini_salad"
+  ],
+  "chicken_liver": [
+   "side_vermicelli_rice",
+   "side_flatbread",
+   "side_baladi_salad"
+  ],
+  "zucchini_beef": [
+   "side_vermicelli_rice",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "oven_chicken_veg": [
+   "side_vermicelli_rice",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "roast_chicken": [
+   "side_vermicelli_rice",
+   "side_fries",
+   "side_baladi_salad"
+  ],
+  "grilled_chicken_skewers": [
+   "side_garlic_dip",
+   "side_flatbread",
+   "side_baladi_salad"
+  ],
+  "stuffed_turkey": [
+   "side_baladi_salad",
+   "side_mixed_pickles",
+   "side_cucumber_yoghurt"
+  ],
+  "lamb_chops": [
+   "side_baba_ghanoush",
+   "side_baladi_salad",
+   "side_vermicelli_rice"
+  ],
+  "lamb_shank": [
+   "side_vermicelli_rice",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "roast_beef": [
+   "side_vermicelli_rice",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "shrimp_rice": [
+   "side_tahini_salad",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "shrimp_tagine": [
+   "side_vermicelli_rice",
+   "side_baladi_salad",
+   "side_tahini_salad"
+  ],
+  "fried_shrimp": [
+   "side_fries",
+   "side_tahini_salad",
+   "side_baladi_salad"
+  ],
+  "grilled_shrimp": [
+   "side_tahini_salad",
+   "side_vermicelli_rice",
+   "side_baladi_salad"
+  ],
+  "fried_calamari": [
+   "side_fries",
+   "side_tahini_salad",
+   "side_baladi_salad"
+  ],
+  "fried_sardines": [
+   "side_tahini_salad",
+   "side_flatbread",
+   "side_baladi_salad"
+  ],
+  "seafood_soup": [
+   "side_flatbread",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "seafood_pasta": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "tuna_pasta": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "stuffed_peppers": [
+   "side_cucumber_yoghurt",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "stuffed_zucchini": [
+   "side_cucumber_yoghurt",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "stuffed_eggplant": [
+   "side_vermicelli_rice",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "stuffed_tomatoes": [
+   "side_cucumber_yoghurt",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "potato_bechamel": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "lentils_taqleya": [
+   "side_flatbread",
+   "side_mixed_pickles",
+   "side_baladi_salad"
+  ],
+  "pastrami_eggs": [
+   "side_flatbread",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "chicken_soup": [
+   "side_flatbread",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "tomato_soup": [
+   "side_flatbread",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "mushroom_soup": [
+   "side_flatbread",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "mansaf": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "maqluba": [
+   "side_cucumber_yoghurt",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "maftoul": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "musakhan": [
+   "side_cucumber_yoghurt",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "sheikh_mahshi": [
+   "side_vermicelli_rice",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "shish_barak": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "mujaddara": [
+   "side_cucumber_yoghurt",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "fatteh_chickpea": [
+   "side_baladi_salad",
+   "side_mixed_pickles",
+   "side_tahini_salad"
+  ],
+  "hummus_meat": [
+   "side_baladi_salad",
+   "side_mixed_pickles",
+   "side_flatbread"
+  ],
+  "falafel_plate": [
+   "side_baladi_salad",
+   "side_mixed_pickles",
+   "side_tahini_salad"
+  ],
+  "kibbeh_fried": [
+   "side_cucumber_yoghurt",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "kibbeh_quince": [
+   "side_vermicelli_rice",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "arayes": [
+   "side_cucumber_yoghurt",
+   "side_mixed_pickles",
+   "side_tahini_salad"
+  ],
+  "sfiha": [
+   "side_cucumber_yoghurt",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "manakish": [
    "side_baladi_salad",
    "side_cucumber_yoghurt",
+   "side_mixed_pickles"
+  ],
+  "lahm_bi_ajin": [
+   "side_cucumber_yoghurt",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "batata_harra": [
+   "side_tahini_salad",
+   "side_cucumber_yoghurt",
+   "side_baladi_salad"
+  ],
+  "murabyan": [
+   "side_baladi_salad",
+   "side_mixed_pickles",
+   "side_tahini_salad"
+  ],
+  "lentil_soup_levant": [
+   "side_flatbread",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "kabsa_chicken": [
+   "side_baladi_salad",
+   "side_mixed_pickles",
+   "side_cucumber_yoghurt"
+  ],
+  "machboos_lamb": [
+   "side_baladi_salad",
+   "side_mixed_pickles",
+   "side_cucumber_yoghurt"
+  ],
+  "machboos_chicken": [
+   "side_baladi_salad",
+   "side_mixed_pickles",
+   "side_cucumber_yoghurt"
+  ],
+  "bukhari_rice": [
+   "side_baladi_salad",
+   "side_mixed_pickles",
+   "side_cucumber_yoghurt"
+  ],
+  "mandi_chicken": [
+   "side_baladi_salad",
+   "side_mixed_pickles",
+   "side_cucumber_yoghurt"
+  ],
+  "saleeg": [
+   "side_baladi_salad",
+   "side_mixed_pickles",
+   "side_cucumber_yoghurt"
+  ],
+  "jareesh": [
+   "side_baladi_salad",
+   "side_mixed_pickles",
+   "side_cucumber_yoghurt"
+  ],
+  "thareed": [
+   "side_baladi_salad",
+   "side_mixed_pickles",
+   "side_cucumber_yoghurt"
+  ],
+  "harees": [
+   "side_baladi_salad",
+   "side_mixed_pickles",
+   "side_cucumber_yoghurt"
+  ],
+  "saltah": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "fahsa": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "masgouf": [
+   "side_baladi_salad",
+   "side_tahini_salad",
+   "side_mixed_pickles"
+  ],
+  "quzi": [
+   "side_baladi_salad",
+   "side_mixed_pickles",
+   "side_cucumber_yoghurt"
+  ],
+  "dolma_iraqi": [
+   "side_cucumber_yoghurt",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "kebab_iraqi": [
+   "side_tahini_salad",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "biryani_iraqi": [
+   "side_baladi_salad",
+   "side_cucumber_yoghurt",
+   "side_mixed_pickles"
+  ],
+  "couscous_lamb": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "couscous_veg": [
+   "side_baladi_salad",
+   "side_mixed_pickles",
+   "side_cucumber_yoghurt"
+  ],
+  "vegetable_tagine": [
+   "side_flatbread",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "chicken_tagine_olives": [
+   "side_flatbread",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "lamb_tagine_lemon": [
+   "side_flatbread",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "harira": [
+   "side_flatbread",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "pastilla": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "pastilla_seafood": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "rfissa": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "lablabi": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "ojja_seafood": [
+   "side_flatbread",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "green_beans_oil": [
+   "side_vermicelli_rice",
+   "side_flatbread",
+   "side_baladi_salad"
+  ],
+  "eggplant_fatteh": [
+   "side_baladi_salad",
+   "side_mixed_pickles",
+   "side_tahini_salad"
+  ],
+  "falafel_wrap": [
+   "side_mixed_pickles",
+   "side_fries",
+   "side_baladi_salad"
+  ],
+  "margherita_pizza": [
+   "side_baladi_salad",
+   "side_fries"
+  ],
+  "vegetable_pizza": [
+   "side_baladi_salad",
+   "side_fries"
+  ],
+  "spaghetti_bolognese": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "lasagna_beef": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "fettuccine_mushroom": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "pesto_pasta": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "mushroom_risotto": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "chicken_parmigiana": [
+   "side_baladi_salad",
+   "side_fries"
+  ],
+  "biryani_chicken": [
+   "side_cucumber_yoghurt",
+   "side_baladi_salad"
+  ],
+  "chicken_tikka": [
+   "side_garlic_dip",
+   "side_baladi_salad",
+   "side_cucumber_yoghurt"
+  ],
+  "tandoori_chicken": [
+   "side_baladi_salad",
+   "side_flatbread",
+   "side_cucumber_yoghurt"
+  ],
+  "chana_masala": [
+   "side_baladi_salad",
+   "side_flatbread",
+   "side_vermicelli_rice"
+  ],
+  "palak_paneer": [
+   "side_vermicelli_rice",
+   "side_flatbread",
+   "side_baladi_salad"
+  ],
+  "samosa": [
+   "side_baladi_salad",
+   "side_cucumber_yoghurt",
+   "side_tahini_salad"
+  ],
+  "chicken_fried_rice": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "kung_pao_chicken": [
+   "side_vermicelli_rice",
+   "side_baladi_salad"
+  ],
+  "sweet_sour_chicken": [
+   "side_vermicelli_rice",
+   "side_baladi_salad"
+  ],
+  "beef_broccoli": [
+   "side_vermicelli_rice",
+   "side_baladi_salad"
+  ],
+  "chow_mein": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "spring_rolls": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "chicken_teriyaki": [
+   "side_vermicelli_rice",
+   "side_baladi_salad"
+  ],
+  "sushi": [
+   "side_mixed_pickles",
+   "side_baladi_salad"
+  ],
+  "ramen": [
+   "side_mixed_pickles",
+   "side_baladi_salad"
+  ],
+  "shrimp_tempura": [
+   "side_fries",
+   "side_baladi_salad"
+  ],
+  "pad_thai": [
+   "side_mixed_pickles",
+   "side_baladi_salad"
+  ],
+  "green_curry": [
+   "side_vermicelli_rice",
+   "side_baladi_salad"
+  ],
+  "tom_yum": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "beef_tacos": [
+   "side_fries",
+   "side_baladi_salad"
+  ],
+  "burrito": [
+   "side_fries",
+   "side_baladi_salad"
+  ],
+  "quesadilla": [
+   "side_fries",
+   "side_baladi_salad"
+  ],
+  "fajitas": [
+   "side_fries",
+   "side_baladi_salad"
+  ],
+  "chili_con_carne": [
+   "side_vermicelli_rice",
+   "side_fries",
+   "side_baladi_salad"
+  ],
+  "nachos": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "beef_burger": [
+   "side_fries",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "chicken_burger": [
+   "side_fries",
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "fried_chicken": [
+   "side_fries",
+   "side_baladi_salad"
+  ],
+  "mac_and_cheese": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "caesar_salad": [
+   "side_fries",
+   "side_baladi_salad"
+  ],
+  "chicken_wings": [
+   "side_fries",
+   "side_baladi_salad"
+  ],
+  "beef_steak": [
+   "side_fries",
+   "side_baladi_salad"
+  ],
+  "grilled_salmon": [
+   "side_baladi_salad",
+   "side_fries"
+  ],
+  "fish_and_chips": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "adana_kebab": [
+   "side_baladi_salad",
+   "side_cucumber_yoghurt",
+   "side_mixed_pickles"
+  ],
+  "iskender": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "pide": [
+   "side_cucumber_yoghurt",
+   "side_baladi_salad"
+  ],
+  "manti": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "moussaka_greek": [
+   "side_baladi_salad",
+   "side_fries"
+  ],
+  "paella": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "spanish_omelette": [
+   "side_baladi_salad",
+   "side_fries"
+  ],
+  "ratatouille": [
+   "side_baladi_salad",
+   "side_flatbread"
+  ],
+  "quiche": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "bibimbap": [
+   "side_mixed_pickles",
+   "side_baladi_salad"
+  ],
+  "korean_fried_chicken": [
+   "side_fries",
+   "side_mixed_pickles"
+  ],
+  "nasi_goreng": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "satay": [
+   "side_mixed_pickles",
+   "side_baladi_salad"
+  ],
+  "pho": [
+   "side_baladi_salad",
+   "side_mixed_pickles"
+  ],
+  "minestrone": [
+   "side_baladi_salad",
+   "side_flatbread"
+  ],
+  "spanakopita": [
+   "side_baladi_salad",
+   "side_flatbread"
+  ],
+  "gazpacho": [
+   "side_baladi_salad",
+   "side_flatbread"
+  ],
+  "penne_arrabbiata": [
+   "side_baladi_salad",
    "side_mixed_pickles"
   ]
  }
