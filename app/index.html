@@ -23,7 +23,9 @@
   <title>غدّيني · Ghadeeny</title>
   <link rel="manifest" href="manifest.json">
   <style>
-    html, body { margin: 0; height: 100%; background: #F2FAFA; }
+    /* --page follows the app's light or dark look (page_colour_web.dart),
+       so Safari's bars match it. */
+    html, body { margin: 0; height: 100%; background: var(--page, #F2FAFA); }
     /* Phones: the app fills the screen. */
     #app { position: fixed; inset: 0; }
     #note { display: none; }
