@@ -22,6 +22,9 @@
     "streetFood",
     "vegetarian"
    ],
+   "allergens": [
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -226,6 +229,9 @@
    "groups": [
     "stews"
    ],
+   "allergens": [
+    "dairy"
+   ],
    "ingredients": [
     {
      "name": {
@@ -398,6 +404,7 @@
     "mahshi",
     "vegetarian"
    ],
+   "allergens": [],
    "ingredients": [
     {
      "name": {
@@ -584,6 +591,10 @@
    "groups": [
     "riceAndPasta"
    ],
+   "allergens": [
+    "dairy",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -758,6 +769,9 @@
     "riceAndPasta",
     "seafood"
    ],
+   "allergens": [
+    "fish"
+   ],
    "ingredients": [
     {
      "name": {
@@ -927,6 +941,9 @@
    "groups": [
     "stews"
    ],
+   "allergens": [
+    "dairy"
+   ],
    "ingredients": [
     {
      "name": {
@@ -1089,6 +1106,7 @@
    "groups": [
     "oven"
    ],
+   "allergens": [],
    "ingredients": [
     {
      "name": {
@@ -1288,6 +1306,10 @@
    "groups": [
     "fried"
    ],
+   "allergens": [
+    "eggs",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -1449,6 +1471,11 @@
    ],
    "groups": [
     "grills"
+   ],
+   "allergens": [
+    "dairy",
+    "gluten",
+    "sesame"
    ],
    "ingredients": [
     {
@@ -1620,6 +1647,11 @@
     "grills",
     "streetFood"
    ],
+   "allergens": [
+    "dairy",
+    "gluten",
+    "sesame"
+   ],
    "ingredients": [
     {
      "name": {
@@ -1790,6 +1822,10 @@
    ],
    "groups": [
     "grills"
+   ],
+   "allergens": [
+    "dairy",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -1969,6 +2005,10 @@
    "groups": [
     "riceAndPasta"
    ],
+   "allergens": [
+    "dairy",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -2141,6 +2181,10 @@
    "groups": [
     "mahshi"
    ],
+   "allergens": [
+    "dairy",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -2297,6 +2341,9 @@
    ],
    "groups": [
     "oven"
+   ],
+   "allergens": [
+    "gluten"
    ],
    "ingredients": [
     {
@@ -2479,6 +2526,10 @@
    "groups": [
     "riceAndPasta"
    ],
+   "allergens": [
+    "dairy",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -2652,6 +2703,10 @@
    "groups": [
     "soups"
    ],
+   "allergens": [
+    "dairy",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -2819,6 +2874,11 @@
    "groups": [
     "riceAndPasta"
    ],
+   "allergens": [
+    "nuts",
+    "dairy",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -2982,6 +3042,11 @@
    "groups": [
     "oven",
     "riceAndPasta"
+   ],
+   "allergens": [
+    "dairy",
+    "eggs",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -3174,6 +3239,10 @@
    "groups": [
     "grills"
    ],
+   "allergens": [
+    "gluten",
+    "sesame"
+   ],
    "ingredients": [
     {
      "name": {
@@ -3318,6 +3387,7 @@
    "groups": [
     "stews"
    ],
+   "allergens": [],
    "ingredients": [
     {
      "name": {
@@ -3486,6 +3556,10 @@
    "groups": [
     "oven",
     "streetFood"
+   ],
+   "allergens": [
+    "dairy",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -3657,6 +3731,9 @@
    "groups": [
     "stews"
    ],
+   "allergens": [
+    "dairy"
+   ],
    "ingredients": [
     {
      "name": {
@@ -3808,6 +3885,9 @@
    "groups": [
     "stews",
     "oven"
+   ],
+   "allergens": [
+    "dairy"
    ],
    "ingredients": [
     {
@@ -3970,6 +4050,10 @@
     "stews",
     "oven"
    ],
+   "allergens": [
+    "dairy",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -4114,6 +4198,10 @@
    ],
    "groups": [
     "stews"
+   ],
+   "allergens": [
+    "dairy",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -4273,6 +4361,9 @@
     "fried",
     "streetFood"
    ],
+   "allergens": [
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -4423,6 +4514,7 @@
    "groups": [
     "oven"
    ],
+   "allergens": [],
    "ingredients": [
     {
      "name": {
@@ -4576,6 +4668,7 @@
     "stews",
     "oven"
    ],
+   "allergens": [],
    "ingredients": [
     {
      "name": {
@@ -4740,6 +4833,10 @@
     "grills",
     "streetFood"
    ],
+   "allergens": [
+    "gluten",
+    "sesame"
+   ],
    "ingredients": [
     {
      "name": {
@@ -4900,6 +4997,9 @@
    ],
    "groups": [
     "riceAndPasta"
+   ],
+   "allergens": [
+    "gluten"
    ],
    "ingredients": [
     {
@@ -5062,6 +5162,9 @@
    ],
    "groups": [
     "mahshi"
+   ],
+   "allergens": [
+    "gluten"
    ],
    "ingredients": [
     {
@@ -5259,6 +5362,11 @@
     "fried",
     "seafood"
    ],
+   "allergens": [
+    "fish",
+    "gluten",
+    "sesame"
+   ],
    "ingredients": [
     {
      "name": {
@@ -5404,6 +5512,11 @@
    "groups": [
     "grills",
     "seafood"
+   ],
+   "allergens": [
+    "fish",
+    "gluten",
+    "sesame"
    ],
    "ingredients": [
     {
@@ -5555,6 +5668,9 @@
    "groups": [
     "stews",
     "seafood"
+   ],
+   "allergens": [
+    "fish"
    ],
    "ingredients": [
     {
@@ -5725,6 +5841,9 @@
     "oven",
     "seafood"
    ],
+   "allergens": [
+    "fish"
+   ],
    "ingredients": [
     {
      "name": {
@@ -5888,6 +6007,11 @@
     "fried",
     "seafood"
    ],
+   "allergens": [
+    "eggs",
+    "fish",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -6034,6 +6158,9 @@
    "groups": [
     "oven",
     "seafood"
+   ],
+   "allergens": [
+    "fish"
    ],
    "ingredients": [
     {
@@ -6210,6 +6337,10 @@
     "soups",
     "seafood"
    ],
+   "allergens": [
+    "fish",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -6385,6 +6516,9 @@
     "soups",
     "vegetarian"
    ],
+   "allergens": [
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -6555,6 +6689,7 @@
     "stews",
     "vegetarian"
    ],
+   "allergens": [],
    "ingredients": [
     {
      "name": {
@@ -6710,6 +6845,7 @@
     "streetFood",
     "vegetarian"
    ],
+   "allergens": [],
    "ingredients": [
     {
      "name": {
@@ -6877,6 +7013,7 @@
     "soups",
     "vegetarian"
    ],
+   "allergens": [],
    "ingredients": [
     {
      "name": {
@@ -7024,6 +7161,7 @@
     "mahshi",
     "vegetarian"
    ],
+   "allergens": [],
    "ingredients": [
     {
      "name": {
@@ -7190,6 +7328,7 @@
     "mahshi",
     "vegetarian"
    ],
+   "allergens": [],
    "ingredients": [
     {
      "name": {
@@ -7366,6 +7505,9 @@
     "stews",
     "vegetarian"
    ],
+   "allergens": [
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -7528,6 +7670,10 @@
     "oven",
     "vegetarian"
    ],
+   "allergens": [
+    "dairy",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -7677,6 +7823,7 @@
     "oven",
     "vegetarian"
    ],
+   "allergens": [],
    "ingredients": [
     {
      "name": {
@@ -7846,6 +7993,9 @@
     "fried",
     "vegetarian"
    ],
+   "allergens": [
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -7989,6 +8139,7 @@
     "soups",
     "vegetarian"
    ],
+   "allergens": [],
    "ingredients": [
     {
      "name": {
@@ -8149,6 +8300,9 @@
     "riceAndPasta",
     "vegetarian"
    ],
+   "allergens": [
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -8285,6 +8439,10 @@
    ],
    "groups": [
     "vegetarian"
+   ],
+   "allergens": [
+    "eggs",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -8433,6 +8591,10 @@
    "groups": [
     "vegetarian",
     "streetFood"
+   ],
+   "allergens": [
+    "gluten",
+    "sesame"
    ],
    "ingredients": [
     {
@@ -8629,6 +8791,10 @@
     "vegetarian",
     "fried",
     "streetFood"
+   ],
+   "allergens": [
+    "gluten",
+    "sesame"
    ],
    "ingredients": [
     {
@@ -8827,6 +8993,10 @@
    ],
    "groups": [
     "vegetarian"
+   ],
+   "allergens": [
+    "eggs",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -9032,6 +9202,10 @@
    "groups": [
     "grills"
    ],
+   "allergens": [
+    "gluten",
+    "sesame"
+   ],
    "ingredients": [
     {
      "name": {
@@ -9216,6 +9390,11 @@
    ],
    "groups": [
     "grills"
+   ],
+   "allergens": [
+    "dairy",
+    "gluten",
+    "sesame"
    ],
    "ingredients": [
     {
@@ -9452,6 +9631,9 @@
    "groups": [
     "fried"
    ],
+   "allergens": [
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -9624,6 +9806,9 @@
    ],
    "groups": [
     "streetFood"
+   ],
+   "allergens": [
+    "gluten"
    ],
    "ingredients": [
     {
@@ -9812,6 +9997,9 @@
    "groups": [
     "stews",
     "oven"
+   ],
+   "allergens": [
+    "dairy"
    ],
    "ingredients": [
     {
@@ -10032,6 +10220,11 @@
    "groups": [
     "oven"
    ],
+   "allergens": [
+    "dairy",
+    "eggs",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -10220,6 +10413,10 @@
     "vegetarian",
     "oven"
    ],
+   "allergens": [
+    "dairy",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -10392,6 +10589,9 @@
    "groups": [
     "riceAndPasta",
     "streetFood"
+   ],
+   "allergens": [
+    "gluten"
    ],
    "ingredients": [
     {
@@ -10590,6 +10790,9 @@
    "groups": [
     "streetFood",
     "fried"
+   ],
+   "allergens": [
+    "gluten"
    ],
    "ingredients": [
     {
@@ -10799,6 +11002,9 @@
    "groups": [
     "fried"
    ],
+   "allergens": [
+    "dairy"
+   ],
    "ingredients": [
     {
      "name": {
@@ -10982,6 +11188,10 @@
    ],
    "groups": [
     "stews"
+   ],
+   "allergens": [
+    "dairy",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -11169,6 +11379,7 @@
    "groups": [
     "oven"
    ],
+   "allergens": [],
    "ingredients": [
     {
      "name": {
@@ -11405,6 +11616,9 @@
    "groups": [
     "oven"
    ],
+   "allergens": [
+    "dairy"
+   ],
    "ingredients": [
     {
      "name": {
@@ -11596,6 +11810,10 @@
    ],
    "groups": [
     "grills"
+   ],
+   "allergens": [
+    "dairy",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -11803,6 +12021,9 @@
    ],
    "groups": [
     "oven"
+   ],
+   "allergens": [
+    "dairy"
    ],
    "ingredients": [
     {
@@ -12031,6 +12252,7 @@
    "groups": [
     "grills"
    ],
+   "allergens": [],
    "ingredients": [
     {
      "name": {
@@ -12200,6 +12422,9 @@
    "groups": [
     "oven",
     "stews"
+   ],
+   "allergens": [
+    "dairy"
    ],
    "ingredients": [
     {
@@ -12389,6 +12614,9 @@
    ],
    "groups": [
     "oven"
+   ],
+   "allergens": [
+    "gluten"
    ],
    "ingredients": [
     {
@@ -12596,6 +12824,10 @@
     "riceAndPasta",
     "oven"
    ],
+   "allergens": [
+    "dairy",
+    "fish"
+   ],
    "ingredients": [
     {
      "name": {
@@ -12794,6 +13026,9 @@
    ],
    "groups": [
     "seafood"
+   ],
+   "allergens": [
+    "fish"
    ],
    "ingredients": [
     {
@@ -12994,6 +13229,11 @@
     "seafood",
     "fried"
    ],
+   "allergens": [
+    "eggs",
+    "fish",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -13192,6 +13432,10 @@
     "seafood",
     "grills"
    ],
+   "allergens": [
+    "dairy",
+    "fish"
+   ],
    "ingredients": [
     {
      "name": {
@@ -13373,6 +13617,11 @@
     "seafood",
     "fried"
    ],
+   "allergens": [
+    "dairy",
+    "fish",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -13548,6 +13797,11 @@
     "seafood",
     "fried"
    ],
+   "allergens": [
+    "fish",
+    "gluten",
+    "sesame"
+   ],
    "ingredients": [
     {
      "name": {
@@ -13711,6 +13965,11 @@
    "groups": [
     "seafood",
     "soups"
+   ],
+   "allergens": [
+    "dairy",
+    "fish",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -13962,6 +14221,10 @@
     "seafood",
     "riceAndPasta"
    ],
+   "allergens": [
+    "fish",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -14163,6 +14426,10 @@
     "seafood",
     "riceAndPasta"
    ],
+   "allergens": [
+    "fish",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -14337,6 +14604,7 @@
    "groups": [
     "mahshi"
    ],
+   "allergens": [],
    "ingredients": [
     {
      "name": {
@@ -14549,6 +14817,7 @@
    "groups": [
     "mahshi"
    ],
+   "allergens": [],
    "ingredients": [
     {
      "name": {
@@ -14750,6 +15019,9 @@
    "groups": [
     "mahshi",
     "oven"
+   ],
+   "allergens": [
+    "dairy"
    ],
    "ingredients": [
     {
@@ -14960,6 +15232,7 @@
     "mahshi",
     "oven"
    ],
+   "allergens": [],
    "ingredients": [
     {
      "name": {
@@ -15165,6 +15438,10 @@
     "vegetarian",
     "oven"
    ],
+   "allergens": [
+    "dairy",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -15343,6 +15620,10 @@
    ],
    "groups": [
     "vegetarian"
+   ],
+   "allergens": [
+    "dairy",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -15548,6 +15829,11 @@
    "groups": [
     "fried"
    ],
+   "allergens": [
+    "dairy",
+    "eggs",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -15689,6 +15975,9 @@
    ],
    "groups": [
     "soups"
+   ],
+   "allergens": [
+    "gluten"
    ],
    "ingredients": [
     {
@@ -15904,6 +16193,10 @@
     "vegetarian",
     "soups"
    ],
+   "allergens": [
+    "dairy",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -16111,6 +16404,10 @@
     "vegetarian",
     "soups"
    ],
+   "allergens": [
+    "dairy",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -16303,6 +16600,12 @@
    ],
    "groups": [
     "riceAndPasta"
+   ],
+   "allergens": [
+    "nuts",
+    "dairy",
+    "eggs",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -16523,6 +16826,10 @@
    ],
    "groups": [
     "riceAndPasta"
+   ],
+   "allergens": [
+    "nuts",
+    "dairy"
    ],
    "ingredients": [
     {
@@ -16763,6 +17070,9 @@
    "groups": [
     "stews"
    ],
+   "allergens": [
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -16970,6 +17280,10 @@
    "groups": [
     "oven"
    ],
+   "allergens": [
+    "nuts",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -17159,6 +17473,11 @@
    "groups": [
     "mahshi",
     "stews"
+   ],
+   "allergens": [
+    "nuts",
+    "dairy",
+    "eggs"
    ],
    "ingredients": [
     {
@@ -17378,6 +17697,12 @@
    ],
    "groups": [
     "stews"
+   ],
+   "allergens": [
+    "nuts",
+    "dairy",
+    "eggs",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -17606,6 +17931,7 @@
     "vegetarian",
     "riceAndPasta"
    ],
+   "allergens": [],
    "ingredients": [
     {
      "name": {
@@ -17758,6 +18084,12 @@
    "groups": [
     "vegetarian",
     "streetFood"
+   ],
+   "allergens": [
+    "nuts",
+    "dairy",
+    "gluten",
+    "sesame"
    ],
    "ingredients": [
     {
@@ -17975,6 +18307,11 @@
    "groups": [
     "streetFood"
    ],
+   "allergens": [
+    "nuts",
+    "gluten",
+    "sesame"
+   ],
    "ingredients": [
     {
      "name": {
@@ -18186,6 +18523,10 @@
     "vegetarian",
     "fried",
     "streetFood"
+   ],
+   "allergens": [
+    "gluten",
+    "sesame"
    ],
    "ingredients": [
     {
@@ -18430,6 +18771,11 @@
    "groups": [
     "fried"
    ],
+   "allergens": [
+    "nuts",
+    "dairy",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -18617,6 +18963,9 @@
    ],
    "groups": [
     "stews"
+   ],
+   "allergens": [
+    "gluten"
    ],
    "ingredients": [
     {
@@ -18861,6 +19210,9 @@
     "grills",
     "streetFood"
    ],
+   "allergens": [
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -19055,6 +19407,11 @@
    ],
    "groups": [
     "oven"
+   ],
+   "allergens": [
+    "nuts",
+    "dairy",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -19285,6 +19642,11 @@
     "oven",
     "streetFood"
    ],
+   "allergens": [
+    "dairy",
+    "gluten",
+    "sesame"
+   ],
    "ingredients": [
     {
      "name": {
@@ -19475,6 +19837,9 @@
    "groups": [
     "oven",
     "streetFood"
+   ],
+   "allergens": [
+    "gluten"
    ],
    "ingredients": [
     {
@@ -19724,6 +20089,7 @@
     "vegetarian",
     "oven"
    ],
+   "allergens": [],
    "ingredients": [
     {
      "name": {
@@ -19901,6 +20267,9 @@
    "groups": [
     "seafood",
     "riceAndPasta"
+   ],
+   "allergens": [
+    "fish"
    ],
    "ingredients": [
     {
@@ -20126,6 +20495,9 @@
     "vegetarian",
     "soups"
    ],
+   "allergens": [
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -20330,6 +20702,9 @@
    ],
    "groups": [
     "riceAndPasta"
+   ],
+   "allergens": [
+    "nuts"
    ],
    "ingredients": [
     {
@@ -20572,6 +20947,9 @@
    "groups": [
     "riceAndPasta"
    ],
+   "allergens": [
+    "dairy"
+   ],
    "ingredients": [
     {
      "name": {
@@ -20797,6 +21175,9 @@
    ],
    "groups": [
     "riceAndPasta"
+   ],
+   "allergens": [
+    "dairy"
    ],
    "ingredients": [
     {
@@ -21037,6 +21418,9 @@
    ],
    "groups": [
     "riceAndPasta"
+   ],
+   "allergens": [
+    "nuts"
    ],
    "ingredients": [
     {
@@ -21281,6 +21665,9 @@
     "riceAndPasta",
     "oven"
    ],
+   "allergens": [
+    "dairy"
+   ],
    "ingredients": [
     {
      "name": {
@@ -21492,6 +21879,9 @@
    "groups": [
     "riceAndPasta"
    ],
+   "allergens": [
+    "dairy"
+   ],
    "ingredients": [
     {
      "name": {
@@ -21672,6 +22062,10 @@
    ],
    "groups": [
     "stews"
+   ],
+   "allergens": [
+    "dairy",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -21882,6 +22276,9 @@
    ],
    "groups": [
     "stews"
+   ],
+   "allergens": [
+    "gluten"
    ],
    "ingredients": [
     {
@@ -22127,6 +22524,10 @@
    "groups": [
     "stews"
    ],
+   "allergens": [
+    "dairy",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -22285,6 +22686,10 @@
    ],
    "groups": [
     "stews"
+   ],
+   "allergens": [
+    "eggs",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -22546,6 +22951,9 @@
    "groups": [
     "stews"
    ],
+   "allergens": [
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -22774,6 +23182,10 @@
     "seafood",
     "grills"
    ],
+   "allergens": [
+    "fish",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -22996,6 +23408,10 @@
    "groups": [
     "oven",
     "riceAndPasta"
+   ],
+   "allergens": [
+    "nuts",
+    "dairy"
    ],
    "ingredients": [
     {
@@ -23225,6 +23641,7 @@
    "groups": [
     "mahshi"
    ],
+   "allergens": [],
    "ingredients": [
     {
      "name": {
@@ -23493,6 +23910,9 @@
    "groups": [
     "grills"
    ],
+   "allergens": [
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -23684,6 +24104,10 @@
    ],
    "groups": [
     "riceAndPasta"
+   ],
+   "allergens": [
+    "nuts",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -23931,6 +24355,10 @@
    ],
    "groups": [
     "stews"
+   ],
+   "allergens": [
+    "dairy",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -24193,6 +24621,9 @@
    "groups": [
     "vegetarian",
     "stews"
+   ],
+   "allergens": [
+    "gluten"
    ],
    "ingredients": [
     {
@@ -24464,6 +24895,9 @@
     "vegetarian",
     "stews"
    ],
+   "allergens": [
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -24734,6 +25168,9 @@
    "groups": [
     "stews"
    ],
+   "allergens": [
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -24968,6 +25405,9 @@
    "groups": [
     "stews"
    ],
+   "allergens": [
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -25193,6 +25633,9 @@
    ],
    "groups": [
     "soups"
+   ],
+   "allergens": [
+    "gluten"
    ],
    "ingredients": [
     {
@@ -25459,6 +25902,12 @@
    "groups": [
     "oven"
    ],
+   "allergens": [
+    "nuts",
+    "dairy",
+    "eggs",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -25706,6 +26155,10 @@
    "groups": [
     "seafood",
     "oven"
+   ],
+   "allergens": [
+    "fish",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -25985,6 +26438,10 @@
    "groups": [
     "stews"
    ],
+   "allergens": [
+    "dairy",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -26227,6 +26684,11 @@
     "soups",
     "streetFood"
    ],
+   "allergens": [
+    "eggs",
+    "fish",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -26450,6 +26912,11 @@
    ],
    "groups": [
     "seafood"
+   ],
+   "allergens": [
+    "eggs",
+    "fish",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -26697,6 +27164,9 @@
     "vegetarian",
     "stews"
    ],
+   "allergens": [
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -26879,6 +27349,12 @@
    ],
    "groups": [
     "oven"
+   ],
+   "allergens": [
+    "nuts",
+    "dairy",
+    "gluten",
+    "sesame"
    ],
    "ingredients": [
     {
@@ -27123,6 +27599,10 @@
    "groups": [
     "vegetarian",
     "streetFood"
+   ],
+   "allergens": [
+    "gluten",
+    "sesame"
    ],
    "ingredients": [
     {
@@ -27380,6 +27860,10 @@
     "vegetarian",
     "oven"
    ],
+   "allergens": [
+    "dairy",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -27570,6 +28054,10 @@
    "groups": [
     "vegetarian",
     "oven"
+   ],
+   "allergens": [
+    "dairy",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -27787,6 +28275,10 @@
    ],
    "groups": [
     "riceAndPasta"
+   ],
+   "allergens": [
+    "dairy",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -28022,6 +28514,10 @@
    "groups": [
     "riceAndPasta",
     "oven"
+   ],
+   "allergens": [
+    "dairy",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -28285,6 +28781,10 @@
     "vegetarian",
     "riceAndPasta"
    ],
+   "allergens": [
+    "dairy",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -28470,6 +28970,11 @@
     "vegetarian",
     "riceAndPasta"
    ],
+   "allergens": [
+    "nuts",
+    "dairy",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -28651,6 +29156,9 @@
    "groups": [
     "vegetarian",
     "riceAndPasta"
+   ],
+   "allergens": [
+    "dairy"
    ],
    "ingredients": [
     {
@@ -28857,6 +29365,11 @@
    ],
    "groups": [
     "oven"
+   ],
+   "allergens": [
+    "dairy",
+    "eggs",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -29088,6 +29601,9 @@
    ],
    "groups": [
     "riceAndPasta"
+   ],
+   "allergens": [
+    "dairy"
    ],
    "ingredients": [
     {
@@ -29374,6 +29890,9 @@
    "groups": [
     "grills"
    ],
+   "allergens": [
+    "dairy"
+   ],
    "ingredients": [
     {
      "name": {
@@ -29605,6 +30124,9 @@
     "grills",
     "oven"
    ],
+   "allergens": [
+    "dairy"
+   ],
    "ingredients": [
     {
      "name": {
@@ -29773,8 +30295,8 @@
     },
     {
      "text": {
-      "ar": "دخّلها الفرن وادهنها بباقي الزيت في النص.",
-      "en": "Roast, brushing with the rest of the oil halfway."
+      "ar": "دخّلها الفرن، وادهنها بباقي الزيت في النص، لحد ما أتخن حتة تنزل عصارة رايقة.",
+      "en": "Roast, brushing with the rest of the oil halfway, until the juices run clear at the thickest part."
      },
      "timerMinutes": 38
     },
@@ -29833,6 +30355,9 @@
    "groups": [
     "vegetarian",
     "stews"
+   ],
+   "allergens": [
+    "gluten"
    ],
    "ingredients": [
     {
@@ -30085,6 +30610,9 @@
     "vegetarian",
     "stews"
    ],
+   "allergens": [
+    "dairy"
+   ],
    "ingredients": [
     {
      "name": {
@@ -30319,6 +30847,9 @@
     "vegetarian",
     "fried",
     "streetFood"
+   ],
+   "allergens": [
+    "gluten"
    ],
    "ingredients": [
     {
@@ -30565,6 +31096,9 @@
    "groups": [
     "riceAndPasta"
    ],
+   "allergens": [
+    "eggs"
+   ],
    "ingredients": [
     {
      "name": {
@@ -30786,6 +31320,9 @@
    ],
    "groups": [
     "fried"
+   ],
+   "allergens": [
+    "nuts"
    ],
    "ingredients": [
     {
@@ -31029,6 +31566,9 @@
    "groups": [
     "fried"
    ],
+   "allergens": [
+    "eggs"
+   ],
    "ingredients": [
     {
      "name": {
@@ -31255,6 +31795,9 @@
    "groups": [
     "fried"
    ],
+   "allergens": [
+    "sesame"
+   ],
    "ingredients": [
     {
      "name": {
@@ -31452,6 +31995,11 @@
    ],
    "groups": [
     "riceAndPasta"
+   ],
+   "allergens": [
+    "eggs",
+    "gluten",
+    "sesame"
    ],
    "ingredients": [
     {
@@ -31709,6 +32257,9 @@
     "vegetarian",
     "fried"
    ],
+   "allergens": [
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -31954,6 +32505,9 @@
    "groups": [
     "fried"
    ],
+   "allergens": [
+    "sesame"
+   ],
    "ingredients": [
     {
      "name": {
@@ -32173,6 +32727,10 @@
     "seafood",
     "riceAndPasta"
    ],
+   "allergens": [
+    "eggs",
+    "fish"
+   ],
    "ingredients": [
     {
      "name": {
@@ -32370,6 +32928,11 @@
    "groups": [
     "soups"
    ],
+   "allergens": [
+    "eggs",
+    "gluten",
+    "sesame"
+   ],
    "ingredients": [
     {
      "name": {
@@ -32505,8 +33068,8 @@
    "steps": [
     {
      "text": {
-      "ar": "حط الفراخ والبصلة والثوم والجنزبيل في 10 أكواب مية ساقعة. سيبها تغلي وشيل الريم وسيبها على نار هادية.",
-      "en": "Put the chicken, onion, garlic and ginger in ten cups of cold water. Boil, skim and simmer."
+      "ar": "حط الفراخ والبصلة والثوم والجنزبيل في 10 أكواب مية ساقعة. سيبها تغلي وشيل الريم، وسيبها على نار هادية لحد ما الفراخ تستوي وما يبقاش فيها لون وردي.",
+      "en": "Put the chicken, onion, garlic and ginger in ten cups of cold water. Boil, skim and simmer until the chicken is cooked through, with no pink left."
      },
      "timerMinutes": 50
     },
@@ -32592,6 +33155,11 @@
    "groups": [
     "seafood",
     "fried"
+   ],
+   "allergens": [
+    "eggs",
+    "fish",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -32771,6 +33339,10 @@
    ],
    "groups": [
     "riceAndPasta"
+   ],
+   "allergens": [
+    "nuts",
+    "eggs"
    ],
    "ingredients": [
     {
@@ -33014,6 +33586,9 @@
    "groups": [
     "stews"
    ],
+   "allergens": [
+    "fish"
+   ],
    "ingredients": [
     {
      "name": {
@@ -33177,8 +33752,8 @@
     },
     {
      "text": {
-      "ar": "ضيف الكوسة والفلفل مع السكر والملح على ذوقك.",
-      "en": "Add the zucchini and bell pepper with the sugar and salt to taste."
+      "ar": "ضيف الكوسة والفلفل مع السكر والملح على ذوقك. اتأكد إن الفراخ استوت وما بقاش فيها لون وردي من جوه.",
+      "en": "Add the zucchini and bell pepper with the sugar and salt to taste. Check that the chicken is cooked through, with no pink left inside."
      },
      "timerMinutes": 6
     },
@@ -33237,6 +33812,9 @@
    "groups": [
     "seafood",
     "soups"
+   ],
+   "allergens": [
+    "fish"
    ],
    "ingredients": [
     {
@@ -33460,6 +34038,7 @@
    "groups": [
     "streetFood"
    ],
+   "allergens": [],
    "ingredients": [
     {
      "name": {
@@ -33690,6 +34269,10 @@
    ],
    "groups": [
     "streetFood"
+   ],
+   "allergens": [
+    "dairy",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -33957,6 +34540,10 @@
    "groups": [
     "streetFood"
    ],
+   "allergens": [
+    "dairy",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -34175,6 +34762,10 @@
    ],
    "groups": [
     "streetFood"
+   ],
+   "allergens": [
+    "dairy",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -34398,6 +34989,7 @@
    "groups": [
     "stews"
    ],
+   "allergens": [],
    "ingredients": [
     {
      "name": {
@@ -34655,6 +35247,9 @@
     "streetFood",
     "oven"
    ],
+   "allergens": [
+    "dairy"
+   ],
    "ingredients": [
     {
      "name": {
@@ -34911,6 +35506,12 @@
     "grills",
     "streetFood"
    ],
+   "allergens": [
+    "dairy",
+    "eggs",
+    "gluten",
+    "sesame"
+   ],
    "ingredients": [
     {
      "name": {
@@ -35145,6 +35746,12 @@
     "fried",
     "streetFood"
    ],
+   "allergens": [
+    "dairy",
+    "eggs",
+    "gluten",
+    "sesame"
+   ],
    "ingredients": [
     {
      "name": {
@@ -35359,6 +35966,10 @@
    "groups": [
     "fried"
    ],
+   "allergens": [
+    "dairy",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -35562,6 +36173,10 @@
     "vegetarian",
     "riceAndPasta"
    ],
+   "allergens": [
+    "dairy",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -35734,6 +36349,11 @@
    ],
    "groups": [
     "grills"
+   ],
+   "allergens": [
+    "dairy",
+    "eggs",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -35954,6 +36574,9 @@
    "groups": [
     "oven"
    ],
+   "allergens": [
+    "dairy"
+   ],
    "ingredients": [
     {
      "name": {
@@ -36079,8 +36702,8 @@
     },
     {
      "text": {
-      "ar": "رصّها على الشبكة من غير ما تلمس بعض ودخّلها الفرن، واقلبها في النص.",
-      "en": "Spread them on the rack without touching and bake, turning halfway."
+      "ar": "رصّها على الشبكة من غير ما تلمس بعض ودخّلها الفرن، واقلبها في النص، لحد ما تتحمر والعصارة تنزل رايقة.",
+      "en": "Spread them on the rack without touching and bake, turning halfway, until browned and the juices run clear."
      },
      "timerMinutes": 45
     },
@@ -36150,6 +36773,9 @@
    ],
    "groups": [
     "grills"
+   ],
+   "allergens": [
+    "dairy"
    ],
    "ingredients": [
     {
@@ -36307,6 +36933,9 @@
    "groups": [
     "seafood",
     "grills"
+   ],
+   "allergens": [
+    "fish"
    ],
    "ingredients": [
     {
@@ -36485,6 +37114,11 @@
    "groups": [
     "seafood",
     "fried"
+   ],
+   "allergens": [
+    "eggs",
+    "fish",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -36684,6 +37318,9 @@
    ],
    "groups": [
     "grills"
+   ],
+   "allergens": [
+    "gluten"
    ],
    "ingredients": [
     {
@@ -36914,6 +37551,10 @@
    ],
    "groups": [
     "grills"
+   ],
+   "allergens": [
+    "dairy",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -37158,6 +37799,11 @@
    ],
    "groups": [
     "oven"
+   ],
+   "allergens": [
+    "dairy",
+    "eggs",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -37408,6 +38054,11 @@
    "groups": [
     "stews"
    ],
+   "allergens": [
+    "dairy",
+    "eggs",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -37623,6 +38274,11 @@
    ],
    "groups": [
     "oven"
+   ],
+   "allergens": [
+    "dairy",
+    "eggs",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -37908,6 +38564,9 @@
     "seafood",
     "riceAndPasta"
    ],
+   "allergens": [
+    "fish"
+   ],
    "ingredients": [
     {
      "name": {
@@ -38177,6 +38836,9 @@
     "vegetarian",
     "fried"
    ],
+   "allergens": [
+    "eggs"
+   ],
    "ingredients": [
     {
      "name": {
@@ -38319,6 +38981,9 @@
    "groups": [
     "vegetarian",
     "oven"
+   ],
+   "allergens": [
+    "gluten"
    ],
    "ingredients": [
     {
@@ -38540,6 +39205,11 @@
     "vegetarian",
     "oven"
    ],
+   "allergens": [
+    "dairy",
+    "eggs",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -38751,6 +39421,10 @@
    ],
    "groups": [
     "riceAndPasta"
+   ],
+   "allergens": [
+    "eggs",
+    "sesame"
    ],
    "ingredients": [
     {
@@ -39024,6 +39698,10 @@
    "groups": [
     "fried"
    ],
+   "allergens": [
+    "gluten",
+    "sesame"
+   ],
    "ingredients": [
     {
      "name": {
@@ -39260,6 +39938,9 @@
    ],
    "groups": [
     "riceAndPasta"
+   ],
+   "allergens": [
+    "eggs"
    ],
    "ingredients": [
     {
@@ -39503,6 +40184,9 @@
    "groups": [
     "grills"
    ],
+   "allergens": [
+    "nuts"
+   ],
    "ingredients": [
     {
      "name": {
@@ -39745,6 +40429,7 @@
    "groups": [
     "soups"
    ],
+   "allergens": [],
    "ingredients": [
     {
      "name": {
@@ -39983,6 +40668,10 @@
    "groups": [
     "vegetarian",
     "soups"
+   ],
+   "allergens": [
+    "dairy",
+    "gluten"
    ],
    "ingredients": [
     {
@@ -40260,6 +40949,11 @@
     "vegetarian",
     "oven"
    ],
+   "allergens": [
+    "dairy",
+    "eggs",
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -40464,6 +41158,9 @@
     "vegetarian",
     "soups"
    ],
+   "allergens": [
+    "gluten"
+   ],
    "ingredients": [
     {
      "name": {
@@ -40649,6 +41346,10 @@
    "groups": [
     "vegetarian",
     "riceAndPasta"
+   ],
+   "allergens": [
+    "dairy",
+    "gluten"
    ],
    "ingredients": [
     {
